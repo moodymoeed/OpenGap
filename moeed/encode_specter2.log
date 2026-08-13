@@ -1,0 +1,19 @@
+219 papers | device cuda | csv 12fecfefbc3e5b06...
+
+SCIBERT WORDPIECE TOKEN COUNTS
+  mean 396 | median 375 | max 1008
+  over 512: 39/219 (17.8%)
+
+ENCODING with proximity (allenai/specter2)
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:01,  2.30it/s]Fetching 4 files: 100%|██████████| 4/4 [00:02<00:00,  1.91it/s]Fetching 4 files: 100%|██████████| 4/4 [00:02<00:00,  1.91it/s]
+There are adapters available but none are activated for the forward pass.
+  saved (219, 768) in 3s
+  norms: min 21.74 max 22.28  <-- NOT 1.0
+
+ENCODING with adhoc_query (allenai/specter2_adhoc_query)
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  3.47it/s]Fetching 4 files:  75%|███████▌  | 3/4 [00:00<00:00,  7.72it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00,  4.74it/s]
+There are adapters available but none are activated for the forward pass.
+  saved (219, 768) in 2s
+  norms: min 22.03 max 22.81  <-- NOT 1.0
+
+DONE

@@ -1,0 +1,19 @@
+{
+  "base": "allenai/specter2_base",
+  "adapters": {
+    "proximity": "allenai/specter2",
+    "adhoc_query": "allenai/specter2_adhoc_query"
+  },
+  "max_length": 512,
+  "pooling": "CLS",
+  "n_papers": 219,
+  "dim": 768,
+  "csv_sha256": "12fecfefbc3e5b06f7c43a3d19f14ddc75b1c575304d85c0210be15970d94fe9",
+  "token_stats": {
+    "mean": 395.61187214611874,
+    "median": 375,
+    "max": 1008,
+    "over_512": 39
+  },
+  "row_order": "pmid ascending"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "nvidia/NV-Embed-v2",
+  "instruction": "",
+  "dtype": "bfloat16",
+  "n_papers": 219,
+  "dim": 4096,
+  "csv_sha256": "12fecfefbc3e5b06f7c43a3d19f14ddc75b1c575304d85c0210be15970d94fe9",
+  "token_stats": {
+    "mean": 519.689497716895,
+    "median": 494,
+    "max": 1250,
+    "over_512": 103,
+    "over_2048": 0
+  },
+  "row_order": "pmid ascending"
+}
