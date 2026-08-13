@@ -1,0 +1,9 @@
+cosine top-10          : [  0  51  78 179  11  19 195  69 133 145]
+L2 unnormalised top-10 : [  0  51  78 179  11 195  19  69 133 145]
+L2 normalised top-10   : [  0  51  78 179  11  19 195  69 133 145]
+
+cosine == L2-normalised : True  <-- must be True
+cosine == L2-raw        : False
+
+SPECTER2 norm range: 21.74 to 22.28  (spread 2.5%)
+NV-Embed norm range: 1.000000 to 1.000000
