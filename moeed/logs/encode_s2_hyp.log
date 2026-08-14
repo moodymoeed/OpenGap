@@ -1,0 +1,20 @@
+device: cuda
+6 hypotheses
+  S1: 20 tokens
+  S2: 17 tokens
+  S3: 18 tokens
+  W1: 23 tokens
+  W2: 20 tokens
+  U: 18 tokens
+
+Encoding with adhoc_query (configuration A, primary hypothesis side)
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 229.15it/s]
+There are adapters available but none are activated for the forward pass.
+  shape (6, 768), norms [22.88 22.97 22.89 23.   22.82 22.71]
+
+Encoding with proximity (configuration B, scale-coherent with papers)
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 192.65it/s]
+There are adapters available but none are activated for the forward pass.
+  shape (6, 768), norms [22.29 22.27 22.12 22.13 22.14 21.94]
+
+DONE

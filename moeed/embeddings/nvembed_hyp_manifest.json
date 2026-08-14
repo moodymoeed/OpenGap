@@ -1,0 +1,23 @@
+{
+  "hypothesis_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "W1",
+    "W2",
+    "U"
+  ],
+  "hypothesis_text": {
+    "S1": "Does donepezil improve cognitive function in patients with mild to moderate Alzheimer's disease?",
+    "S2": "Do cerebrospinal fluid biomarkers predict cognitive decline in patients with Alzheimer's disease?",
+    "S3": "Do anti-amyloid monoclonal antibodies slow cognitive decline in early Alzheimer's disease?",
+    "W1": "Do GLP-1 receptor agonists such as liraglutide slow cognitive decline in Alzheimer's disease?",
+    "W2": "Does aerobic exercise reduce the rate of cognitive decline in older adults with Alzheimer's disease?",
+    "U": "Could antiviral treatment targeting herpes simplex virus slow the progression of Alzheimer's disease?"
+  },
+  "instruction": "Instruct: Given a question, retrieve relevant documents that answer the question\nQuery: ",
+  "configs": {
+    "instructed": "nvembed_hyp_instructed.npy",
+    "plain": "nvembed_hyp_plain.npy"
+  }
+}

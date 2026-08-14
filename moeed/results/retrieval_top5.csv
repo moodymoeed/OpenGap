@@ -1,0 +1,181 @@
+config,hypothesis,rank,pmid,cosine,title
+A_s2_readme,S1,1,22397651,0.8232,Donepezil and memantine for moderate-to-severe Alzheimer's disease.
+A_s2_readme,S1,2,9443470,0.8229,"A 24-week, double-blind, placebo-controlled trial of donepezil in patients with Alzheimer's disease."
+A_s2_readme,S1,3,26402769,0.8173,Cognitive Impairment Precedes and Predicts Functional Impairment in Mild Alzheimer's Disease.
+A_s2_readme,S1,4,15537482,0.8142,Effects of galantamine in patients with mild Alzheimer's disease.
+A_s2_readme,S1,5,12672860,0.8068,Memantine in moderate-to-severe Alzheimer's disease.
+A_s2_readme,S2,1,38381674,0.8254,Biomarker Changes during 20 Years Preceding Alzheimer's Disease.
+A_s2_readme,S2,2,39044488,0.8247,Amyloid and Tau Prediction of Cognitive and Functional Decline in Unimpaired Older Individuals: Long
+A_s2_readme,S2,3,26401704,0.8186,Correlations between Alzheimer's Disease Cerebrospinal Fluid Biomarkers and Cerebral Glucose Metabol
+A_s2_readme,S2,4,28059783,0.8146,Improved Cerebrospinal Fluid-Based Discrimination between Alzheimer's Disease Patients and Controls 
+A_s2_readme,S2,5,22431837,0.8141,Antioxidants for Alzheimer disease: a randomized clinical trial with cerebrospinal fluid biomarker m
+A_s2_readme,S3,1,12765607,0.8468,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.
+A_s2_readme,S3,2,26402769,0.8119,Cognitive Impairment Precedes and Predicts Functional Impairment in Mild Alzheimer's Disease.
+A_s2_readme,S3,3,25301682,0.8025,Longitudinal plasma amyloid beta in Alzheimer's disease clinical trials.
+A_s2_readme,S3,4,34807243,0.7982,Amyloid-Related Imaging Abnormalities in 2 Phase 3 Studies Evaluating Aducanumab in Patients With Ea
+A_s2_readme,S3,5,41082199,0.7966,Posttreatment Amyloid Levels and Clinical Outcomes Following Donanemab for Early Symptomatic Alzheim
+A_s2_readme,W1,1,41326666,0.8339,Liraglutide in mild to moderate Alzheimer's disease: a phase 2b clinical trial.
+A_s2_readme,W1,2,30947755,0.8053,Clinical and biological effects of long-term lithium treatment in older adults with amnestic mild co
+A_s2_readme,W1,3,21525519,0.8053,Disease-modifying properties of long-term lithium treatment for amnestic mild cognitive impairment: 
+A_s2_readme,W1,4,9521253,0.8009,L-deprenyl in Alzheimer's disease: cognitive and behavioral effects.
+A_s2_readme,W1,5,38849944,0.7977,Effects of intensive lifestyle changes on the progression of mild cognitive impairment or early deme
+A_s2_readme,W2,1,28039287,0.7999,Vascular biomarkers to predict response to exercise in Alzheimer's disease: the study protocol.
+A_s2_readme,W2,2,38849944,0.7959,Effects of intensive lifestyle changes on the progression of mild cognitive impairment or early deme
+A_s2_readme,W2,3,28585932,0.7905,Plasma REST: a novel candidate biomarker of Alzheimer's disease is modified by psychological interve
+A_s2_readme,W2,4,26402769,0.7806,Cognitive Impairment Precedes and Predicts Functional Impairment in Mild Alzheimer's Disease.
+A_s2_readme,W2,5,37730689,0.7784,Neuron-derived extracellular vesicles in blood reveal effects of exercise in Alzheimer's disease.
+A_s2_readme,U,1,39800452,0.7935,Blarcamesine for the treatment of Early Alzheimer's Disease: Results from the ANAVEX2-73-AD-004 Phas
+A_s2_readme,U,2,37095250,0.7933,"Tau-targeting antisense oligonucleotide MAPT(Rx) in mild Alzheimer's disease: a phase 1b, randomized"
+A_s2_readme,U,3,35811518,0.7933,Precision Medicine Approach to Alzheimer's Disease: Successful Pilot Project.
+A_s2_readme,U,4,12765607,0.7929,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.
+A_s2_readme,U,5,36094645,0.7929,Association of Amyloid Reduction After Donanemab Treatment With Tau Pathology and Clinical Outcomes:
+B_s2_samecond,S1,1,9443470,0.936,"A 24-week, double-blind, placebo-controlled trial of donepezil in patients with Alzheimer's disease."
+B_s2_samecond,S1,2,26402769,0.9252,Cognitive Impairment Precedes and Predicts Functional Impairment in Mild Alzheimer's Disease.
+B_s2_samecond,S1,3,26402762,0.9217,APOE-ɛ4 Carrier Status and Donepezil Response in Patients with Alzheimer's Disease.
+B_s2_samecond,S1,4,30839402,0.921,Huperzine-A response to cognitive impairment and task switching deficits in patients with Alzheimer'
+B_s2_samecond,S1,5,33074237,0.9178,Benfotiamine and Cognitive Decline in Alzheimer's Disease: Results of a Randomized Placebo-Controlle
+B_s2_samecond,S2,1,38381674,0.935,Biomarker Changes during 20 Years Preceding Alzheimer's Disease.
+B_s2_samecond,S2,2,39044488,0.9238,Amyloid and Tau Prediction of Cognitive and Functional Decline in Unimpaired Older Individuals: Long
+B_s2_samecond,S2,3,22431837,0.9194,Antioxidants for Alzheimer disease: a randomized clinical trial with cerebrospinal fluid biomarker m
+B_s2_samecond,S2,4,30654834,0.9192,Prevalence of abnormal Alzheimer's disease biomarkers in patients with subjective cognitive decline:
+B_s2_samecond,S2,5,28059783,0.9186,Improved Cerebrospinal Fluid-Based Discrimination between Alzheimer's Disease Patients and Controls 
+B_s2_samecond,S3,1,12765607,0.9467,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.
+B_s2_samecond,S3,2,25688081,0.9253,Rapidly progressive Alzheimer's disease features distinct structures of amyloid-β.
+B_s2_samecond,S3,3,26402769,0.9226,Cognitive Impairment Precedes and Predicts Functional Impairment in Mild Alzheimer's Disease.
+B_s2_samecond,S3,4,27048170,0.9226,Safety and tolerability of BAN2401--a clinical study in Alzheimer's disease with a protofibril selec
+B_s2_samecond,S3,5,39044488,0.9218,Amyloid and Tau Prediction of Cognitive and Functional Decline in Unimpaired Older Individuals: Long
+B_s2_samecond,W1,1,41326666,0.9507,Liraglutide in mild to moderate Alzheimer's disease: a phase 2b clinical trial.
+B_s2_samecond,W1,2,30947755,0.9266,Clinical and biological effects of long-term lithium treatment in older adults with amnestic mild co
+B_s2_samecond,W1,3,21525519,0.923,Disease-modifying properties of long-term lithium treatment for amnestic mild cognitive impairment: 
+B_s2_samecond,W1,4,22959217,0.9222,Long-term use of standardised Ginkgo biloba extract for the prevention of Alzheimer's disease (GuidA
+B_s2_samecond,W1,5,20733306,0.9175,"Rosiglitazone monotherapy in mild-to-moderate Alzheimer's disease: results from a randomized, double"
+B_s2_samecond,W2,1,28039287,0.9222,Vascular biomarkers to predict response to exercise in Alzheimer's disease: the study protocol.
+B_s2_samecond,W2,2,38849944,0.9179,Effects of intensive lifestyle changes on the progression of mild cognitive impairment or early deme
+B_s2_samecond,W2,3,34093436,0.9139,Effects of Aerobic Exercise Training on Systemic Biomarkers and Cognition in Late Middle-Aged Adults
+B_s2_samecond,W2,4,26402769,0.9129,Cognitive Impairment Precedes and Predicts Functional Impairment in Mild Alzheimer's Disease.
+B_s2_samecond,W2,5,37730689,0.909,Neuron-derived extracellular vesicles in blood reveal effects of exercise in Alzheimer's disease.
+B_s2_samecond,U,1,36730056,0.9251,"Tilavonemab in early Alzheimer's disease: results from a phase 2, randomized, double-blind study."
+B_s2_samecond,U,2,39800452,0.9241,Blarcamesine for the treatment of Early Alzheimer's Disease: Results from the ANAVEX2-73-AD-004 Phas
+B_s2_samecond,U,3,35811518,0.9183,Precision Medicine Approach to Alzheimer's Disease: Successful Pilot Project.
+B_s2_samecond,U,4,38730496,0.9154,Updated safety results from phase 3 lecanemab study in early Alzheimer's disease.
+B_s2_samecond,U,5,36251300,0.9139,Association of Donanemab Treatment With Exploratory Plasma Biomarkers in Early Symptomatic Alzheimer
+C_s2_qryboth,S1,1,20825496,0.8371,Donepezil treatment in Alzheimer's disease patients with and without cerebrovascular lesions: a prel
+C_s2_qryboth,S1,2,26402762,0.8364,APOE-ɛ4 Carrier Status and Donepezil Response in Patients with Alzheimer's Disease.
+C_s2_qryboth,S1,3,22397651,0.8337,Donepezil and memantine for moderate-to-severe Alzheimer's disease.
+C_s2_qryboth,S1,4,9443470,0.8319,"A 24-week, double-blind, placebo-controlled trial of donepezil in patients with Alzheimer's disease."
+C_s2_qryboth,S1,5,17582225,0.8214,Omega-3 supplementation in mild to moderate Alzheimer's disease: effects on neuropsychiatric symptom
+C_s2_qryboth,S2,1,38381674,0.8434,Biomarker Changes during 20 Years Preceding Alzheimer's Disease.
+C_s2_qryboth,S2,2,30947755,0.8288,Clinical and biological effects of long-term lithium treatment in older adults with amnestic mild co
+C_s2_qryboth,S2,3,40507855,0.8229,Resveratrol Attenuates CSF Markers of Neurodegeneration and Neuroinflammation in Individuals with Al
+C_s2_qryboth,S2,4,26401704,0.8208,Correlations between Alzheimer's Disease Cerebrospinal Fluid Biomarkers and Cerebral Glucose Metabol
+C_s2_qryboth,S2,5,22431837,0.8201,Antioxidants for Alzheimer disease: a randomized clinical trial with cerebrospinal fluid biomarker m
+C_s2_qryboth,S3,1,12765607,0.8467,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.
+C_s2_qryboth,S3,2,30947755,0.8083,Clinical and biological effects of long-term lithium treatment in older adults with amnestic mild co
+C_s2_qryboth,S3,3,25301682,0.806,Longitudinal plasma amyloid beta in Alzheimer's disease clinical trials.
+C_s2_qryboth,S3,4,34310044,0.8037,"Mediterranean and Western diet effects on Alzheimer's disease biomarkers, cerebral perfusion, and co"
+C_s2_qryboth,S3,5,38381674,0.8022,Biomarker Changes during 20 Years Preceding Alzheimer's Disease.
+C_s2_qryboth,W1,1,41326666,0.8667,Liraglutide in mild to moderate Alzheimer's disease: a phase 2b clinical trial.
+C_s2_qryboth,W1,2,30947755,0.8519,Clinical and biological effects of long-term lithium treatment in older adults with amnestic mild co
+C_s2_qryboth,W1,3,21525519,0.833,Disease-modifying properties of long-term lithium treatment for amnestic mild cognitive impairment: 
+C_s2_qryboth,W1,4,34145880,0.8088,"Riluzole, a glutamate modulator, slows cerebral glucose metabolism decline in patients with Alzheime"
+C_s2_qryboth,W1,5,19573486,0.8083,"Lithium trial in Alzheimer's disease: a randomized, single-blind, placebo-controlled, multicenter 10"
+C_s2_qryboth,W2,1,28039287,0.8292,Vascular biomarkers to predict response to exercise in Alzheimer's disease: the study protocol.
+C_s2_qryboth,W2,2,34093436,0.82,Effects of Aerobic Exercise Training on Systemic Biomarkers and Cognition in Late Middle-Aged Adults
+C_s2_qryboth,W2,3,38849944,0.8131,Effects of intensive lifestyle changes on the progression of mild cognitive impairment or early deme
+C_s2_qryboth,W2,4,36730056,0.8125,"Tilavonemab in early Alzheimer's disease: results from a phase 2, randomized, double-blind study."
+C_s2_qryboth,W2,5,37730689,0.8111,Neuron-derived extracellular vesicles in blood reveal effects of exercise in Alzheimer's disease.
+C_s2_qryboth,U,1,35811518,0.7941,Precision Medicine Approach to Alzheimer's Disease: Successful Pilot Project.
+C_s2_qryboth,U,2,12765607,0.7918,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.
+C_s2_qryboth,U,3,17035647,0.7872,Effectiveness of atypical antipsychotic drugs in patients with Alzheimer's disease.
+C_s2_qryboth,U,4,29405226,0.7853,Delayed-Start Analyses in the Phase 3 Solanezumab EXPEDITION3 Study in Mild Alzheimer's Disease.
+C_s2_qryboth,U,5,28086917,0.7834,Resveratrol regulates neuro-inflammation and induces adaptive immunity in Alzheimer's disease.
+NVi_instructed,S1,1,9443470,0.7342,"A 24-week, double-blind, placebo-controlled trial of donepezil in patients with Alzheimer's disease."
+NVi_instructed,S1,2,22397651,0.6785,Donepezil and memantine for moderate-to-severe Alzheimer's disease.
+NVi_instructed,S1,3,20825496,0.6283,Donepezil treatment in Alzheimer's disease patients with and without cerebrovascular lesions: a prel
+NVi_instructed,S1,4,25596420,0.603,Donepezil decreases annual rate of hippocampal atrophy in suspected prodromal Alzheimer's disease.
+NVi_instructed,S1,5,26402762,0.5788,APOE-ɛ4 Carrier Status and Donepezil Response in Patients with Alzheimer's Disease.
+NVi_instructed,S2,1,38381674,0.6212,Biomarker Changes during 20 Years Preceding Alzheimer's Disease.
+NVi_instructed,S2,2,30654834,0.5952,Prevalence of abnormal Alzheimer's disease biomarkers in patients with subjective cognitive decline:
+NVi_instructed,S2,3,39044488,0.5706,Amyloid and Tau Prediction of Cognitive and Functional Decline in Unimpaired Older Individuals: Long
+NVi_instructed,S2,4,28059783,0.5679,Improved Cerebrospinal Fluid-Based Discrimination between Alzheimer's Disease Patients and Controls 
+NVi_instructed,S2,5,26401704,0.5671,Correlations between Alzheimer's Disease Cerebrospinal Fluid Biomarkers and Cerebral Glucose Metabol
+NVi_instructed,S3,1,12765607,0.7468,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.
+NVi_instructed,S3,2,37966285,0.698,Two Phase 3 Trials of Gantenerumab in Early Alzheimer's Disease.
+NVi_instructed,S3,3,37458272,0.6735,Trial of Solanezumab in Preclinical Alzheimer's Disease.
+NVi_instructed,S3,4,35542991,0.6573,Two Randomized Phase 3 Studies of Aducanumab in Early Alzheimer's Disease.
+NVi_instructed,S3,5,36449413,0.6536,Lecanemab in Early Alzheimer's Disease.
+NVi_instructed,W1,1,41326666,0.8077,Liraglutide in mild to moderate Alzheimer's disease: a phase 2b clinical trial.
+NVi_instructed,W1,2,31518224,0.6665,A Pilot Study of Exenatide Actions in Alzheimer's Disease.
+NVi_instructed,W1,3,39780249,0.5696,"evoke and evoke+: design of two large-scale, double-blind, placebo-controlled, phase 3 studies evalu"
+NVi_instructed,W1,4,20733306,0.5388,"Rosiglitazone monotherapy in mild-to-moderate Alzheimer's disease: results from a randomized, double"
+NVi_instructed,W1,5,12765607,0.512,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.
+NVi_instructed,W2,1,28039287,0.659,Vascular biomarkers to predict response to exercise in Alzheimer's disease: the study protocol.
+NVi_instructed,W2,2,34093436,0.6187,Effects of Aerobic Exercise Training on Systemic Biomarkers and Cognition in Late Middle-Aged Adults
+NVi_instructed,W2,3,38849944,0.5418,Effects of intensive lifestyle changes on the progression of mild cognitive impairment or early deme
+NVi_instructed,W2,4,37730689,0.5207,Neuron-derived extracellular vesicles in blood reveal effects of exercise in Alzheimer's disease.
+NVi_instructed,W2,5,32925066,0.5109,Can Alzheimer's Disease Be Prevented? First Evidence from Spinal Stimulation Efficacy on Executive F
+NVi_instructed,U,1,12765607,0.4731,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.
+NVi_instructed,U,2,22431837,0.4523,Antioxidants for Alzheimer disease: a randomized clinical trial with cerebrospinal fluid biomarker m
+NVi_instructed,U,3,35811518,0.4149,Precision Medicine Approach to Alzheimer's Disease: Successful Pilot Project.
+NVi_instructed,U,4,28381506,0.4082,A phase 3 trial of IV immunoglobulin for Alzheimer disease.
+NVi_instructed,U,5,31686093,0.4052,"Randomized, Placebo Controlled Trial of NPT088, A Phage-Derived, Amyloid-Targeted Treatment for Alzh"
+NVp_samecond,S1,1,9443470,0.645,"A 24-week, double-blind, placebo-controlled trial of donepezil in patients with Alzheimer's disease."
+NVp_samecond,S1,2,22397651,0.5988,Donepezil and memantine for moderate-to-severe Alzheimer's disease.
+NVp_samecond,S1,3,25596420,0.555,Donepezil decreases annual rate of hippocampal atrophy in suspected prodromal Alzheimer's disease.
+NVp_samecond,S1,4,20825496,0.5544,Donepezil treatment in Alzheimer's disease patients with and without cerebrovascular lesions: a prel
+NVp_samecond,S1,5,29710726,0.5419,"Effectiveness of Anti-Dementia Drugs in Extremely Severe Alzheimer's Disease: A 12-Week, Multicenter"
+NVp_samecond,S2,1,38381674,0.5659,Biomarker Changes during 20 Years Preceding Alzheimer's Disease.
+NVp_samecond,S2,2,30654834,0.5583,Prevalence of abnormal Alzheimer's disease biomarkers in patients with subjective cognitive decline:
+NVp_samecond,S2,3,39044488,0.5438,Amyloid and Tau Prediction of Cognitive and Functional Decline in Unimpaired Older Individuals: Long
+NVp_samecond,S2,4,26401704,0.5212,Correlations between Alzheimer's Disease Cerebrospinal Fluid Biomarkers and Cerebral Glucose Metabol
+NVp_samecond,S2,5,28059783,0.5168,Improved Cerebrospinal Fluid-Based Discrimination between Alzheimer's Disease Patients and Controls 
+NVp_samecond,S3,1,12765607,0.6844,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.
+NVp_samecond,S3,2,37966285,0.6232,Two Phase 3 Trials of Gantenerumab in Early Alzheimer's Disease.
+NVp_samecond,S3,3,37458272,0.6112,Trial of Solanezumab in Preclinical Alzheimer's Disease.
+NVp_samecond,S3,4,29365294,0.6015,Trial of Solanezumab for Mild Dementia Due to Alzheimer's Disease.
+NVp_samecond,S3,5,35542991,0.5954,Two Randomized Phase 3 Studies of Aducanumab in Early Alzheimer's Disease.
+NVp_samecond,W1,1,41326666,0.7338,Liraglutide in mild to moderate Alzheimer's disease: a phase 2b clinical trial.
+NVp_samecond,W1,2,31518224,0.6076,A Pilot Study of Exenatide Actions in Alzheimer's Disease.
+NVp_samecond,W1,3,39780249,0.5562,"evoke and evoke+: design of two large-scale, double-blind, placebo-controlled, phase 3 studies evalu"
+NVp_samecond,W1,4,20733306,0.5172,"Rosiglitazone monotherapy in mild-to-moderate Alzheimer's disease: results from a randomized, double"
+NVp_samecond,W1,5,12765607,0.5014,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.
+NVp_samecond,W2,1,28039287,0.6048,Vascular biomarkers to predict response to exercise in Alzheimer's disease: the study protocol.
+NVp_samecond,W2,2,34093436,0.5601,Effects of Aerobic Exercise Training on Systemic Biomarkers and Cognition in Late Middle-Aged Adults
+NVp_samecond,W2,3,38849944,0.4958,Effects of intensive lifestyle changes on the progression of mild cognitive impairment or early deme
+NVp_samecond,W2,4,37730689,0.4783,Neuron-derived extracellular vesicles in blood reveal effects of exercise in Alzheimer's disease.
+NVp_samecond,W2,5,32925066,0.4652,Can Alzheimer's Disease Be Prevented? First Evidence from Spinal Stimulation Efficacy on Executive F
+NVp_samecond,U,1,12765607,0.4503,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.
+NVp_samecond,U,2,22431837,0.4435,Antioxidants for Alzheimer disease: a randomized clinical trial with cerebrospinal fluid biomarker m
+NVp_samecond,U,3,35811518,0.4144,Precision Medicine Approach to Alzheimer's Disease: Successful Pilot Project.
+NVp_samecond,U,4,32925066,0.4108,Can Alzheimer's Disease Be Prevented? First Evidence from Spinal Stimulation Efficacy on Executive F
+NVp_samecond,U,5,23234880,0.4088,Blood transcriptomic biomarkers of Alzheimer's disease patients treated with EHT 0202.
+NVi_2048,S1,1,9443470,0.7612,"A 24-week, double-blind, placebo-controlled trial of donepezil in patients with Alzheimer's disease."
+NVi_2048,S1,2,22397651,0.6923,Donepezil and memantine for moderate-to-severe Alzheimer's disease.
+NVi_2048,S1,3,20825496,0.6283,Donepezil treatment in Alzheimer's disease patients with and without cerebrovascular lesions: a prel
+NVi_2048,S1,4,25596420,0.6029,Donepezil decreases annual rate of hippocampal atrophy in suspected prodromal Alzheimer's disease.
+NVi_2048,S1,5,15537482,0.5936,Effects of galantamine in patients with mild Alzheimer's disease.
+NVi_2048,S2,1,38381674,0.6197,Biomarker Changes during 20 Years Preceding Alzheimer's Disease.
+NVi_2048,S2,2,39044488,0.5925,Amyloid and Tau Prediction of Cognitive and Functional Decline in Unimpaired Older Individuals: Long
+NVi_2048,S2,3,30654834,0.5869,Prevalence of abnormal Alzheimer's disease biomarkers in patients with subjective cognitive decline:
+NVi_2048,S2,4,28059783,0.5679,Improved Cerebrospinal Fluid-Based Discrimination between Alzheimer's Disease Patients and Controls 
+NVi_2048,S2,5,26401704,0.5671,Correlations between Alzheimer's Disease Cerebrospinal Fluid Biomarkers and Cerebral Glucose Metabol
+NVi_2048,S3,1,12765607,0.7469,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.
+NVi_2048,S3,2,37458272,0.6911,Trial of Solanezumab in Preclinical Alzheimer's Disease.
+NVi_2048,S3,3,37966285,0.6894,Two Phase 3 Trials of Gantenerumab in Early Alzheimer's Disease.
+NVi_2048,S3,4,24450890,0.672,Phase 3 trials of solanezumab for mild-to-moderate Alzheimer's disease.
+NVi_2048,S3,5,36449413,0.6578,Lecanemab in Early Alzheimer's Disease.
+NVi_2048,W1,1,41326666,0.8068,Liraglutide in mild to moderate Alzheimer's disease: a phase 2b clinical trial.
+NVi_2048,W1,2,31518224,0.6665,A Pilot Study of Exenatide Actions in Alzheimer's Disease.
+NVi_2048,W1,3,39780249,0.5928,"evoke and evoke+: design of two large-scale, double-blind, placebo-controlled, phase 3 studies evalu"
+NVi_2048,W1,4,20733306,0.5381,"Rosiglitazone monotherapy in mild-to-moderate Alzheimer's disease: results from a randomized, double"
+NVi_2048,W1,5,24696507,0.5192,Clinical trial of an inhibitor of RAGE-Aβ interactions in Alzheimer disease.
+NVi_2048,W2,1,28039287,0.6649,Vascular biomarkers to predict response to exercise in Alzheimer's disease: the study protocol.
+NVi_2048,W2,2,34093436,0.6188,Effects of Aerobic Exercise Training on Systemic Biomarkers and Cognition in Late Middle-Aged Adults
+NVi_2048,W2,3,38849944,0.5259,Effects of intensive lifestyle changes on the progression of mild cognitive impairment or early deme
+NVi_2048,W2,4,37730689,0.5207,Neuron-derived extracellular vesicles in blood reveal effects of exercise in Alzheimer's disease.
+NVi_2048,W2,5,32925066,0.5109,Can Alzheimer's Disease Be Prevented? First Evidence from Spinal Stimulation Efficacy on Executive F
+NVi_2048,U,1,12765607,0.4731,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.
+NVi_2048,U,2,22431837,0.4445,Antioxidants for Alzheimer disease: a randomized clinical trial with cerebrospinal fluid biomarker m
+NVi_2048,U,3,39800452,0.4194,Blarcamesine for the treatment of Early Alzheimer's Disease: Results from the ANAVEX2-73-AD-004 Phas
+NVi_2048,U,4,35811518,0.4149,Precision Medicine Approach to Alzheimer's Disease: Successful Pilot Project.
+NVi_2048,U,5,28381506,0.4055,A phase 3 trial of IV immunoglobulin for Alzheimer disease.

@@ -1,0 +1,63 @@
+
+======================================================================
+specter2: 2 clusters found, 127 papers unclustered (noise), 92 papers clustered
+======================================================================
+
+cluster 0  (n=86, years 1994-2026)
+  top title words: phase, early, mild, placebo-controlled, results, double-blind
+  top MeSH terms:  Alzheimer Disease, Aged, Double-Blind Method, Amyloid beta-Peptides, Middle Aged, Aged, 80 and over
+
+cluster 1  (n=6, years 2005-2024)
+  top title words: treatment, psychosis, agitation, aggression, pimavanserin, efficacy
+  top MeSH terms:  Double-Blind Method, Alzheimer Disease, Aged, Treatment Outcome, Aged, 80 and over, Middle Aged
+
+======================================================================
+nvembed: 5 clusters found, 119 papers unclustered (noise), 100 papers clustered
+======================================================================
+
+cluster 0  (n=5, years 2001-2020)
+  top title words: depression, escitalopram, double-blind, placebo-controlled, apathy, fluoxetine
+  top MeSH terms:  Aged, Alzheimer Disease, Antidepressive Agents, Second-Generation, Double-Blind Method, Psychiatric Status Rating Scales, Treatment Outcome
+
+cluster 1  (n=12, years 2008-2025)
+  top title words: mild, cognitive, omega-, biomarkers, exercise, brain
+  top MeSH terms:  Alzheimer Disease, Aged, Treatment Outcome, Middle Aged, Aged, 80 and over, Double-Blind Method
+
+cluster 2  (n=17, years 1988-2018)
+  top title words: treatment, donepezil, physostigmine, double-blind, galantamine, nicotine
+  top MeSH terms:  Alzheimer Disease, Aged, Double-Blind Method, Treatment Outcome, Middle Aged, Cognition
+
+cluster 3  (n=6, years 2005-2024)
+  top title words: treatment, psychosis, analysis, agitation, aripiprazole, placebo-controlled
+  top MeSH terms:  Alzheimer Disease, Aged, Double-Blind Method, Treatment Outcome, Aged, 80 and over, Antipsychotic Agents
+
+cluster 4  (n=60, years 2003-2026)
+  top title words: phase, early, amyloid, donanemab, trials, results
+  top MeSH terms:  Alzheimer Disease, Aged, Amyloid beta-Peptides, Double-Blind Method, Antibodies, Monoclonal, Humanized, Middle Aged
+
+======================================================================
+CROSS-TAB: discovered clusters vs original keyword-based topic groups
+======================================================================
+
+SPECTER2:
+col_0             -1   0   1
+keyword_topic               
+Aerobic exercise   3   0   0
+Anti-amyloid mAb   0  37   0
+CSF biomarker     20  18   0
+Donepezil/ChEI    37  11   0
+GLP-1 agonist      0   3   0
+Unclassified      67  17   6
+
+NV-Embed:
+col_0             -1   0   1   2   3   4
+keyword_topic                           
+Aerobic exercise   1   0   2   0   0   0
+Anti-amyloid mAb   1   0   0   0   0  36
+CSF biomarker     23   0   1   0   0  14
+Donepezil/ChEI    31   0   2  13   1   1
+GLP-1 agonist      1   0   0   0   0   2
+Unclassified      62   5   7   4   5   7
+
+tables written to results/discovered_clusters_*.csv, cluster_assignments_full.csv
+DONE

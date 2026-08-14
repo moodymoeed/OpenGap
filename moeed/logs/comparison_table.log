@@ -1,0 +1,56 @@
+SPECTER2 vs NV-Embed-v2, top-5 side by side
+
+--- S1  (overlap 2/5) ---
+ rank  specter2_pmid  specter2_cosine  nvembed_pmid  nvembed_cosine
+    1       22397651           0.8232       9443470          0.7342
+    2        9443470           0.8229      22397651          0.6785
+    3       26402769           0.8173      20825496          0.6283
+    4       15537482           0.8142      25596420          0.6030
+    5       12672860           0.8068      26402762          0.5788
+
+--- S2  (overlap 4/5) ---
+ rank  specter2_pmid  specter2_cosine  nvembed_pmid  nvembed_cosine
+    1       38381674           0.8254      38381674          0.6212
+    2       39044488           0.8247      30654834          0.5952
+    3       26401704           0.8186      39044488          0.5706
+    4       28059783           0.8146      28059783          0.5679
+    5       22431837           0.8141      26401704          0.5671
+
+--- S3  (overlap 1/5) ---
+ rank  specter2_pmid  specter2_cosine  nvembed_pmid  nvembed_cosine
+    1       12765607           0.8468      12765607          0.7468
+    2       26402769           0.8119      37966285          0.6980
+    3       25301682           0.8025      37458272          0.6735
+    4       34807243           0.7982      35542991          0.6573
+    5       41082199           0.7966      36449413          0.6536
+
+--- W1  (overlap 1/5) ---
+ rank  specter2_pmid  specter2_cosine  nvembed_pmid  nvembed_cosine
+    1       41326666           0.8339      41326666          0.8077
+    2       30947755           0.8053      31518224          0.6665
+    3       21525519           0.8053      39780249          0.5696
+    4        9521253           0.8009      20733306          0.5388
+    5       38849944           0.7977      12765607          0.5120
+
+--- W2  (overlap 3/5) ---
+ rank  specter2_pmid  specter2_cosine  nvembed_pmid  nvembed_cosine
+    1       28039287           0.7999      28039287          0.6590
+    2       38849944           0.7959      34093436          0.6187
+    3       28585932           0.7905      38849944          0.5418
+    4       26402769           0.7806      37730689          0.5207
+    5       37730689           0.7784      32925066          0.5109
+
+--- U  (overlap 2/5) ---
+ rank  specter2_pmid  specter2_cosine  nvembed_pmid  nvembed_cosine
+    1       39800452           0.7935      12765607          0.4731
+    2       37095250           0.7933      22431837          0.4523
+    3       35811518           0.7933      35811518          0.4149
+    4       12765607           0.7929      28381506          0.4082
+    5       36094645           0.7929      31686093          0.4052
+
+NOTE: cosine scores are NOT comparable across the two columns.
+The two embedding spaces have different dimensionality and training
+objectives, so 0.6 in one does not mean what 0.6 means in the other.
+Compare which PMIDs appear, not the magnitudes.
+
+written to results/comparison_table_side_by_side.csv

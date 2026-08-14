@@ -1,0 +1,7 @@
+hypothesis,instr_vs_plain_overlap,spearman
+S1,4,0.98
+S2,5,0.966
+S3,4,0.985
+W1,5,0.974
+W2,5,0.968
+U,3,0.95

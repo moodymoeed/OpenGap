@@ -1,0 +1,7 @@
+hypothesis,top5_overlap,spearman_full219
+S1,2,0.62
+S2,4,0.652
+S3,1,0.748
+W1,1,0.595
+W2,3,0.491
+U,2,0.416

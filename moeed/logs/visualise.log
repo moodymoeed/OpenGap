@@ -1,0 +1,41 @@
+/cta/users/moeed.rehman/.local/lib/python3.12/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/cta/users/moeed.rehman/.local/lib/python3.12/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/cta/users/moeed.rehman/.local/lib/python3.12/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+Topic label counts:
+topic
+Unclassified        90
+Donepezil/ChEI      48
+CSF biomarker       38
+Anti-amyloid mAb    37
+Aerobic exercise     3
+GLP-1 agonist        3
+
+Era label counts:
+era
+1985-2009     46
+2010-2021    126
+2022-2026     47
+
+Running UMAP on SPECTER2 (768 dim -> 2 dim)
+Running UMAP on SPECTER2 adhoc_query (768 dim -> 2 dim)
+Running UMAP on NV-Embed (4096 dim -> 2 dim)
+
+======================================================================
+SILHOUETTE SCORES  (higher = labelled groups sit apart more cleanly)
+negative values mean points of the same label are, on average,
+closer to a different label's points than to their own
+======================================================================
+               model colouring  silhouette_2D  silhouette_highdim
+  SPECTER2-proximity     topic        -0.0375             -0.0009
+  SPECTER2-proximity       era        -0.0340             -0.0212
+SPECTER2-adhoc_query     topic         0.0362             -0.0170
+SPECTER2-adhoc_query       era         0.0093             -0.0044
+            NV-Embed     topic         0.0938              0.1107
+            NV-Embed       era        -0.0302              0.0115
+
+figure written to figures/embedding_umap.png
+tables written to results/silhouette_scores.csv and results/umap_coordinates.csv
+DONE

@@ -1,0 +1,31 @@
+hypothesis,rank,specter2_pmid,specter2_cosine,specter2_title,nvembed_pmid,nvembed_cosine,nvembed_title,s2_paper_also_in_nv_top5,nv_paper_also_in_s2_top5
+S1,1,22397651,0.8232,Donepezil and memantine for moderate-to-severe Alzheimer's d,9443470,0.7342,"A 24-week, double-blind, placebo-controlled trial of donepez",True,True
+S1,2,9443470,0.8229,"A 24-week, double-blind, placebo-controlled trial of donepez",22397651,0.6785,Donepezil and memantine for moderate-to-severe Alzheimer's d,True,True
+S1,3,26402769,0.8173,Cognitive Impairment Precedes and Predicts Functional Impair,20825496,0.6283,Donepezil treatment in Alzheimer's disease patients with and,False,False
+S1,4,15537482,0.8142,Effects of galantamine in patients with mild Alzheimer's dis,25596420,0.603,Donepezil decreases annual rate of hippocampal atrophy in su,False,False
+S1,5,12672860,0.8068,Memantine in moderate-to-severe Alzheimer's disease.,26402762,0.5788,APOE-ɛ4 Carrier Status and Donepezil Response in Patients wi,False,False
+S2,1,38381674,0.8254,Biomarker Changes during 20 Years Preceding Alzheimer's Dise,38381674,0.6212,Biomarker Changes during 20 Years Preceding Alzheimer's Dise,True,True
+S2,2,39044488,0.8247,Amyloid and Tau Prediction of Cognitive and Functional Decli,30654834,0.5952,Prevalence of abnormal Alzheimer's disease biomarkers in pat,True,False
+S2,3,26401704,0.8186,Correlations between Alzheimer's Disease Cerebrospinal Fluid,39044488,0.5706,Amyloid and Tau Prediction of Cognitive and Functional Decli,True,True
+S2,4,28059783,0.8146,Improved Cerebrospinal Fluid-Based Discrimination between Al,28059783,0.5679,Improved Cerebrospinal Fluid-Based Discrimination between Al,True,True
+S2,5,22431837,0.8141,Antioxidants for Alzheimer disease: a randomized clinical tr,26401704,0.5671,Correlations between Alzheimer's Disease Cerebrospinal Fluid,False,True
+S3,1,12765607,0.8468,Antibodies against beta-amyloid slow cognitive decline in Al,12765607,0.7468,Antibodies against beta-amyloid slow cognitive decline in Al,True,True
+S3,2,26402769,0.8119,Cognitive Impairment Precedes and Predicts Functional Impair,37966285,0.698,Two Phase 3 Trials of Gantenerumab in Early Alzheimer's Dise,False,False
+S3,3,25301682,0.8025,Longitudinal plasma amyloid beta in Alzheimer's disease clin,37458272,0.6735,Trial of Solanezumab in Preclinical Alzheimer's Disease.,False,False
+S3,4,34807243,0.7982,Amyloid-Related Imaging Abnormalities in 2 Phase 3 Studies E,35542991,0.6573,Two Randomized Phase 3 Studies of Aducanumab in Early Alzhei,False,False
+S3,5,41082199,0.7966,Posttreatment Amyloid Levels and Clinical Outcomes Following,36449413,0.6536,Lecanemab in Early Alzheimer's Disease.,False,False
+W1,1,41326666,0.8339,Liraglutide in mild to moderate Alzheimer's disease: a phase,41326666,0.8077,Liraglutide in mild to moderate Alzheimer's disease: a phase,True,True
+W1,2,30947755,0.8053,Clinical and biological effects of long-term lithium treatme,31518224,0.6665,A Pilot Study of Exenatide Actions in Alzheimer's Disease.,False,False
+W1,3,21525519,0.8053,Disease-modifying properties of long-term lithium treatment ,39780249,0.5696,"evoke and evoke+: design of two large-scale, double-blind, p",False,False
+W1,4,9521253,0.8009,L-deprenyl in Alzheimer's disease: cognitive and behavioral ,20733306,0.5388,Rosiglitazone monotherapy in mild-to-moderate Alzheimer's di,False,False
+W1,5,38849944,0.7977,Effects of intensive lifestyle changes on the progression of,12765607,0.512,Antibodies against beta-amyloid slow cognitive decline in Al,False,False
+W2,1,28039287,0.7999,Vascular biomarkers to predict response to exercise in Alzhe,28039287,0.659,Vascular biomarkers to predict response to exercise in Alzhe,True,True
+W2,2,38849944,0.7959,Effects of intensive lifestyle changes on the progression of,34093436,0.6187,Effects of Aerobic Exercise Training on Systemic Biomarkers ,True,False
+W2,3,28585932,0.7905,Plasma REST: a novel candidate biomarker of Alzheimer's dise,38849944,0.5418,Effects of intensive lifestyle changes on the progression of,False,True
+W2,4,26402769,0.7806,Cognitive Impairment Precedes and Predicts Functional Impair,37730689,0.5207,Neuron-derived extracellular vesicles in blood reveal effect,False,True
+W2,5,37730689,0.7784,Neuron-derived extracellular vesicles in blood reveal effect,32925066,0.5109,Can Alzheimer's Disease Be Prevented? First Evidence from Sp,True,False
+U,1,39800452,0.7935,Blarcamesine for the treatment of Early Alzheimer's Disease:,12765607,0.4731,Antibodies against beta-amyloid slow cognitive decline in Al,False,True
+U,2,37095250,0.7933,Tau-targeting antisense oligonucleotide MAPT(Rx) in mild Alz,22431837,0.4523,Antioxidants for Alzheimer disease: a randomized clinical tr,False,False
+U,3,35811518,0.7933,Precision Medicine Approach to Alzheimer's Disease: Successf,35811518,0.4149,Precision Medicine Approach to Alzheimer's Disease: Successf,True,True
+U,4,12765607,0.7929,Antibodies against beta-amyloid slow cognitive decline in Al,28381506,0.4082,A phase 3 trial of IV immunoglobulin for Alzheimer disease.,True,False
+U,5,36094645,0.7929,Association of Amyloid Reduction After Donanemab Treatment W,31686093,0.4052,"Randomized, Placebo Controlled Trial of NPT088, A Phage-Deri",False,False

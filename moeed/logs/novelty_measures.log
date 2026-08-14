@@ -1,0 +1,70 @@
+
+==============================================================================
+SPECTER2_proximity
+==============================================================================
+paper-to-paper similarity percentiles used as 'close' thresholds:
+   p90: 0.9177
+   p95: 0.9260
+   p99: 0.9423
+
+==============================================================================
+NVEmbed_uninstructed
+==============================================================================
+paper-to-paper similarity percentiles used as 'close' thresholds:
+   p90: 0.5809
+   p95: 0.6264
+   p99: 0.7306
+
+==============================================================================
+COVERAGE (ground truth, most covered first)
+==============================================================================
+   S2(57) > S1(48) > S3(37) > W1(7) > W2(3) > U(0)
+
+==============================================================================
+SPECTER2_proximity: novelty ordering under each measure (least novel first)
+==============================================================================
+  topk_1         rho_vs_coverage -0.371   W1 < S3 < S1 < S2 < U < W2 <-- BRIEF'S FORMULA
+  topk_2         rho_vs_coverage -0.371   W1 < S3 < S1 < S2 < U < W2
+  topk_3         rho_vs_coverage -0.371   W1 < S3 < S1 < S2 < U < W2
+  topk_5         rho_vs_coverage -0.371   W1 < S3 < S1 < S2 < U < W2
+  topk_10        rho_vs_coverage -0.486   S3 < W1 < S2 < S1 < U < W2
+  topk_20        rho_vs_coverage -0.257   S3 < W1 < S2 < U < S1 < W2
+  density_p90    rho_vs_coverage -0.754   S3 < S1 < S2 < W1 < U < W2
+  density_p95    rho_vs_coverage -0.555   W1 < S1 < S2 < S3 < W2 < U
+  density_p99    rho_vs_coverage +0.000   W1 < S3 < S2 < S1 < W2 < U
+  centroid       rho_vs_coverage +0.200   S3 < U < W1 < S1 < S2 < W2
+
+  slope k=1 -> k=10 (large slope = one isolated close paper):
+    S1  coverage  48  k1 0.0640  k10 0.0809  slope +0.0169
+    S2  coverage  57  k1 0.0650  k10 0.0806  slope +0.0156
+    S3  coverage  37  k1 0.0533  k10 0.0758  slope +0.0225
+    W1  coverage   7  k1 0.0493  k10 0.0786  slope +0.0293
+    W2  coverage   3  k1 0.0778  k10 0.0933  slope +0.0155
+    U   coverage   0  k1 0.0749  k10 0.0839  slope +0.0090
+
+==============================================================================
+NVEmbed_uninstructed: novelty ordering under each measure (least novel first)
+==============================================================================
+  topk_1         rho_vs_coverage -0.200   W1 < S3 < S1 < W2 < S2 < U <-- BRIEF'S FORMULA
+  topk_2         rho_vs_coverage -0.200   W1 < S3 < S1 < W2 < S2 < U
+  topk_3         rho_vs_coverage -0.486   S3 < W1 < S1 < S2 < W2 < U
+  topk_5         rho_vs_coverage -0.486   S3 < W1 < S1 < S2 < W2 < U
+  topk_10        rho_vs_coverage -0.600   S3 < S1 < W1 < S2 < W2 < U
+  topk_20        rho_vs_coverage -0.600   S3 < S1 < W1 < S2 < W2 < U
+  density_p90    rho_vs_coverage -0.177   S3 < S1 < W1 < W2 < S2 < U
+  density_p95    rho_vs_coverage -0.293   S1 < S3 < W1 < S2 < W2 < U
+  density_p99    rho_vs_coverage +0.131   W1 < S1 < S2 < S3 < W2 < U
+  centroid       rho_vs_coverage -0.543   S3 < W1 < S2 < S1 < W2 < U
+
+  slope k=1 -> k=10 (large slope = one isolated close paper):
+    S1  coverage  48  k1 0.3550  k10 0.4514  slope +0.0964
+    S2  coverage  57  k1 0.4341  k10 0.4852  slope +0.0511
+    S3  coverage  37  k1 0.3156  k10 0.3981  slope +0.0825
+    W1  coverage   7  k1 0.2662  k10 0.4664  slope +0.2002
+    W2  coverage   3  k1 0.3952  k10 0.5153  slope +0.1201
+    U   coverage   0  k1 0.5497  k10 0.5867  slope +0.0370
+
+figure written to figures/novelty_vs_k.png
+
+tables written to results/novelty_measures.csv and novelty_k_curves.csv
+DONE

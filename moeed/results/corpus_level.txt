@@ -1,0 +1,3 @@
+distance_matrix_spearman: 0.6387
+loo_B_s2_samecond: mean 0.0593 median 0.0624 min 0.0141 max 0.0986
+loo_NVp_samecond: mean 0.2539 median 0.2587 min 0.0378 max 0.5592

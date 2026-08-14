@@ -1,0 +1,7 @@
+model,colouring,silhouette_2D,silhouette_highdim
+SPECTER2-proximity,topic,-0.0375,-0.0009
+SPECTER2-proximity,era,-0.034,-0.0212
+SPECTER2-adhoc_query,topic,0.0362,-0.017
+SPECTER2-adhoc_query,era,0.0093,-0.0044
+NV-Embed,topic,0.0938,0.1107
+NV-Embed,era,-0.0302,0.0115

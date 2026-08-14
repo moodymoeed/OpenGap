@@ -1,0 +1,37 @@
+config,hypothesis,novelty_raw,novelty_top5mean,z_max,nearest_pmid,nearest_title,corpus_percentile
+A_s2_readme,S1,0.1768,0.1831,2.67,22397651,Donepezil and memantine for moderate-to-severe Alzheimer's disease.,
+A_s2_readme,S2,0.1746,0.1805,2.8,38381674,Biomarker Changes during 20 Years Preceding Alzheimer's Disease.,
+A_s2_readme,S3,0.1532,0.1888,4.07,12765607,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.,
+A_s2_readme,W1,0.1661,0.1914,3.83,41326666,Liraglutide in mild to moderate Alzheimer's disease: a phase 2b clinical trial.,
+A_s2_readme,W2,0.2001,0.2109,3.39,28039287,Vascular biomarkers to predict response to exercise in Alzheimer's disease: the ,
+A_s2_readme,U,0.2065,0.2068,1.8,39800452,Blarcamesine for the treatment of Early Alzheimer's Disease: Results from the AN,
+B_s2_samecond,S1,0.064,0.0757,3.07,9443470,"A 24-week, double-blind, placebo-controlled trial of donepezil in patients with ",52.1
+B_s2_samecond,S2,0.065,0.0768,2.98,38381674,Biomarker Changes during 20 Years Preceding Alzheimer's Disease.,53.0
+B_s2_samecond,S3,0.0533,0.0722,3.0,12765607,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.,32.4
+B_s2_samecond,W1,0.0493,0.072,3.59,41326666,Liraglutide in mild to moderate Alzheimer's disease: a phase 2b clinical trial.,27.9
+B_s2_samecond,W2,0.0778,0.0848,3.37,28039287,Vascular biomarkers to predict response to exercise in Alzheimer's disease: the ,82.6
+B_s2_samecond,U,0.0749,0.0807,2.21,36730056,"Tilavonemab in early Alzheimer's disease: results from a phase 2, randomized, do",78.5
+C_s2_qryboth,S1,0.1629,0.1679,2.9,20825496,Donepezil treatment in Alzheimer's disease patients with and without cerebrovasc,
+C_s2_qryboth,S2,0.1566,0.1728,3.25,38381674,Biomarker Changes during 20 Years Preceding Alzheimer's Disease.,
+C_s2_qryboth,S3,0.1533,0.1866,3.84,12765607,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.,
+C_s2_qryboth,W1,0.1333,0.1662,4.38,41326666,Liraglutide in mild to moderate Alzheimer's disease: a phase 2b clinical trial.,
+C_s2_qryboth,W2,0.1708,0.1828,3.3,28039287,Vascular biomarkers to predict response to exercise in Alzheimer's disease: the ,
+C_s2_qryboth,U,0.2059,0.2116,2.61,35811518,Precision Medicine Approach to Alzheimer's Disease: Successful Pilot Project.,
+NVi_instructed,S1,0.2658,0.3554,3.99,9443470,"A 24-week, double-blind, placebo-controlled trial of donepezil in patients with ",
+NVi_instructed,S2,0.3788,0.4156,3.69,38381674,Biomarker Changes during 20 Years Preceding Alzheimer's Disease.,
+NVi_instructed,S3,0.2532,0.3141,3.2,12765607,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.,
+NVi_instructed,W1,0.1923,0.3811,6.39,41326666,Liraglutide in mild to moderate Alzheimer's disease: a phase 2b clinical trial.,
+NVi_instructed,W2,0.341,0.4298,4.88,28039287,Vascular biomarkers to predict response to exercise in Alzheimer's disease: the ,
+NVi_instructed,U,0.5269,0.5692,3.31,12765607,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.,
+NVp_samecond,S1,0.355,0.421,3.72,9443470,"A 24-week, double-blind, placebo-controlled trial of donepezil in patients with ",82.6
+NVp_samecond,S2,0.4341,0.4588,3.29,38381674,Biomarker Changes during 20 Years Preceding Alzheimer's Disease.,98.2
+NVp_samecond,S3,0.3156,0.3769,3.26,12765607,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.,68.9
+NVp_samecond,W1,0.2662,0.4168,5.91,41326666,Liraglutide in mild to moderate Alzheimer's disease: a phase 2b clinical trial.,53.4
+NVp_samecond,W2,0.3952,0.4791,5.01,28039287,Vascular biomarkers to predict response to exercise in Alzheimer's disease: the ,92.7
+NVp_samecond,U,0.5497,0.5744,2.96,12765607,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.,99.5
+NVi_2048,S1,0.2388,0.3443,4.28,9443470,"A 24-week, double-blind, placebo-controlled trial of donepezil in patients with ",
+NVi_2048,S2,0.3803,0.4132,3.56,38381674,Biomarker Changes during 20 Years Preceding Alzheimer's Disease.,
+NVi_2048,S3,0.2531,0.3086,3.2,12765607,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.,
+NVi_2048,W1,0.1932,0.3753,6.17,41326666,Liraglutide in mild to moderate Alzheimer's disease: a phase 2b clinical trial.,
+NVi_2048,W2,0.3351,0.4318,4.94,28039287,Vascular biomarkers to predict response to exercise in Alzheimer's disease: the ,
+NVi_2048,U,0.5269,0.5685,3.14,12765607,Antibodies against beta-amyloid slow cognitive decline in Alzheimer's disease.,

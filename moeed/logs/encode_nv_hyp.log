@@ -1,0 +1,18 @@
+6 hypotheses
+  S1: 38 tokens (with instruction)
+  S2: 41 tokens (with instruction)
+  S3: 43 tokens (with instruction)
+  W1: 47 tokens (with instruction)
+  W2: 40 tokens (with instruction)
+  U: 42 tokens (with instruction)
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [03:20<10:02, 200.68s/it]Loading checkpoint shards:  50%|█████     | 2/4 [07:23<07:30, 225.37s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [10:12<03:19, 199.88s/it]Loading checkpoint shards: 100%|██████████| 4/4 [10:43<00:00, 133.13s/it]Loading checkpoint shards: 100%|██████████| 4/4 [10:43<00:00, 160.93s/it]
+/cta/users/moeed.rehman/.cache/huggingface/modules/transformers_modules/nvidia/NV-Embed-v2/3fa59658547db50a1e8e3346cf057fd0c77ed6ef/modeling_nvembed.py:347: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  'input_ids': torch.tensor(batch_dict.get('input_ids').to(batch_dict.get('input_ids')).long()),
+/cta/users/moeed.rehman/.conda/envs/nvembed/lib/python3.11/site-packages/torch/backends/cuda/__init__.py:342: FutureWarning: torch.backends.cuda.sdp_kernel() is deprecated. In the future, this context manager will be removed. Please see, torch.nn.attention.sdpa_kernel() for the new context manager, with updated signature.
+  warnings.warn(
+model loaded, 15.70 GB
+
+instructed   shape (6, 4096)  norms [1. 1. 1. 1. 1. 1.]
+uninstructed shape (6, 4096)  norms [1. 1. 1. 1. 1. 1.]
+
+DONE
