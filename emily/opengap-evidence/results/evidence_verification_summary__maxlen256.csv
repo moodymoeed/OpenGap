@@ -1,6 +1,0 @@
-hypothesis,evidence_score
-[STRONG]Does donepezil improve cognitive function in patients with mild to moderate Alzheimer's disease?,mean=0.856 median=0.856 max=0.872
-[STRONG]Does the accumulation of amyloid-β peptide contribute to memory failure in Alzheimer's disease patients?,mean=0.869 median=0.876 max=0.885
-[WEAKER]Do Omega-3 fatty acids slow cognitive decline in Alzheimer's disease patients?,mean=0.832 median=0.833 max=0.844
-[WEAKER]Do GLP-1 receptor agonists slow cognitive decline in Alzheimer's disease patients?,mean=0.835 median=0.835 max=0.863
-[UNUSUAL]Could antiviral treatment targeting herpes simplex virus slow the progression of Alzheimer's disease?,mean=0.687 median=0.685 max=0.712
