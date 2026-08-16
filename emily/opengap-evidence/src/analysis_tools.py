@@ -366,3 +366,40 @@ def visualize_embedding_vectors(
             "t-SNE",
             f"{plot_filename_prefix}_tsne_3d.html",
         )
+
+def plot_similarity_boxplots(list_of_similarities, filename=None):
+    fig = go.Figure()
+
+    labels = []
+
+    for i, entry in enumerate(list_of_similarities):
+        level = entry["level"]
+        similarities = entry["similarities"]
+
+        # Unique position for every entry
+        label = f"{level} ({i + 1})"
+        labels.append(label)
+
+        fig.add_trace(
+            go.Box(
+                x=[label] * len(similarities),
+                y=similarities,
+                name=label,
+                boxpoints="outliers",
+                hovertemplate=(
+                    f"Level: {level}<br>"
+                    f"Entry: {i + 1}<br>"
+                    "Similarity: %{y}<extra></extra>"
+                ),
+            )
+        )
+
+    fig.update_layout(
+        title="Similarity Distribution",
+        xaxis_title="Level",
+        yaxis_title="Similarity",
+        template="plotly_white",
+        showlegend=False,
+    )
+
+    fig.write_html(filename)

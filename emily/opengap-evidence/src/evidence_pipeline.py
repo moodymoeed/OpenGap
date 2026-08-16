@@ -20,12 +20,12 @@ HOW TO RUN:
 
     The first time you run it, it will download the MedCPT and BioLinkBERT
     models from Hugging Face (a few hundred MB total) -- this only happens
-    once; after that they're cached on your computer.
+    once; after that they're stored on your computer.
 
 REQUIREMENTS (install once with):
     pip install torch transformers pandas
 """
-from analysis_tools import print, visualize_embedding_vectors
+from analysis_tools import print, visualize_embedding_vectors, plot_similarity_boxplots
 print(f"Loading Python packages ...")
 import os
 import pandas as pd
@@ -35,31 +35,88 @@ import torch.nn.functional as F
 from transformers import AutoTokenizer, AutoModel
 import shutil
 from pathlib import Path
+import argparse
+import json
 
-# System Settings
-ANALYSIS_MODE = False
-CSV_PATH = "data/alzheimer_pubmed.csv"
-CPT_MAXLENGTH = 256
-BERT_MAXLENGTH = 256
-MEDCPT_TOP_K = 5
-EVIDENCE_SCORE_SCHEMES = ['mean', 'median', 'max']
-
+DEFAULT_ANALYSIS_MODE = False
+DEFAULT_CSV_PATH = "data/alzheimer_pubmed.csv"
+DEFAULT_CPT_MAXLENGTH = 256
+DEFAULT_BERT_MAXLENGTH = 256
+DEFAULT_MEDCPT_TOP_K = [5, 10, 20]
+DEFAULT_EVIDENCE_SCORE_SCHEMES = ['mean', 'median', 'max']
 # Combine title + abstract into one string per paper. This combined text is
 # what both MedCPT and BioLinkBERT will actually read for each document.
-DOCUMENT_FORMAT_STRING = "%s. %s"
+DEFAULT_DOCUMENT_FORMAT = "%s. %s"
 
 DEFAULT_HYPOTHESES = [
     # Relatively well-established evidence
-    {"level" : "STRONG", "text" : "Does donepezil improve cognitive function in patients with mild to moderate Alzheimer's disease?"},
+    {"level" : "STRONG", "text" : "Does donepezil counter hippocampal volume loss to some extent in Alzheimer's disease patients?"},
     {"level" : "STRONG", "text" : "Does the accumulation of amyloid-β peptide contribute to memory failure in Alzheimer's disease patients?"},
     # Weaker / less-established evidence
     {"level" : "WEAKER", "text" : "Do Omega-3 fatty acids slow cognitive decline in Alzheimer's disease patients?"},
-    {"level" : "WEAKER", "text" : "Do GLP-1 receptor agonists slow cognitive decline in Alzheimer's disease patients?"},
+    {"level" : "WEAKER", "text" : "Do GLP-1 receptor agonists slow cognitive decline in Alzheimer's disease?"},
     # Intentionally unusual / implausible
     {"level" : "UNUSUAL", "text" : "Could antiviral treatment targeting herpes simplex virus slow the progression of Alzheimer's disease?"},
 ]
 
 
+def parse_arguments():
+    parser = argparse.ArgumentParser(
+        description="OpenGap pipeline"
+    )
+
+    parser.add_argument(
+        "--analysis-mode",
+        type=lambda x: x.lower() == "true",
+        default=DEFAULT_ANALYSIS_MODE,
+        help="Run in analysis mode (true/false)."
+    )
+    parser.add_argument(
+        "--csv-path",
+        default=DEFAULT_CSV_PATH,
+        help="Path to the input CSV file."
+    )
+
+    parser.add_argument(
+        "--cpt-maxlength",
+        type=int,
+        default=DEFAULT_CPT_MAXLENGTH,
+        help="Maximum sequence length for MedCPT."
+    )
+
+    parser.add_argument(
+        "--bert-maxlength",
+        type=int,
+        default=DEFAULT_BERT_MAXLENGTH,
+        help="Maximum sequence length for BERT."
+    )
+
+    parser.add_argument(
+        "--medcpt-top-k",
+        type=int,
+        nargs="+",
+        default=DEFAULT_MEDCPT_TOP_K,
+        help="Top-K values for MedCPT."
+    )
+
+    parser.add_argument(
+        "--evidence-score-schemes",
+        nargs="+",
+        default=DEFAULT_EVIDENCE_SCORE_SCHEMES,
+        help="Evidence score aggregation schemes."
+    )
+
+    parser.add_argument(
+    "--document-format",
+    default=DEFAULT_DOCUMENT_FORMAT,
+    help="Format string for documents."
+    )
+
+    parser.add_argument("--hypotheses", type=json.loads, default=DEFAULT_HYPOTHESES, help="Hypotheses as a JSON list.")
+
+    return parser.parse_args()
+
+args = parse_arguments()
 
 def next_subfolder_folder(root_folder = 'results'):
     root = Path(root_folder)
@@ -73,33 +130,31 @@ def next_subfolder_folder(root_folder = 'results'):
 
     # Return the next folder name
     next_number = max(folders, default=0) + 1
-    return f"{next_number:03d}"
-
+    return root_folder / f"{next_number:03d}"
 
 SCRIPT_FOLDER = os.path.dirname(os.path.abspath(__file__))
 RESULTS_FOLDER = (Path(SCRIPT_FOLDER) / "../results").resolve()
 TEMP_FOLDER = (Path(SCRIPT_FOLDER) / "../temp").resolve()
 os.makedirs(RESULTS_FOLDER, exist_ok=True)
 os.makedirs(TEMP_FOLDER, exist_ok=True)
- 
-RESULTS_SUMMARY_FILENAME = f"evidence_verification_summary__maxlen{BERT_MAXLENGTH}.csv"
-RESULTS_DETAILS_FILENAME = f"evidence_verification_detailed__maxlen{BERT_MAXLENGTH}.csv"
+
+RESULTS_SUMMARY_FILENAME = f"evidence_verification_summary.csv"
+RESULTS_DETAILS_FILENAME = f"evidence_verification_detailed.csv"
+RESULTS_SIMILARITIES_FILENAME = f"evidence_verification_similarities_boxplot.html"
 RESULTS_HISTORY_FOLDER = next_subfolder_folder(root_folder = RESULTS_FOLDER)
-RESULTS_LATEST_SUBFOLDER = Path(RESULTS_FOLDER) / 'latest'
+RESULTS_LATEST_SUBFOLDER = RESULTS_FOLDER
 os.makedirs(RESULTS_LATEST_SUBFOLDER, exist_ok=True)
 os.makedirs(RESULTS_HISTORY_FOLDER, exist_ok=True)
 
 # ===========================================================================
 # STEP 0: Load your paper dataset
 # ===========================================================================
-print(f"STEP 0: Loading dataset from {CSV_PATH} ...")
-df = pd.read_csv(CSV_PATH)
-if MEDCPT_TOP_K > len(df):
-    MEDCPT_TOP_K = len(df)
+print(f"STEP 0: Loading dataset from {args.csv_path} ...")
+df = pd.read_csv(args.csv_path)
 print(f"Loaded {len(df)} papers.")
 
 documents = [
-    DOCUMENT_FORMAT_STRING % (title, abstract)
+    args.document_format % (title, abstract)
     for title, abstract in zip(
         df["title"].fillna(""),
         df["abstract"].fillna("")
@@ -108,30 +163,32 @@ documents = [
 
 def encode_documents_with_medcpt(
     texts,
+    max_length,
     batch_size=16,
-    embedding_cache="cpt_all_embeddings",
+    embedding_stored="cpt_all_embeddings"
+
 ):
     """
     Turn a list of document strings into a matrix of embeddings
-    (one row of numbers per document). Done once, up front, for
-    the whole corpus -- this is the "encode documents offline" idea
-    we discussed: it only needs to happen once, not per-search.
+    (one row of numbers per document). Done once for
+    the whole corpus.
 
-    If embedding_cache is provided:
-      - Load embeddings from the cache if it exists.
+    If embedding_stored is provided:
+      - Load embeddings from storage if it exists.
       - Otherwise, compute the embeddings and save them.
 
-    If embedding_cache is None or empty:
+    If embedding_stored is None or empty:
       - Always compute the embeddings from scratch.
     """
-    embedding_cache = Path(TEMP_FOLDER) / f'{embedding_cache}_maxlen{CPT_MAXLENGTH}.pt'    # Load cached embeddings if requested and available
-    if embedding_cache and os.path.exists(embedding_cache):
-        print(f"Loading cached embeddings from: {embedding_cache}")
+    embedding_stored = Path(TEMP_FOLDER) / f'{embedding_stored}_maxlen{args.bert_maxlength}.pt'
+    # Load stored embeddings if requested and available
+    if embedding_stored and os.path.exists(embedding_stored):
+        print(f"Loading stored embeddings from: {embedding_stored}")
         all_embeddings = torch.load(
-            embedding_cache,
+            embedding_stored,
             map_location="cpu",
         )
-        print(f"Loaded cached MedCPT document embeddings with shape: {all_embeddings.shape}")
+        print(f"Loaded stored MedCPT document embeddings with shape: {all_embeddings.shape}")
         return all_embeddings
 
     # Encode documents
@@ -144,7 +201,7 @@ def encode_documents_with_medcpt(
             batch,
             truncation=True,
             padding=True,
-            max_length=CPT_MAXLENGTH,
+            max_length=max_length,
             return_tensors="pt",
         )
 
@@ -161,30 +218,30 @@ def encode_documents_with_medcpt(
 
     all_embeddings = torch.cat(all_embeddings, dim=0).cpu()
 
-    # Save if a cache path was provided
-    if embedding_cache:
-        print(f"Saving embeddings to: {embedding_cache}")
-        torch.save(all_embeddings, embedding_cache)
+    # Save if a storage path was provided
+    if embedding_stored:
+        print(f"Saving embeddings to: {embedding_stored}")
+        torch.save(all_embeddings, embedding_stored)
 
     return all_embeddings
 
 
-def encode_query_with_medcpt(text):
+def encode_query_with_medcpt(text, max_length):
     """Turn a single hypothesis string into one embedding vector."""
     inputs = medcpt_query_tokenizer(
-        [text], truncation=True, padding=True, max_length=CPT_MAXLENGTH, return_tensors="pt"
+        [text], truncation=True, padding=True, max_length=max_length, return_tensors="pt"
     )
     with torch.no_grad():
         outputs = medcpt_query_model(**inputs)
     return outputs.last_hidden_state[:, 0, :]  # shape: (1, hidden_size)
 
 
-def medcpt_retrieve_topk(hypothesis, cpt_all_doc_embeddedings,  top_k=MEDCPT_TOP_K):
+def medcpt_retrieve_topk(hypothesis, cpt_all_doc_embeddedings, top_k, max_length):
     """
     Given a hypothesis, compare it against every precomputed document
     embedding and return the indices + scores of the 5 best matches.
     """
-    query_embedding = encode_query_with_medcpt(hypothesis)
+    query_embedding = encode_query_with_medcpt(hypothesis, max_length=max_length)
     # Dot product between the query vector and every document vector = relevance score
     scores = torch.matmul(query_embedding, cpt_all_doc_embeddedings.T).squeeze(0)
 
@@ -205,7 +262,7 @@ medcpt_doc_model = AutoModel.from_pretrained("ncbi/MedCPT-Article-Encoder")
 medcpt_doc_model.eval()
 
 print("Encoding all papers with MedCPT (one-time cost, only take a few minutes in the first time)...")
-cpt_all_doc_embeddedings = encode_documents_with_medcpt(documents)
+cpt_all_doc_embeddedings = encode_documents_with_medcpt(documents, max_length=args.cpt_maxlength)
 print(f"Done. Embedding matrix shape: {tuple(cpt_all_doc_embeddedings.shape)}")
 
 
@@ -214,7 +271,7 @@ print(f"Done. Embedding matrix shape: {tuple(cpt_all_doc_embeddedings.shape)}")
 # ===========================================================================
 print("STEP 2: Loading BioLinkBERT...")
 
-def encode_with_biolinkbert(text, max_length=BERT_MAXLENGTH):
+def encode_with_biolinkbert(text, max_length):
     """
     Turn one piece of text into one embedding vector using mean pooling
     (averaging together the vectors of every token, ignoring padding).
@@ -232,7 +289,8 @@ def encode_with_biolinkbert(text, max_length=BERT_MAXLENGTH):
 
 def encode_documents_with_biolinkbert(
     texts,
-    embedding_cache="bert_all_embeddings",
+    max_length,
+    embedding_stored="bert_all_embeddings",
 ):
     """
     Turn a list of document strings into a matrix of embeddings
@@ -240,24 +298,24 @@ def encode_documents_with_biolinkbert(
     the whole corpus -- this is the "encode documents offline" idea
     we discussed: it only needs to happen once, not per-search.
 
-    If embedding_cache is provided:
-      - Load embeddings from the cache if it exists.
+    If embedding_stored is provided:
+      - Load embeddings from storage if it exists.
       - Otherwise, compute the embeddings and save them.
 
-    If embedding_cache is None or empty:
+    If embedding_stored is None or empty:
       - Always compute the embeddings from scratch.
     """
 
-    embedding_cache = Path(TEMP_FOLDER) / f'{embedding_cache}_maxlen{BERT_MAXLENGTH}.pt'
-    
-    # Load cached embeddings if requested and available
-    if embedding_cache and os.path.exists(embedding_cache):
-        print(f"Loading cached embeddings from: {embedding_cache}")
+    embedding_stored = Path(TEMP_FOLDER) / f'{embedding_stored}_maxlen{max_length}.pt'
+
+    # Load stored embeddings if requested and available
+    if embedding_stored and os.path.exists(embedding_stored):
+        print(f"Loading stored embeddings from: {embedding_stored}")
         all_embeddings = torch.load(
-            embedding_cache,
+            embedding_stored,
             map_location="cpu",
         )
-        print(f"Loaded cached BERT document embeddings with shape: {all_embeddings.shape}")
+        print(f"Loaded stored BERT document embeddings with shape: {all_embeddings.shape}")
         return all_embeddings
 
     # Encode documents
@@ -265,15 +323,15 @@ def encode_documents_with_biolinkbert(
 
     count = 0
     for text in texts:
-        all_embeddings = torch.cat([all_embeddings, encode_with_biolinkbert(text)], dim=0)
+        all_embeddings = torch.cat([all_embeddings, encode_with_biolinkbert(text, max_length=args.bert_maxlength)], dim=0)
         count = count + 1
         if count % 50 == 0:
             print(f"  encoded {count} / {len(texts)} papers")
 
-    # Save if a cache path was provided
-    if embedding_cache:
-        print(f"Saving embeddings to: {embedding_cache}")
-        torch.save(all_embeddings, embedding_cache)
+    # Save if a storage path was provided
+    if embedding_stored:
+        print(f"Saving embeddings to: {embedding_stored}")
+        torch.save(all_embeddings, embedding_stored)
 
     return all_embeddings
 
@@ -286,7 +344,7 @@ biolinkbert_tokenizer = AutoTokenizer.from_pretrained("michiyasunaga/BioLinkBERT
 biolinkbert_model = AutoModel.from_pretrained("michiyasunaga/BioLinkBERT-base")
 biolinkbert_model.eval()
 print("Encoding all papers with BioLinkBERT (one-time cost, only take a few minutes in the first time)...")
-bert_all_doc_embeddedings = encode_documents_with_biolinkbert(documents)
+bert_all_doc_embeddedings = encode_documents_with_biolinkbert(documents, max_length = args.bert_maxlength)
 print(f"Done. Embedding matrix shape: {tuple(bert_all_doc_embeddedings.shape)}")
 
 
@@ -295,9 +353,9 @@ print(f"Done. Embedding matrix shape: {tuple(bert_all_doc_embeddedings.shape)}")
 # ===========================================================================
 print("STEP 3: Full evidence pipeline for retrieve -> score -> average")
 
-def evaluate_hypothesis(hypothesis, cpt_all_doc_embeddedings, bert_all_doc_embeddedings):
-    topk_indices, retrieval_scores = medcpt_retrieve_topk(hypothesis, cpt_all_doc_embeddedings)
-    hypothesis_embedding = encode_with_biolinkbert(hypothesis)
+def evaluate_hypothesis(hypothesis, cpt_all_doc_embeddedings, bert_all_doc_embeddedings, medcpt_top_k):
+    topk_indices, retrieval_scores = medcpt_retrieve_topk(hypothesis, cpt_all_doc_embeddedings, top_k = medcpt_top_k, max_length=args.cpt_maxlength)
+    hypothesis_embedding = encode_with_biolinkbert(hypothesis, max_length=args.bert_maxlength)
 
     detailed_rows = []
     similarities = []
@@ -316,7 +374,7 @@ def evaluate_hypothesis(hypothesis, cpt_all_doc_embeddedings, bert_all_doc_embed
         })
 
     evidence_score = ''
-    for scheme in EVIDENCE_SCORE_SCHEMES:
+    for scheme in args.evidence_score_schemes:
         if 'median' == scheme:
             score = np.median(similarities)
         elif 'max' == scheme:
@@ -325,7 +383,7 @@ def evaluate_hypothesis(hypothesis, cpt_all_doc_embeddedings, bert_all_doc_embed
             score = sum(similarities) / len(similarities)
         evidence_score = evidence_score + f"{scheme}={score:.3f} "
 
-    return detailed_rows, evidence_score.strip(), topk_indices
+    return detailed_rows, evidence_score.strip(), topk_indices, similarities
 
 
 # ===========================================================================
@@ -334,45 +392,65 @@ def evaluate_hypothesis(hypothesis, cpt_all_doc_embeddedings, bert_all_doc_embed
 hypotheses = DEFAULT_HYPOTHESES
 print("STEP 4: Testing the evidence pipeline with {len(hypotheses)} hypotheses ...")
 
-all_detailed_rows = []
-summary_rows = []
-query_index = 0
+for medcpt_top_k in args.medcpt_top_k:
+    print("", show_time = False)
 
-for h in hypotheses:
-    print(f"Evaluating hypothesis: [{h['level']}]{h['text']}")
-    detailed_rows, evidence_score, topk_indices = evaluate_hypothesis(h['text'], cpt_all_doc_embeddedings, bert_all_doc_embeddedings)
-    all_detailed_rows.extend(detailed_rows)
-    summary_rows.append({
-        "hypothesis": f"[{h['level']}]{h['text']}",
-        "evidence_score": evidence_score
-    })
-    print(f"  Evidence Score: {evidence_score}")
+    if medcpt_top_k > len(cpt_all_doc_embeddedings):
+        medcpt_top_k = len(cpt_all_doc_embeddedings)
+    
+    print(f">>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> top-{medcpt_top_k} Med-CPT retrivied papers >>>>>>>>>>>>>>>>>>>>>>>>>>>>")
 
-    query_index = query_index + 1
-    if ANALYSIS_MODE:
-        visualize_embedding_vectors(encode_query_with_medcpt(h['text']), cpt_all_doc_embeddedings, topk_indices = topk_indices, plot_filename_prefix=f"{RESULTS_HISTORY_FOLDER}/plot_medcpt_query{query_index}")
-        visualize_embedding_vectors(encode_with_biolinkbert(h['text']), bert_all_doc_embeddedings, topk_indices = topk_indices, plot_filename_prefix=f"{RESULTS_HISTORY_FOLDER}/plot_bert_query{query_index}")
+    all_detailed_rows = []
+    summary_rows = []
+    query_index = 0
 
-# ===========================================================================
-# STEP 5: Save results
-# ===========================================================================
+    list_similarities = []
 
-print("Step 5: Saving results of summary and details ...")
+    for h in hypotheses:
+        print(f"Evaluating hypothesis: [{h['level']}]{h['text']}")
+        detailed_rows, evidence_score, topk_indices, similarities = evaluate_hypothesis(
+            h['text'], cpt_all_doc_embeddedings, bert_all_doc_embeddedings, medcpt_top_k = medcpt_top_k)
 
-detailed_df = pd.DataFrame(all_detailed_rows)
-detailed_df.to_csv(Path(RESULTS_HISTORY_FOLDER) / RESULTS_DETAILS_FILENAME, index=False)
+        all_detailed_rows.extend(detailed_rows)
+        summary_rows.append({
+            "hypothesis": f"[{h['level']}]{h['text']}",
+            "evidence_score": evidence_score
+        })
+        list_similarities.append({'level': h['level'], "similarities" : similarities})
+        print(f"  Evidence Score: {evidence_score}")
 
-summary_df = pd.DataFrame(summary_rows)
-summary_df.to_csv(Path(RESULTS_HISTORY_FOLDER) / RESULTS_SUMMARY_FILENAME, index=False)
+        query_index = query_index + 1
+        if args.analysis_mode:
+            visualize_embedding_vectors(encode_query_with_medcpt(h['text'], max_length=args.cpt_maxlength), cpt_all_doc_embeddedings, topk_indices = topk_indices, plot_filename_prefix=f"{RESULTS_HISTORY_FOLDER}/plot_medcpt_query{query_index}")
+            visualize_embedding_vectors(encode_with_biolinkbert(h['text'], max_length=args.bert_maxlength), bert_all_doc_embeddedings, topk_indices = topk_indices, plot_filename_prefix=f"{RESULTS_HISTORY_FOLDER}/plot_bert_query{query_index}")
 
-print(
-"=" * 60 + 
-f"\nDONE. Results saved to" +
-f"\n{Path(RESULTS_HISTORY_FOLDER) / RESULTS_DETAILS_FILENAME} -> the Top-{MEDCPT_TOP_K} papers + both scores, for every hypothesis" +
-f"\n{Path(RESULTS_HISTORY_FOLDER) / RESULTS_SUMMARY_FILENAME} -> one Evidence Score per hypothesis" +
-"\n" + "=" * 60 +
-"\nSummary table:" +
-summary_df.to_string(index=False)
-)
+
+    # ===========================================================================
+    # STEP 5: Save results
+    # ===========================================================================
+
+    print("", show_time = False)
+    print("Saving results of summary and details ...")
+    topk_results_details_filename = f"top{medcpt_top_k}_{RESULTS_DETAILS_FILENAME}"
+    topk_results_summary_filename = f"top{medcpt_top_k}_{RESULTS_SUMMARY_FILENAME}"
+    topk_results_boxplot_filename = f"top{medcpt_top_k}_{RESULTS_SIMILARITIES_FILENAME}"
+
+    detailed_df = pd.DataFrame(all_detailed_rows)
+    detailed_df.to_csv(Path(RESULTS_HISTORY_FOLDER) / topk_results_details_filename, index=False)
+
+    summary_df = pd.DataFrame(summary_rows)
+    summary_df.to_csv(Path(RESULTS_HISTORY_FOLDER) / topk_results_summary_filename, index=False)
+
+    plot_similarity_boxplots(list_similarities, Path(RESULTS_HISTORY_FOLDER) / topk_results_boxplot_filename)
+    print(
+    "=" * 60 + 
+    f"\n{Path(RESULTS_HISTORY_FOLDER) / topk_results_details_filename} -> the top-{medcpt_top_k} papers + both scores, for every hypothesis" +
+    f"\n{Path(RESULTS_HISTORY_FOLDER) / topk_results_summary_filename} -> one Evidence Score per hypothesis" +
+    "\n" + "=" * 60 +
+    f"\nSummary table for the BioLinkBERT evidence scores of top-{medcpt_top_k} Med-CPT retrivied papers:", show_time = False)
+
+    print(summary_df.to_string(index=False), show_time=False)
 
 shutil.copytree(RESULTS_HISTORY_FOLDER, RESULTS_LATEST_SUBFOLDER, dirs_exist_ok=True)
+
+print("DONE!")
