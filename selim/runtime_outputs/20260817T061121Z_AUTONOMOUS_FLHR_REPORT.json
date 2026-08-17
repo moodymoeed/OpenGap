@@ -1,0 +1,67 @@
+{
+  "evaluation": "autonomous one-shot OpenGap gap generation",
+  "dataset": "opengap_ad_final_frozen",
+  "rules_file": "170826090301_r[1,2,3]_n1000_exp_s12_rules.json",
+  "cutoff": 2023,
+  "history_policy": "timestamp < 2023",
+  "future_evaluation_period": "2023+",
+  "important_note": "No future test (head, relation) queries are supplied. Subjects and base head relations are enumerated from historical graph/rule state. Predictions already known before cutoff are removed.",
+  "rule_filter": {
+    "min_conf": 0.01,
+    "min_body_supp": 2,
+    "lengths": [
+      1,
+      2,
+      3
+    ]
+  },
+  "enumeration": {
+    "historical_subjects": 252,
+    "base_head_relations_with_rules": 4,
+    "subject_relation_contexts_attempted": 1008,
+    "contexts_with_any_rule_candidate": 433,
+    "unique_missing_triples_generated": 10359
+  },
+  "topn_flhr": [
+    {
+      "N": 10,
+      "actual_predictions_available": 10,
+      "future_hits_2023plus": 1,
+      "autonomous_flhr_2023plus": 0.1,
+      "future_hits_2023_2025": 1,
+      "autonomous_flhr_2023_2025": 0.1,
+      "distinct_head_entities": 8,
+      "distinct_relations": 2
+    },
+    {
+      "N": 25,
+      "actual_predictions_available": 25,
+      "future_hits_2023plus": 2,
+      "autonomous_flhr_2023plus": 0.08,
+      "future_hits_2023_2025": 2,
+      "autonomous_flhr_2023_2025": 0.08,
+      "distinct_head_entities": 15,
+      "distinct_relations": 2
+    },
+    {
+      "N": 50,
+      "actual_predictions_available": 50,
+      "future_hits_2023plus": 3,
+      "autonomous_flhr_2023plus": 0.06,
+      "future_hits_2023_2025": 3,
+      "autonomous_flhr_2023_2025": 0.06,
+      "distinct_head_entities": 24,
+      "distinct_relations": 2
+    },
+    {
+      "N": 100,
+      "actual_predictions_available": 100,
+      "future_hits_2023plus": 4,
+      "autonomous_flhr_2023plus": 0.04,
+      "future_hits_2023_2025": 4,
+      "autonomous_flhr_2023_2025": 0.04,
+      "distinct_head_entities": 44,
+      "distinct_relations": 2
+    }
+  ]
+}

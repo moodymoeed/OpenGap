@@ -1,0 +1,152 @@
+{
+  "key_warning": "Raw grounding counts are not evidence of robust rules by themselves. A domain hub can create many paths. Interpret counts together with endpoint diversity, year diversity and hub concentration.",
+  "top_train_hubs": [
+    {
+      "entity_key": "Disease:D000544",
+      "entity_name": "Alzheimer Disease",
+      "entity_type": "Disease",
+      "incident_temporal_facts": 214,
+      "distinct_neighbors": 130,
+      "relation_mix": "{\"ASSOCIATE\": 71, \"NEGATIVE_CORRELATE\": 135, \"POSITIVE_CORRELATE\": 8}"
+    },
+    {
+      "entity_key": "Gene:351",
+      "entity_name": "APP",
+      "entity_type": "Gene",
+      "incident_temporal_facts": 42,
+      "distinct_neighbors": 28,
+      "relation_mix": "{\"ASSOCIATE\": 20, \"NEGATIVE_CORRELATE\": 21, \"POSITIVE_CORRELATE\": 1}"
+    },
+    {
+      "entity_key": "Disease:D003072",
+      "entity_name": "Cognition Disorders",
+      "entity_type": "Disease",
+      "incident_temporal_facts": 25,
+      "distinct_neighbors": 20,
+      "relation_mix": "{\"ASSOCIATE\": 4, \"NEGATIVE_CORRELATE\": 12, \"POSITIVE_CORRELATE\": 9}"
+    },
+    {
+      "entity_key": "Chemical:D000077265",
+      "entity_name": "Donepezil",
+      "entity_type": "Chemical",
+      "incident_temporal_facts": 24,
+      "distinct_neighbors": 15,
+      "relation_mix": "{\"ASSOCIATE\": 1, \"COMPARE\": 2, \"COTREAT\": 2, \"NEGATIVE_CORRELATE\": 15, \"POSITIVE_CORRELATE\": 4}"
+    },
+    {
+      "entity_key": "Chemical:C550616",
+      "entity_name": "solanezumab",
+      "entity_type": "Chemical",
+      "incident_temporal_facts": 22,
+      "distinct_neighbors": 10,
+      "relation_mix": "{\"COMPARE\": 1, \"NEGATIVE_CORRELATE\": 16, \"POSITIVE_CORRELATE\": 5}"
+    },
+    {
+      "entity_key": "Disease:D003704",
+      "entity_name": "Dementia",
+      "entity_type": "Disease",
+      "incident_temporal_facts": 21,
+      "distinct_neighbors": 20,
+      "relation_mix": "{\"ASSOCIATE\": 5, \"NEGATIVE_CORRELATE\": 16}"
+    },
+    {
+      "entity_key": "Gene:4137",
+      "entity_name": "MAPT",
+      "entity_type": "Gene",
+      "incident_temporal_facts": 19,
+      "distinct_neighbors": 11,
+      "relation_mix": "{\"ASSOCIATE\": 13, \"NEGATIVE_CORRELATE\": 5, \"POSITIVE_CORRELATE\": 1}"
+    },
+    {
+      "entity_key": "Chemical:C000613570",
+      "entity_name": "verubecestat",
+      "entity_type": "Chemical",
+      "incident_temporal_facts": 18,
+      "distinct_neighbors": 10,
+      "relation_mix": "{\"ASSOCIATE\": 1, \"NEGATIVE_CORRELATE\": 8, \"POSITIVE_CORRELATE\": 9}"
+    },
+    {
+      "entity_key": "Chemical:D018967",
+      "entity_name": "Risperidone",
+      "entity_type": "Chemical",
+      "incident_temporal_facts": 15,
+      "distinct_neighbors": 11,
+      "relation_mix": "{\"ASSOCIATE\": 1, \"COMPARE\": 2, \"NEGATIVE_CORRELATE\": 11, \"POSITIVE_CORRELATE\": 1}"
+    },
+    {
+      "entity_key": "Chemical:D008094",
+      "entity_name": "Lithium",
+      "entity_type": "Chemical",
+      "incident_temporal_facts": 15,
+      "distinct_neighbors": 7,
+      "relation_mix": "{\"NEGATIVE_CORRELATE\": 14, \"POSITIVE_CORRELATE\": 1}"
+    }
+  ],
+  "path_hub_concentration": {
+    "1": {
+      "groundings": 238,
+      "contains_top1_hub_pct": 82.35,
+      "contains_top5_hub_pct": 91.18,
+      "top1_as_intermediate_pct": 0.0,
+      "top5_as_intermediate_pct": 0.0
+    },
+    "2": {
+      "groundings": 515,
+      "contains_top1_hub_pct": 96.31,
+      "contains_top5_hub_pct": 99.22,
+      "top1_as_intermediate_pct": 30.87,
+      "top5_as_intermediate_pct": 52.23
+    },
+    "3": {
+      "groundings": 16962,
+      "contains_top1_hub_pct": 98.8,
+      "contains_top5_hub_pct": 99.91,
+      "top1_as_intermediate_pct": 94.79,
+      "top5_as_intermediate_pct": 97.83
+    }
+  },
+  "rule_pattern_robustness": {
+    "1": {
+      "patterns": 11,
+      "patterns_with_2plus_endpoint_pairs": 5,
+      "patterns_with_3plus_endpoint_pairs": 4,
+      "patterns_with_5plus_endpoint_pairs": 3,
+      "patterns_spanning_2plus_head_years": 5,
+      "patterns_max_pair_share_le_50pct": 3
+    },
+    "2": {
+      "patterns": 29,
+      "patterns_with_2plus_endpoint_pairs": 15,
+      "patterns_with_3plus_endpoint_pairs": 10,
+      "patterns_with_5plus_endpoint_pairs": 4,
+      "patterns_spanning_2plus_head_years": 17,
+      "patterns_max_pair_share_le_50pct": 4
+    },
+    "3": {
+      "patterns": 103,
+      "patterns_with_2plus_endpoint_pairs": 45,
+      "patterns_with_3plus_endpoint_pairs": 32,
+      "patterns_with_5plus_endpoint_pairs": 16,
+      "patterns_spanning_2plus_head_years": 47,
+      "patterns_max_pair_share_le_50pct": 25
+    }
+  },
+  "query_time_new_link_forecastability": {
+    "validation": {
+      "new_links": 20,
+      "strict_query_time_forecastable": 10,
+      "strict_query_time_forecastable_pct": 50.0,
+      "new_links_with_new_head": 8,
+      "new_links_with_new_tail": 3,
+      "new_links_with_new_relation": 0
+    },
+    "test": {
+      "new_links": 60,
+      "strict_query_time_forecastable": 22,
+      "strict_query_time_forecastable_pct": 36.67,
+      "new_links_with_new_head": 31,
+      "new_links_with_new_tail": 11,
+      "new_links_with_new_relation": 0
+    }
+  }
+}

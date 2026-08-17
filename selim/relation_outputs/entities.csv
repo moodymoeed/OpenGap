@@ -1,0 +1,273 @@
+entity_key,entity_name,entity_type
+Chemical:C000591922,brexpiprazole,Chemical
+Chemical:C000600266,aducanumab,Chemical
+Chemical:C000608388,lanabecestat,Chemical
+Chemical:C000612089,lecanemab,Chemical
+Chemical:C000613570,verubecestat,Chemical
+Chemical:C000615233,Carbon-11,Chemical
+Chemical:C000627536,arecoline hydrobromide,Chemical
+Chemical:C000628578,Umibecestat,Chemical
+Chemical:C000628586,tilavonemab,Chemical
+Chemical:C000634104,lemborexant,Chemical
+Chemical:C000655744,azeliragon,Chemical
+Chemical:C000710388,GV-971,Chemical
+Chemical:C006952,cerebrolysin,Chemical
+Chemical:C009217,scyllitol,Chemical
+Chemical:C013835,benphothiamine,Chemical
+Chemical:C041376,rosmarinic acid,Chemical
+Chemical:C050426,huperzine A,Chemical
+Chemical:C052450,physostigmine heptyl,Chemical
+Chemical:C055163,sabeluzole,Chemical
+Chemical:C092280,phenserine,Chemical
+Chemical:C475519,((11)C)PIB,Chemical
+Chemical:C484278,LY 411 575,Chemical
+Chemical:C510793,pimavanserin,Chemical
+Chemical:C520571,tideglusib,Chemical
+Chemical:C526575,masitinib,Chemical
+Chemical:C545186,florbetapir,Chemical
+Chemical:C545458,bapineuzumab,Chemical
+Chemical:C550616,solanezumab,Chemical
+Chemical:C551624,suvorexant,Chemical
+Chemical:C568535,tetrahydro-N N-dimethyl-2 2-diphenyl-3-furanmethanamine hydrochloride,Chemical
+Chemical:C571128,gantenerumab,Chemical
+Chemical:C576396,2-(4'-(5-methylhexahydropyrrolo(3 4-b)pyrrol-1-yl)biphenyl-4-yl)-2H-pyridazin-3-one,Chemical
+Chemical:C584004,ABT-384,Chemical
+Chemical:D000068180,Aripiprazole,Chemical
+Chemical:D000068579,Celecoxib,Chemical
+Chemical:D000068580,Varenicline,Chemical
+Chemical:D000068677,Sildenafil Citrate,Chemical
+Chemical:D000068836,Rivastigmine,Chemical
+Chemical:D000069348,Quetiapine Fumarate,Chemical
+Chemical:D000069439,Dasatinib,Chemical
+Chemical:D000077152,Olanzapine,Chemical
+Chemical:D000077154,Rosiglitazone,Chemical
+Chemical:D000077185,Resveratrol,Chemical
+Chemical:D000077265,Donepezil,Chemical
+Chemical:D000077270,Exenatide,Chemical
+Chemical:D000077287,Levetiracetam,Chemical
+Chemical:D000077610,Bexarotene,Chemical
+Chemical:D000080242,8-Hydroxy-2'-Deoxyguanosine,Chemical
+Chemical:D000089983,Escitalopram,Chemical
+Chemical:D000108,Acetylcarnitine,Chemical
+Chemical:D000109,Acetylcholine,Chemical
+Chemical:D000409,Alanine,Chemical
+Chemical:D001205,Ascorbic Acid,Chemical
+Chemical:D001622,Betaine,Chemical
+Chemical:D002186,Cannabinoids,Chemical
+Chemical:D002784,Cholesterol,Chemical
+Chemical:D003300,Copper,Chemical
+Chemical:D003523,Cycloserine,Chemical
+Chemical:D003534,Cyproterone,Chemical
+Chemical:D003847,Deoxyglucose,Chemical
+Chemical:D003849,Deoxyguanosine,Chemical
+Chemical:D003903,Deuterium,Chemical
+Chemical:D003907,Dexamethasone,Chemical
+Chemical:D004281,Docosahexaenoic Acids,Chemical
+Chemical:D004872,Ergocalciferols,Chemical
+Chemical:D004958,Estradiol,Chemical
+Chemical:D004974,Etazolate,Chemical
+Chemical:D005228,Fatty Acids Essential,Chemical
+Chemical:D005473,Fluoxetine,Chemical
+Chemical:D005702,Galantamine,Chemical
+Chemical:D005947,Glucose,Chemical
+Chemical:D005997,Glycerylphosphorylcholine,Chemical
+Chemical:D005998,Glycine,Chemical
+Chemical:D006220,Haloperidol,Chemical
+Chemical:D006710,Homocysteine,Chemical
+Chemical:D006854,Hydrocortisone,Chemical
+Chemical:D007099,Imipramine,Chemical
+Chemical:D007464,Clioquinol,Chemical
+Chemical:D008055,Lipids,Chemical
+Chemical:D008063,Thioctic Acid,Chemical
+Chemical:D008094,Lithium,Chemical
+Chemical:D008559,Memantine,Chemical
+Chemical:D008774,Methylphenidate,Chemical
+Chemical:D009288,Naproxen,Chemical
+Chemical:D009530,Nicergoline,Chemical
+Chemical:D009538,Nicotine,Chemical
+Chemical:D009841,Oligonucleotides,Chemical
+Chemical:D010710,Phosphates,Chemical
+Chemical:D010713,Phosphatidylcholines,Chemical
+Chemical:D010718,Phosphatidylserines,Chemical
+Chemical:D010743,Phospholipids,Chemical
+Chemical:D010830,Physostigmine,Chemical
+Chemical:D010889,Piracetam,Chemical
+Chemical:D011761,Pyrrolidonecarboxylic Acid,Chemical
+Chemical:D011794,Quercetin,Chemical
+Chemical:D012601,Scopolamine,Chemical
+Chemical:D012642,Selegiline,Chemical
+Chemical:D013109,Sphingomyelins,Chemical
+Chemical:D013619,Tacrine,Chemical
+Chemical:D014280,Triglycerides,Chemical
+Chemical:D014451,Ubiquinone,Chemical
+Chemical:D014527,Uric Acid,Chemical
+Chemical:D014807,Vitamin D,Chemical
+Chemical:D014810,Vitamin E,Chemical
+Chemical:D015118,Eicosapentaenoic Acid,Chemical
+Chemical:D015283,Citalopram,Chemical
+Chemical:D015525,Fatty Acids Omega-3,Chemical
+Chemical:D015735,Mifepristone,Chemical
+Chemical:D015761,4-Aminopyridine,Chemical
+Chemical:D016316,Guanfacine,Chemical
+Chemical:D016376,Oligonucleotides Antisense,Chemical
+Chemical:D017127,Glycation End Products Advanced,Chemical
+Chemical:D018698,Glutamic Acid,Chemical
+Chemical:D018967,Risperidone,Chemical
+Chemical:D019216,Metals Heavy,Chemical
+Chemical:D019782,Riluzole,Chemical
+Chemical:D019788,Fluorodeoxyglucose F18,Chemical
+Chemical:D019821,Simvastatin,Chemical
+Chemical:D020280,Sertraline,Chemical
+Chemical:D024502,alpha-Tocopherol,Chemical
+Chemical:D028441,F2-Isoprostanes,Chemical
+Chemical:D054709,Lecithins,Chemical
+Chemical:D064586,Selenic Acid,Chemical
+Disease:C000718787,AA amyloidosis,Disease
+Disease:C536598,Alzheimer disease familial type 3,Disease
+Disease:C536741,Wolffian tumor,Disease
+Disease:C537849,Norrie disease,Disease
+Disease:C537863,Ocular Albinism type 1,Disease
+Disease:C538175,Acquired ichthyosis,Disease
+Disease:C564543,Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies,Disease
+Disease:C566985,Microphthalmia Syndromic 10,Disease
+Disease:D000067073,Psychological Trauma,Disease
+Disease:D000067251,Symptom Flare Up,Disease
+Disease:D000080324,Choroidal Effusions,Disease
+Disease:D000090862,Neuroinflammatory Diseases,Disease
+Disease:D000544,Alzheimer Disease,Disease
+Disease:D000690,Amyotrophic Lateral Sclerosis,Disease
+Disease:D000855,Anorexia,Disease
+Disease:D001007,Anxiety,Disease
+Disease:D001068,Feeding and Eating Disorders,Disease
+Disease:D001072,Apraxias,Disease
+Disease:D001284,Atrophy,Disease
+Disease:D001327,Autoimmune Diseases,Disease
+Disease:D001523,Mental Disorders,Disease
+Disease:D001714,Bipolar Disorder,Disease
+Disease:D001927,Brain Diseases,Disease
+Disease:D001929,Brain Edema,Disease
+Disease:D001991,Bronchitis,Disease
+Disease:D002494,Central Nervous System Infections,Disease
+Disease:D003072,Cognition Disorders,Disease
+Disease:D003480,Cushing Syndrome,Disease
+Disease:D003643,Death,Disease
+Disease:D003704,Dementia,Disease
+Disease:D003865,Depressive Disorder Major,Disease
+Disease:D003866,Depressive Disorder,Disease
+Disease:D003920,Diabetes Mellitus,Disease
+Disease:D003924,Diabetes Mellitus Type 2,Disease
+Disease:D003967,Diarrhea,Disease
+Disease:D004244,Dizziness,Disease
+Disease:D004487,Edema,Disease
+Disease:D004819,Epidermodysplasia Verruciformis,Disease
+Disease:D005076,Exanthema,Disease
+Disease:D005767,Gastrointestinal Diseases,Disease
+Disease:D006212,Hallucinations,Disease
+Disease:D006261,Headache,Disease
+Disease:D006528,Carcinoma Hepatocellular,Disease
+Disease:D006970,Disorders of Excessive Somnolence,Disease
+Disease:D007249,Inflammation,Disease
+Disease:D007319,Sleep Initiation and Maintenance Disorders,Disease
+Disease:D007333,Insulin Resistance,Disease
+Disease:D007757,Laboratory Infection,Disease
+Disease:D008569,Memory Disorders,Disease
+Disease:D009325,Nausea,Disease
+Disease:D009410,Nerve Degeneration,Disease
+Disease:D009503,Neutropenia,Disease
+Disease:D010300,Parkinson Disease,Disease
+Disease:D010554,Personality Disorders,Disease
+Disease:D011595,Psychomotor Agitation,Disease
+Disease:D011618,Psychotic Disorders,Disease
+Disease:D012806,Siderosis,Disease
+Disease:D012816,Signs and Symptoms,Disease
+Disease:D012892,Sleep Deprivation,Disease
+Disease:D012893,Sleep Wake Disorders,Disease
+Disease:D014552,Urinary Tract Infections,Disease
+Disease:D014839,Vomiting,Disease
+Disease:D015431,Weight Loss,Disease
+Disease:D016388,Tooth Loss,Disease
+Disease:D019636,Neurodegenerative Diseases,Disease
+Disease:D019954,Neurobehavioral Manifestations,Disease
+Disease:D020250,Postoperative Nausea and Vomiting,Disease
+Disease:D020258,Neurotoxicity Syndromes,Disease
+Disease:D020914,Myopathies Structural Congenital,Disease
+Disease:D020961,Lewy Body Disease,Disease
+Disease:D030342,Genetic Diseases Inborn,Disease
+Disease:D034141,Hypoalbuminemia,Disease
+Disease:D044342,Malnutrition,Disease
+Disease:D051437,Renal Insufficiency,Disease
+Disease:D055956,Diffuse Neurofibrillary Tangles with Calcification,Disease
+Disease:D056486,Chemical and Drug Induced Liver Injury,Disease
+Disease:D058225,Plaque Amyloid,Disease
+Disease:D060825,Cognitive Dysfunction,Disease
+Disease:D063726,Delusional Parasitosis,Disease
+Disease:D064420,Drug-Related Side Effects and Adverse Reactions,Disease
+Gene:100124432,Mir193b,Gene
+Gene:10280,SIGMAR1,Gene
+Gene:10452,TOMM40,Gene
+Gene:10979,FERMT2,Gene
+Gene:11303,Abca1,Gene
+Gene:11820,App,Gene
+Gene:1191,CLU,Gene
+Gene:1401,CRP,Gene
+Gene:1508,CTSB,Gene
+Gene:1509,CTSD,Gene
+Gene:1544,CYP1A2,Gene
+Gene:177,AGER,Gene
+Gene:1786,DNMT1,Gene
+Gene:19,ABCA1,Gene
+Gene:213,ALB,Gene
+Gene:2247,FGF2,Gene
+Gene:2308,FOXO1,Gene
+Gene:23411,SIRT1,Gene
+Gene:23607,CD2AP,Gene
+Gene:23621,BACE1,Gene
+Gene:23821,Bace1,Gene
+Gene:2596,GAP43,Gene
+Gene:2740,GLP1R,Gene
+Gene:283,ANG,Gene
+Gene:29,ABR,Gene
+Gene:2908,NR3C1,Gene
+Gene:2936,GSR,Gene
+Gene:29392,Bace1,Gene
+Gene:3060,HCRT,Gene
+Gene:3356,HTR2A,Gene
+Gene:348,APOE,Gene
+Gene:351,APP,Gene
+Gene:3565,IL4,Gene
+Gene:3569,IL6,Gene
+Gene:3630,INS,Gene
+Gene:3643,INSR,Gene
+Gene:3667,IRS1,Gene
+Gene:4137,MAPT,Gene
+Gene:4277,MICB,Gene
+Gene:43,ACHE,Gene
+Gene:4318,MMP9,Gene
+Gene:4319,MMP10,Gene
+Gene:5141,PDE4A,Gene
+Gene:5252,PHF1,Gene
+Gene:5327,PLAT,Gene
+Gene:54209,TREM2,Gene
+Gene:54226,App,Gene
+Gene:5443,POMC,Gene
+Gene:5468,PPARG,Gene
+Gene:54815,GATAD2A,Gene
+Gene:5515,PPP2CA,Gene
+Gene:5524,PTPA,Gene
+Gene:5663,PSEN1,Gene
+Gene:5743,PTGS2,Gene
+Gene:574455,MIR193B,Gene
+Gene:5819,NECTIN2,Gene
+Gene:590,BCHE,Gene
+Gene:5978,REST,Gene
+Gene:6154,RPL26,Gene
+Gene:6256,RXRA,Gene
+Gene:627,BDNF,Gene
+Gene:6351,CCL4,Gene
+Gene:6352,CCL5,Gene
+Gene:6367,CCL22,Gene
+Gene:6653,SORL1,Gene
+Gene:7124,TNF,Gene
+Gene:7294,TXK,Gene
+Gene:83433,Trem2,Gene
+Gene:8932,MBD2,Gene

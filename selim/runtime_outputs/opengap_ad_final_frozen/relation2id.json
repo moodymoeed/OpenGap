@@ -1,0 +1,8 @@
+{
+  "ASSOCIATE": 0,
+  "BIND": 1,
+  "COMPARE": 2,
+  "COTREAT": 3,
+  "NEGATIVE_CORRELATE": 4,
+  "POSITIVE_CORRELATE": 5
+}

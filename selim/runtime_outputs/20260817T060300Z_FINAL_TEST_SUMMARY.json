@@ -1,0 +1,124 @@
+{
+  "status": "FINAL_TEST_COMPLETED",
+  "created_utc": "20260817T060300Z",
+  "source_dataset": "opengap_ad",
+  "canonical_final_dataset": "opengap_ad_final_frozen",
+  "canonical_sort": [
+    "timestamp",
+    "relation",
+    "subject",
+    "object"
+  ],
+  "tlogic_git_commit": "9f6ffa3cc5c112226dc2537983b6bb33d4ef295e",
+  "frozen_configuration": {
+    "lengths": [
+      1,
+      2,
+      3
+    ],
+    "walks": 1000,
+    "transition": "exp",
+    "window": 0,
+    "processes": 1,
+    "seed": 12,
+    "pythonhashseed": 0
+  },
+  "selection_basis": "2018-2022 rolling historical backtests, length ablation, walk convergence, multi-seed stability, and robustness diagnostics; no 2023+ test metrics used for selection",
+  "split_policy": {
+    "train": "<=2021",
+    "validation": "2022",
+    "final_test": ">=2023",
+    "rule_learning": "train.txt only",
+    "application_history": "official chronological query-time history; only facts with timestamp strictly earlier than each query"
+  },
+  "splits": {
+    "train.txt": {
+      "facts": 573,
+      "year_range": [
+        1985,
+        2021
+      ],
+      "sha256": "9d4890065326423a2defd9e39b1e36bbc8c68ec4b7a257cd07d56a2041b6bb0e"
+    },
+    "valid.txt": {
+      "facts": 32,
+      "year_range": [
+        2022,
+        2022
+      ],
+      "sha256": "835be0f6ac3e32edb5be584d90e74c3f0dc380e647bbc231e0ba11a3969b1a38"
+    },
+    "test.txt": {
+      "facts": 93,
+      "year_range": [
+        2023,
+        2026
+      ],
+      "sha256": "482a10881a0f0f86092df34f3047674e591b02f05c614476b6b1a1131fa19e1f"
+    }
+  },
+  "input_hashes": {
+    "entities_csv": "2477b31a0bfe25102348d6bd49cfaff91f8ecfc6596ff2e08ac86806b32b285a",
+    "evidence_occurrences_csv": "4d756af440d5274816b582739325307e314288ad769021dd49a2c8594d1d104e"
+  },
+  "rules": {
+    "file": "170826090301_r[1,2,3]_n1000_exp_s12_rules.json",
+    "sha256": "ba1559003e5e620a97da2b9e43029ab2f33b955b848e71546df3b1f9fccbd7c5"
+  },
+  "candidates": {
+    "file": "170826090301_r[1,2,3]_n1000_exp_s12_cands_r[1,2,3]_w0_score_12[0.1,0.5].json",
+    "sha256": "787226095f03c854fc25ffd62fdcef2ff3cc9eda131436de6bcce0ef1178e055"
+  },
+  "strict_results": {
+    "file": "170826090301_r[1,2,3]_n1000_exp_s12_cands_r[1,2,3]_w0_score_12[0.1,0.5]_strict_test.json",
+    "sha256": "488291d1dd05050623de9e26670cff3ad44ae3fe310c312d8c352d903f88199a"
+  },
+  "novel_results": {
+    "file": "170826090301_r[1,2,3]_n1000_exp_s12_cands_r[1,2,3]_w0_score_12[0.1,0.5]_opengap_first_appearance_test.json",
+    "sha256": "2de5241c8a605c8d87a9878f48c4bb055b75fa0a93beb33289363ba845f25b05"
+  },
+  "query_table": {
+    "file": "170826090301_r[1,2,3]_n1000_exp_s12_cands_r[1,2,3]_w0_score_12[0.1,0.5]_first_appearance_query_table_test.csv",
+    "sha256": "a2388c8a69f7939c572143bc4996081c4a65ed627ea37d4e075aac5500a346ad"
+  },
+  "metrics": {
+    "standard_original_no_fallback": {
+      "queries": 93,
+      "no_candidate_queries": 33,
+      "candidate_coverage": 0.6451612903225806,
+      "target_in_candidate_queries": 45,
+      "target_in_candidate_coverage": 0.4838709677419355,
+      "hits@1": 0.25806451612903225,
+      "hits@3": 0.3333333333333333,
+      "hits@5": 0.3870967741935484,
+      "hits@10": 0.45161290322580644,
+      "mrr": 0.3151306424209029
+    },
+    "first_appearance": {
+      "group": "first_appearance_links",
+      "queries": 60,
+      "no_candidate_queries": 33,
+      "candidate_coverage": 0.45,
+      "target_in_candidate_queries": 12,
+      "target_in_candidate_coverage": 0.2,
+      "hits@1": 0.0,
+      "hits@3": 0.0,
+      "hits@5": 0.06666666666666667,
+      "hits@10": 0.15,
+      "mrr": 0.02956360686351043
+    },
+    "strict_first_appearance": {
+      "group": "strict_first_appearance_links",
+      "queries": 22,
+      "no_candidate_queries": 2,
+      "candidate_coverage": 0.9090909090909091,
+      "target_in_candidate_queries": 12,
+      "target_in_candidate_coverage": 0.5454545454545454,
+      "hits@1": 0.0,
+      "hits@3": 0.0,
+      "hits@5": 0.18181818181818182,
+      "hits@10": 0.4090909090909091,
+      "mrr": 0.07427775133898568
+    }
+  }
+}

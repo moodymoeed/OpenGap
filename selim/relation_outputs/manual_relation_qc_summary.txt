@@ -1,0 +1,23 @@
+Manual relation QC — abstract-only preliminary review
+====================================================
+Total: 40
+VALID: 17
+INVALID: 17
+UNCERTAIN: 6
+
+By score band:
+<0.60: VALID 2 | INVALID 4 | UNCERTAIN 0
+0.60-0.79: VALID 8 | INVALID 4 | UNCERTAIN 2
+0.80-0.89: VALID 3 | INVALID 2 | UNCERTAIN 2
+0.90-0.97: VALID 3 | INVALID 3 | UNCERTAIN 1
+>=0.98: VALID 1 | INVALID 4 | UNCERTAIN 1
+
+By relation:
+ASSOCIATE: VALID 3 | INVALID 7 | UNCERTAIN 3
+BIND: VALID 1 | INVALID 0 | UNCERTAIN 0
+COMPARE: VALID 5 | INVALID 0 | UNCERTAIN 1
+COTREAT: VALID 5 | INVALID 1 | UNCERTAIN 0
+NEGATIVE_CORRELATE: VALID 2 | INVALID 7 | UNCERTAIN 2
+POSITIVE_CORRELATE: VALID 1 | INVALID 2 | UNCERTAIN 0
+
+Interpretation: This is a rapid abstract-only QC pass, not a biomedical gold standard.
