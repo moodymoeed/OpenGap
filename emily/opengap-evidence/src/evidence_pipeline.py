@@ -38,25 +38,61 @@ from pathlib import Path
 import argparse
 import json
 
-DEFAULT_ANALYSIS_MODE = False
+DEFAULT_ANALYSIS_MODE = True
 DEFAULT_CSV_PATH = "data/alzheimer_pubmed.csv"
 DEFAULT_CPT_MAXLENGTH = 256
 DEFAULT_BERT_MAXLENGTH = 256
-DEFAULT_MEDCPT_TOP_K = [5, 10, 20]
-DEFAULT_EVIDENCE_SCORE_SCHEMES = ['mean', 'median', 'max']
+DEFAULT_MEDCPT_TOP_K = [5]
+DEFAULT_NUM_REPEATS = 10 # set >1 to repeat each hypothesis across its "paraphrases" list
+DEFAULT_EVIDENCE_SCORE_SCHEMES = ['mean', 'median', 'max', 'std']
 # Combine title + abstract into one string per paper. This combined text is
 # what both MedCPT and BioLinkBERT will actually read for each document.
 DEFAULT_DOCUMENT_FORMAT = "%s. %s"
 
 DEFAULT_HYPOTHESES = [
     # Relatively well-established evidence
-    {"level" : "STRONG", "text" : "Does donepezil counter hippocampal volume loss to some extent in Alzheimer's disease patients?"},
-    {"level" : "STRONG", "text" : "Does the accumulation of amyloid-β peptide contribute to memory failure in Alzheimer's disease patients?"},
+    {"level" : "STRONG", "text" : "Does donepezil counter hippocampal volume loss to some extent in Alzheimer's disease patients?",
+     "paraphrases": [
+        "Does donepezil counter hippocampal volume loss to some extent in Alzheimer's disease patients?",
+        "Donepezil reduces hippocampal volume loss in patients with Alzheimer's disease.",
+        "Is donepezil associated with reduced hippocampal atrophy in Alzheimer's disease?",
+        "Can donepezil treatment slow hippocampal shrinkage in Alzheimer's disease patients?",
+        "Does treatment with donepezil limit hippocampal volume decline in Alzheimer's disease?",
+     ]},
+    {"level" : "STRONG", "text" : "Does the accumulation of amyloid-β peptide contribute to memory failure in Alzheimer's disease patients?",
+     "paraphrases": [
+        "Does the accumulation of amyloid-β peptide contribute to memory failure in Alzheimer's disease patients?",
+        "Amyloid-β accumulation contributes to memory failure in Alzheimer's disease.",
+        "Is amyloid-β buildup a driver of memory loss in Alzheimer's disease patients?",
+        "Does amyloid-β deposition lead to memory impairment in Alzheimer's disease?",
+        "Memory failure in Alzheimer's disease patients is linked to amyloid-β accumulation.",
+     ]},
     # Weaker / less-established evidence
-    {"level" : "WEAKER", "text" : "Do Omega-3 fatty acids slow cognitive decline in Alzheimer's disease patients?"},
-    {"level" : "WEAKER", "text" : "Do GLP-1 receptor agonists slow cognitive decline in Alzheimer's disease?"},
+    {"level" : "WEAKER", "text" : "Do Omega-3 fatty acids slow cognitive decline in Alzheimer's disease patients?",
+     "paraphrases": [
+        "Do Omega-3 fatty acids slow cognitive decline in Alzheimer's disease patients?",
+        "Omega-3 fatty acids slows cognitive decline in Alzheimer's disease.",
+        "Does Omega-3 fatty acid supplementation benefit Alzheimer's disease patients?",
+        "Can Omega-3 fatty acids help maintain cognitive function in Alzheimer's disease?",
+        "Does Omega-3 fatty acid supplementation affect cognitive performance in Alzheimer's disease?",
+     ]},
+    {"level" : "WEAKER", "text" : "Do GLP-1 receptor agonists slow cognitive decline in Alzheimer's disease patients?",
+     "paraphrases": [
+        "Do GLP-1 receptor agonists slow cognitive decline in Alzheimer's disease patients?",
+        "GLP-1 receptor agonists slows cognitive decline in Alzheimer's disease.",
+        "Do GLP-1 receptor agonists benefit Alzheimer's disease patients?",
+        "Can GLP-1 receptor agonists help maintain cognitive function in Alzheimer's disease?",
+        "Does GLP-1 receptor agonist treatment affect cognitive performance in Alzheimer's disease?",
+     ]},
     # Intentionally unusual / implausible
-    {"level" : "UNUSUAL", "text" : "Could antiviral treatment targeting herpes simplex virus slow the progression of Alzheimer's disease?"},
+    {"level" : "UNUSUAL", "text" : "Could antiviral treatment targeting herpes simplex virus slow the progression of Alzheimer's disease patients?",
+     "paraphrases": [
+        "Could antiviral treatment targeting herpes simplex virus slow the progression of Alzheimer's disease patients?",
+        "Antiviral therapy for herpes simplex virus slows Alzheimer's disease progression.",
+        "Do herpes simplex virus antivirals benefit Alzheimer's disease patients?",
+        "Can herpes simplex virus treatment affect the course of Alzheimer's disease?",
+        "Does antiviral therapy for herpes simplex virus influence cognitive decline in Alzheimer's disease?",
+     ]},
 ]
 
 
@@ -100,6 +136,15 @@ def parse_arguments():
     )
 
     parser.add_argument(
+        "--num-repeats",
+        type=int,
+        default=DEFAULT_NUM_REPEATS,
+        help="Number of paraphrases to evaluate per hypothesis, to measure wording sensitivity. "
+             "Requires a 'paraphrases' list in each hypothesis dict; falls back to repeating "
+             "the original text (which will show zero variance, since the models are deterministic)."
+    )
+
+    parser.add_argument(
         "--evidence-score-schemes",
         nargs="+",
         default=DEFAULT_EVIDENCE_SCORE_SCHEMES,
@@ -140,7 +185,7 @@ os.makedirs(TEMP_FOLDER, exist_ok=True)
 
 RESULTS_SUMMARY_FILENAME = f"evidence_verification_summary.csv"
 RESULTS_DETAILS_FILENAME = f"evidence_verification_detailed.csv"
-RESULTS_SIMILARITIES_FILENAME = f"evidence_verification_similarities_boxplot.html"
+RESULTS_SIMILARITIES_FILENAME = f"evidence_verification_similarities_boxplot"
 RESULTS_HISTORY_FOLDER = next_subfolder_folder(root_folder = RESULTS_FOLDER)
 RESULTS_LATEST_SUBFOLDER = RESULTS_FOLDER
 os.makedirs(RESULTS_LATEST_SUBFOLDER, exist_ok=True)
@@ -235,6 +280,8 @@ def encode_query_with_medcpt(text, max_length):
         outputs = medcpt_query_model(**inputs)
     return outputs.last_hidden_state[:, 0, :]  # shape: (1, hidden_size)
 
+def medcpt_score(query_embedding, all_embeddedings):
+    return torch.matmul(query_embedding, all_embeddedings.T).squeeze(0)
 
 def medcpt_retrieve_topk(hypothesis, cpt_all_doc_embeddedings, top_k, max_length):
     """
@@ -243,7 +290,7 @@ def medcpt_retrieve_topk(hypothesis, cpt_all_doc_embeddedings, top_k, max_length
     """
     query_embedding = encode_query_with_medcpt(hypothesis, max_length=max_length)
     # Dot product between the query vector and every document vector = relevance score
-    scores = torch.matmul(query_embedding, cpt_all_doc_embeddedings.T).squeeze(0)
+    scores = medcpt_score(query_embedding, cpt_all_doc_embeddedings).squeeze(0)
 
     topk = torch.topk(scores, k=top_k)
     return topk.indices.tolist(), topk.values.tolist()
@@ -338,7 +385,7 @@ def encode_documents_with_biolinkbert(
 
 def cosine_similarity(vec_a, vec_b):
     """A number from -1 to 1 saying how similar two vectors point (1 = identical direction)."""
-    return F.cosine_similarity(vec_a, vec_b).item()
+    return F.cosine_similarity(vec_a, vec_b, dim=-1)
 
 biolinkbert_tokenizer = AutoTokenizer.from_pretrained("michiyasunaga/BioLinkBERT-base")
 biolinkbert_model = AutoModel.from_pretrained("michiyasunaga/BioLinkBERT-base")
@@ -361,7 +408,7 @@ def evaluate_hypothesis(hypothesis, cpt_all_doc_embeddedings, bert_all_doc_embed
     similarities = []
     for rank, idx in enumerate(topk_indices):
         paper_embedding = bert_all_doc_embeddedings[idx]
-        sim = cosine_similarity(hypothesis_embedding, paper_embedding)
+        sim = cosine_similarity(hypothesis_embedding, paper_embedding).item()
         similarities.append(sim)
         detailed_rows.append({
             "hypothesis": hypothesis,
@@ -373,23 +420,24 @@ def evaluate_hypothesis(hypothesis, cpt_all_doc_embeddedings, bert_all_doc_embed
             "title": df.iloc[idx]["title"],
         })
 
-    evidence_score = ''
+    scheme_scores = {}
     for scheme in args.evidence_score_schemes:
-        if 'median' == scheme:
-            score = np.median(similarities)
-        elif 'max' == scheme:
-            score = max(similarities)
+        if scheme == 'median':
+            scheme_scores[scheme] = float(np.median(similarities))
+        elif scheme == 'max':
+            scheme_scores[scheme] = float(max(similarities))
+        elif scheme == 'std':
+            scheme_scores[scheme] = float(np.std(similarities))
         else:
-            score = sum(similarities) / len(similarities)
-        evidence_score = evidence_score + f"{scheme}={score:.3f} "
+            scheme_scores[scheme] = float(sum(similarities) / len(similarities))
 
-    return detailed_rows, evidence_score.strip(), topk_indices, similarities
+    return detailed_rows, scheme_scores, topk_indices, similarities
 
 
 # ===========================================================================
 # STEP 4: Test on 5 hypotheses (2 strong, 2 weak, 1 intentionally unusual)
 # ===========================================================================
-hypotheses = DEFAULT_HYPOTHESES
+
 print("STEP 4: Testing the evidence pipeline with {len(hypotheses)} hypotheses ...")
 
 for medcpt_top_k in args.medcpt_top_k:
@@ -398,7 +446,7 @@ for medcpt_top_k in args.medcpt_top_k:
     if medcpt_top_k > len(cpt_all_doc_embeddedings):
         medcpt_top_k = len(cpt_all_doc_embeddedings)
     
-    print(f">>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> top-{medcpt_top_k} Med-CPT retrivied papers >>>>>>>>>>>>>>>>>>>>>>>>>>>>")
+    print(f">>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> top-{medcpt_top_k} Med-CPT retreived papers >>>>>>>>>>>>>>>>>>>>>>>>>>>>")
 
     all_detailed_rows = []
     summary_rows = []
@@ -406,24 +454,53 @@ for medcpt_top_k in args.medcpt_top_k:
 
     list_similarities = []
 
-    for h in hypotheses:
+    for h in args.hypotheses:
         print(f"Evaluating hypothesis: [{h['level']}]{h['text']}")
-        detailed_rows, evidence_score, topk_indices, similarities = evaluate_hypothesis(
-            h['text'], cpt_all_doc_embeddedings, bert_all_doc_embeddedings, medcpt_top_k = medcpt_top_k)
 
-        all_detailed_rows.extend(detailed_rows)
-        summary_rows.append({
-            "hypothesis": f"[{h['level']}]{h['text']}",
-            "evidence_score": evidence_score
-        })
-        list_similarities.append({'level': h['level'], "similarities" : similarities})
-        print(f"  Evidence Score: {evidence_score}")
+        paraphrases = h.get('paraphrases', [h['text']])
+        if args.num_repeats > 1:
+            run_texts = [paraphrases[i % len(paraphrases)] for i in range(args.num_repeats)]
+        else:
+            run_texts = [h['text']]
+
+        per_scheme_runs = {scheme: [] for scheme in args.evidence_score_schemes}
+        last_detailed_rows, last_topk_indices, last_similarities = None, None, None
+
+        for run_idx, run_text in enumerate(run_texts):
+            detailed_rows, scheme_scores, topk_indices, similarities = evaluate_hypothesis(
+                run_text, cpt_all_doc_embeddedings, bert_all_doc_embeddedings, medcpt_top_k=medcpt_top_k)
+            for scheme, score in scheme_scores.items():
+                per_scheme_runs[scheme].append(score)
+            # keep the last run's details/plots as representative (matches prior single-run behavior)
+            last_detailed_rows, last_topk_indices, last_similarities = detailed_rows, topk_indices, similarities
+
+        all_detailed_rows.extend(last_detailed_rows)
+
+        summary_row = {"hypothesis": f"[{h['level']}]{h['text']}", "num_repeats": len(run_texts)}
+        evidence_score_display = ''
+        for scheme, scores in per_scheme_runs.items():
+            repeat_mean = float(np.mean(scores))
+            repeat_std = float(np.std(scores))
+            summary_row[f"{scheme}_mean_across_repeats"] = round(repeat_mean, 4)
+            summary_row[f"{scheme}_std_across_repeats"] = round(repeat_std, 4)
+            evidence_score_display += f"{scheme}={repeat_mean:.3f}(±{repeat_std:.3f}) "
+        summary_rows.append(summary_row)
+        list_similarities.append({'level': h['level'], "similarities": last_similarities})
+        print(f"  Evidence Score: {evidence_score_display.strip()}")
 
         query_index = query_index + 1
         if args.analysis_mode:
-            visualize_embedding_vectors(encode_query_with_medcpt(h['text'], max_length=args.cpt_maxlength), cpt_all_doc_embeddedings, topk_indices = topk_indices, plot_filename_prefix=f"{RESULTS_HISTORY_FOLDER}/plot_medcpt_query{query_index}")
-            visualize_embedding_vectors(encode_with_biolinkbert(h['text'], max_length=args.bert_maxlength), bert_all_doc_embeddedings, topk_indices = topk_indices, plot_filename_prefix=f"{RESULTS_HISTORY_FOLDER}/plot_bert_query{query_index}")
+            query_vector = encode_query_with_medcpt(h['text'], max_length=args.cpt_maxlength)
+            scores = medcpt_score(query_vector, cpt_all_doc_embeddedings)
+            visualize_embedding_vectors(query_vector, cpt_all_doc_embeddedings, scores, model_name = 'MedCPT',
+                                        topk_indices = last_topk_indices, plot_filename_prefix=f"{RESULTS_HISTORY_FOLDER}/top{medcpt_top_k}_plot_medcpt_query{query_index}")
 
+            query_vector = encode_with_biolinkbert(h['text'], max_length=args.bert_maxlength)
+            scores = cosine_similarity(query_vector, bert_all_doc_embeddedings).squeeze(0)
+            visualize_embedding_vectors(query_vector, bert_all_doc_embeddedings, scores, model_name = 'BioLinkBERT',
+                                        topk_indices = last_topk_indices, plot_filename_prefix=f"{RESULTS_HISTORY_FOLDER}/top{medcpt_top_k}_plot_bert_query{query_index}")
+            #visualize_embedding_vectors(encode_query_with_medcpt(h['text'], max_length=args.cpt_maxlength), cpt_all_doc_embeddedings, topk_indices=last_topk_indices, plot_filename_prefix=f"{RESULTS_HISTORY_FOLDER}/plot_medcpt_query{query_index}")
+            #visualize_embedding_vectors(encode_with_biolinkbert(h['text'], max_length=args.bert_maxlength), bert_all_doc_embeddedings, topk_indices=last_topk_indices, plot_filename_prefix=f"{RESULTS_HISTORY_FOLDER}/plot_bert_query{query_index}")
 
     # ===========================================================================
     # STEP 5: Save results

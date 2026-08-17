@@ -8,6 +8,7 @@ from sklearn.manifold import TSNE
 import numpy as np
 import os
 import plotly.graph_objects as go
+import torch.nn.functional as F
 
 ORIGINAL_PRINT_FUNC = print
 
@@ -25,10 +26,12 @@ def print(items, show_time = True):
 def visualize_embedding_vectors(
     query_vector,
     document_vectors,
-    topk_indices=[0, 1,2,3,4],
+    scores,
+    model_name,
+    topk_indices=[0,1,2,3,4],
     use_pca=True,
-    use_tSNE=True,
-    plot_filename_prefix="results/plot",
+    use_tSNE=False,
+    plot_filename_prefix=None,
 ):
     """
     Visualize high-dimensional document and query embeddings.
@@ -177,7 +180,7 @@ def visualize_embedding_vectors(
         plt.xlabel(f"{method} 1")
         plt.ylabel(f"{method} 2")
         plt.title(
-            f"Document and Query Embeddings - {method}"
+            f"Document and Query Embeddings for {model_name} - {method}"
         )
         plt.legend()
         plt.tight_layout()
@@ -212,8 +215,8 @@ def visualize_embedding_vectors(
                         opacity=0.4,
                     ),
                     text=[
-                        f"Document {i + len(topk_indices) + 1}"
-                        for i in range(num_documents - len(topk_indices))
+                        f"Document {other_indices[i]} ({scores[other_indices[i]]:.2f})"
+                        for i in range(len(other_indices))
                     ],
                     hovertemplate="%{text}<extra></extra>",
                 )
@@ -233,7 +236,7 @@ def visualize_embedding_vectors(
                         opacity=1.0,
                     ),
                     text=[
-                        f"#{i + 1}"
+                        f"#{i + 1} ({scores[topk_indices[i]]:.2f})"
                         for i in range(len(topk_indices))
                     ],
                     textposition="top center",
@@ -272,7 +275,7 @@ def visualize_embedding_vectors(
         )
 
         fig.update_layout(
-            title=f"Document and Query Embeddings - {method} 3D",
+            title=f"{model_name}: document and query Embeddings by {method}. Values in parentheses indicate scores.",
             scene=dict(
                 xaxis_title=f"{method} 1",
                 yaxis_title=f"{method} 2",
@@ -367,18 +370,31 @@ def visualize_embedding_vectors(
             f"{plot_filename_prefix}_tsne_3d.html",
         )
 
-def plot_similarity_boxplots(list_of_similarities, filename=None):
-    fig = go.Figure()
-
+def plot_similarity_boxplots(list_of_similarities, plot_filename_prefix=None):
     labels = []
+    data = []
 
+    # ==========================================================
+    # Prepare data
+    # ==========================================================
     for i, entry in enumerate(list_of_similarities):
         level = entry["level"]
         similarities = entry["similarities"]
 
-        # Unique position for every entry
         label = f"{level} ({i + 1})"
+
         labels.append(label)
+        data.append(similarities)
+
+    # ==========================================================
+    # Plotly boxplot
+    # ==========================================================
+    fig = go.Figure()
+
+    for i, entry in enumerate(list_of_similarities):
+        level = entry["level"]
+        similarities = entry["similarities"]
+        label = labels[i]
 
         fig.add_trace(
             go.Box(
@@ -402,4 +418,38 @@ def plot_similarity_boxplots(list_of_similarities, filename=None):
         showlegend=False,
     )
 
-    fig.write_html(filename)
+    if plot_filename_prefix:
+        fig.write_html(f"{plot_filename_prefix}.html")
+
+    # ==========================================================
+    # Matplotlib boxplot
+    # ==========================================================
+    plt.figure(figsize=(10, 6))
+
+    plt.boxplot(
+        data,
+        tick_labels=labels,
+        showfliers=True
+    )
+
+    plt.title("Similarity Distribution")
+    plt.xlabel("Level")
+    plt.ylabel("Similarity")
+
+    plt.grid(
+        axis="y",
+        linestyle="--",
+        alpha=0.5
+    )
+
+    plt.tight_layout()
+
+    if plot_filename_prefix:
+        plt.savefig(
+            f"{plot_filename_prefix}.png",
+            dpi=300,
+            bbox_inches="tight"
+        )
+
+    plt.close()
+
