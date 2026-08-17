@@ -1,0 +1,205 @@
+{
+  "purpose": "Post-hoc structural/type sensitivity diagnostic. Frozen TLogic scores are not retrained or altered.",
+  "dataset": "opengap_ad_final_frozen",
+  "source_predictions": "/Users/sabanci/Downloads/TLogic_official/output/opengap_ad_final_frozen/20260817T061121Z_AUTONOMOUS_GAP_PREDICTIONS.csv",
+  "cutoff": 2023,
+  "rules": {
+    "remove_self_loops": true,
+    "relation_type_signature_source": "historical facts with year < 2023",
+    "min_signature_support": 1
+  },
+  "counts": {
+    "input_predictions": 10359,
+    "removed_self_loops": 100,
+    "removed_unsupported_type_signatures": 680,
+    "kept_predictions": 9579
+  },
+  "historical_relation_type_signatures": {
+    "ASSOCIATE": [
+      {
+        "head_type": "Chemical",
+        "tail_type": "Chemical",
+        "historical_support": 11
+      },
+      {
+        "head_type": "Chemical",
+        "tail_type": "Disease",
+        "historical_support": 32
+      },
+      {
+        "head_type": "Chemical",
+        "tail_type": "Gene",
+        "historical_support": 9
+      },
+      {
+        "head_type": "Gene",
+        "tail_type": "Disease",
+        "historical_support": 92
+      },
+      {
+        "head_type": "Gene",
+        "tail_type": "Gene",
+        "historical_support": 10
+      }
+    ],
+    "BIND": [
+      {
+        "head_type": "Chemical",
+        "tail_type": "Gene",
+        "historical_support": 1
+      }
+    ],
+    "COMPARE": [
+      {
+        "head_type": "Chemical",
+        "tail_type": "Chemical",
+        "historical_support": 10
+      }
+    ],
+    "COTREAT": [
+      {
+        "head_type": "Chemical",
+        "tail_type": "Chemical",
+        "historical_support": 5
+      }
+    ],
+    "NEGATIVE_CORRELATE": [
+      {
+        "head_type": "Chemical",
+        "tail_type": "Chemical",
+        "historical_support": 9
+      },
+      {
+        "head_type": "Chemical",
+        "tail_type": "Disease",
+        "historical_support": 263
+      },
+      {
+        "head_type": "Chemical",
+        "tail_type": "Gene",
+        "historical_support": 56
+      },
+      {
+        "head_type": "Gene",
+        "tail_type": "Disease",
+        "historical_support": 2
+      },
+      {
+        "head_type": "Gene",
+        "tail_type": "Gene",
+        "historical_support": 1
+      }
+    ],
+    "POSITIVE_CORRELATE": [
+      {
+        "head_type": "Chemical",
+        "tail_type": "Chemical",
+        "historical_support": 7
+      },
+      {
+        "head_type": "Chemical",
+        "tail_type": "Disease",
+        "historical_support": 73
+      },
+      {
+        "head_type": "Chemical",
+        "tail_type": "Gene",
+        "historical_support": 14
+      },
+      {
+        "head_type": "Gene",
+        "tail_type": "Disease",
+        "historical_support": 6
+      },
+      {
+        "head_type": "Gene",
+        "tail_type": "Gene",
+        "historical_support": 4
+      }
+    ]
+  },
+  "topn_before_filter": [
+    {
+      "N": 10,
+      "actual_predictions_available": 10,
+      "future_hits_2023plus": 1,
+      "flhr_2023plus": 0.1,
+      "future_hits_2023_2025": 1,
+      "flhr_2023_2025": 0.1,
+      "distinct_heads": 8,
+      "distinct_relations": 2
+    },
+    {
+      "N": 25,
+      "actual_predictions_available": 25,
+      "future_hits_2023plus": 2,
+      "flhr_2023plus": 0.08,
+      "future_hits_2023_2025": 2,
+      "flhr_2023_2025": 0.08,
+      "distinct_heads": 15,
+      "distinct_relations": 2
+    },
+    {
+      "N": 50,
+      "actual_predictions_available": 50,
+      "future_hits_2023plus": 3,
+      "flhr_2023plus": 0.06,
+      "future_hits_2023_2025": 3,
+      "flhr_2023_2025": 0.06,
+      "distinct_heads": 24,
+      "distinct_relations": 2
+    },
+    {
+      "N": 100,
+      "actual_predictions_available": 100,
+      "future_hits_2023plus": 4,
+      "flhr_2023plus": 0.04,
+      "future_hits_2023_2025": 4,
+      "flhr_2023_2025": 0.04,
+      "distinct_heads": 44,
+      "distinct_relations": 2
+    }
+  ],
+  "topn_after_filter": [
+    {
+      "N": 10,
+      "actual_predictions_available": 10,
+      "future_hits_2023plus": 1,
+      "flhr_2023plus": 0.1,
+      "future_hits_2023_2025": 1,
+      "flhr_2023_2025": 0.1,
+      "distinct_heads": 8,
+      "distinct_relations": 2
+    },
+    {
+      "N": 25,
+      "actual_predictions_available": 25,
+      "future_hits_2023plus": 2,
+      "flhr_2023plus": 0.08,
+      "future_hits_2023_2025": 2,
+      "flhr_2023_2025": 0.08,
+      "distinct_heads": 10,
+      "distinct_relations": 2
+    },
+    {
+      "N": 50,
+      "actual_predictions_available": 50,
+      "future_hits_2023plus": 3,
+      "flhr_2023plus": 0.06,
+      "future_hits_2023_2025": 3,
+      "flhr_2023_2025": 0.06,
+      "distinct_heads": 18,
+      "distinct_relations": 2
+    },
+    {
+      "N": 100,
+      "actual_predictions_available": 100,
+      "future_hits_2023plus": 5,
+      "flhr_2023plus": 0.05,
+      "future_hits_2023_2025": 5,
+      "flhr_2023_2025": 0.05,
+      "distinct_heads": 38,
+      "distinct_relations": 2
+    }
+  ]
+}

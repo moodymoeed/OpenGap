@@ -1,0 +1,699 @@
+head_key,head_name,head_type,relation,tail_key,tail_name,tail_type,year,split,evidence_count,evidence_pmids,extraction_score_mean,extraction_score_max,extraction_score_min
+Chemical:D012601,Scopolamine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1985,train,1,3931154,0.9984,0.9984,0.9984
+Chemical:D012601,Scopolamine,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,1985,train,1,3931154,0.9872,0.9872,0.9872
+Chemical:C000627536,arecoline hydrobromide,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1988,train,1,3048224,0.9897,0.9897,0.9897
+Chemical:D015761,4-Aminopyridine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1988,train,1,2830918,0.9985,0.9985,0.9985
+Chemical:D007099,Imipramine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1989,train,1,2643356,0.9885,0.9885,0.9885
+Chemical:D007099,Imipramine,Chemical,NEGATIVE_CORRELATE,Disease:D003866,Depressive Disorder,Disease,1989,train,1,2643356,0.9989,0.9989,0.9989
+Chemical:D005228,Fatty Acids Essential,Chemical,ASSOCIATE,Chemical:D010743,Phospholipids,Chemical,1991,train,1,1776746,0.734,0.734,0.734
+Chemical:D005228,Fatty Acids Essential,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,1991,train,1,1776746,0.9907,0.9907,0.9907
+Chemical:D010743,Phospholipids,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,1991,train,1,1776746,0.9994,0.9994,0.9994
+Chemical:D010718,Phosphatidylserines,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1992,train,1,1609044,0.8006,0.8006,0.8006
+Chemical:D016316,Guanfacine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1992,train,1,1609045,0.9461,0.9461,0.9461
+Chemical:D010830,Physostigmine,Chemical,COTREAT,Chemical:D013619,Tacrine,Chemical,1993,train,1,8128836,0.5238,0.5238,0.5238
+Chemical:D013619,Tacrine,Chemical,COTREAT,Chemical:D054709,Lecithins,Chemical,1993,train,1,8128836,0.742,0.742,0.742
+Chemical:D010830,Physostigmine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1993,train,1,8128836,0.9975,0.9975,0.9975
+Chemical:D010889,Piracetam,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1993,train,1,8437693,0.9947,0.9947,0.9947
+Chemical:D010889,Piracetam,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,1993,train,1,8437693,0.9991,0.9991,0.9991
+Chemical:D013619,Tacrine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1993,train,1,8128836,0.9978,0.9978,0.9978
+Chemical:D054709,Lecithins,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1993,train,1,8128836,0.9972,0.9972,0.9972
+Chemical:D010830,Physostigmine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1994,train,1,8185877,0.9984,0.9984,0.9984
+Chemical:D010830,Physostigmine,Chemical,NEGATIVE_CORRELATE,Gene:43,ACHE,Gene,1994,train,1,8185877,0.9968,0.9968,0.9968
+Chemical:D013619,Tacrine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1994,train,1,8139084,0.9986,0.9986,0.9986
+Chemical:D003523,Cycloserine,Chemical,ASSOCIATE,Chemical:D005998,Glycine,Chemical,1995,train,1,8665532,0.9873,0.9873,0.9873
+Chemical:D010830,Physostigmine,Chemical,COMPARE,Chemical:D012642,Selegiline,Chemical,1995,train,1,8570774,0.3003,0.3003,0.3003
+Chemical:D000108,Acetylcarnitine,Chemical,NEGATIVE_CORRELATE,Chemical:D010710,Phosphates,Chemical,1995,train,1,7723928,0.764,0.764,0.764
+Chemical:D000108,Acetylcarnitine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1995,train,1,7723928,0.9975,0.9975,0.9975
+Chemical:D003523,Cycloserine,Chemical,NEGATIVE_CORRELATE,Chemical:D012601,Scopolamine,Chemical,1995,train,1,8665532,0.9969,0.9969,0.9969
+Chemical:D003523,Cycloserine,Chemical,NEGATIVE_CORRELATE,Disease:C536741,Wolffian tumor,Disease,1995,train,1,8665532,0.8815,0.8815,0.8815
+Chemical:D003523,Cycloserine,Chemical,NEGATIVE_CORRELATE,Disease:D008569,Memory Disorders,Disease,1995,train,1,8665532,0.9988,0.9988,0.9988
+Chemical:D009538,Nicotine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1995,train,1,7667377,0.9979,0.9979,0.9979
+Chemical:D010830,Physostigmine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1995,train,1,8570774,0.9986,0.9986,0.9986
+Chemical:D012642,Selegiline,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1995,train,1,8570774,0.9988,0.9988,0.9988
+Chemical:D012601,Scopolamine,Chemical,POSITIVE_CORRELATE,Disease:D008569,Memory Disorders,Disease,1995,train,1,8665532,0.9983,0.9983,0.9983
+Chemical:D005947,Glucose,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,1996,train,1,8976498,0.957,0.957,0.957
+Chemical:D013619,Tacrine,Chemical,ASSOCIATE,Gene:1544,CYP1A2,Gene,1996,train,1,8675160,0.9973,0.9973,0.9973
+Gene:1544,CYP1A2,Gene,ASSOCIATE,Disease:D056486,Chemical and Drug Induced Liver Injury,Disease,1996,train,1,8675160,0.8843,0.8843,0.8843
+Gene:1544,CYP1A2,Gene,ASSOCIATE,Disease:D064420,Drug-Related Side Effects and Adverse Reactions,Disease,1996,train,1,8675160,0.8578,0.8578,0.8578
+Chemical:D013619,Tacrine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1996,train,1,8675160,0.999,0.999,0.999
+Chemical:D005947,Glucose,Chemical,POSITIVE_CORRELATE,Chemical:D009538,Nicotine,Chemical,1996,train,1,8976498,0.999,0.999,0.999
+Chemical:D013619,Tacrine,Chemical,POSITIVE_CORRELATE,Disease:D006528,Carcinoma Hepatocellular,Disease,1996,train,1,8675160,0.4165,0.4165,0.4165
+Chemical:D013619,Tacrine,Chemical,POSITIVE_CORRELATE,Disease:D056486,Chemical and Drug Induced Liver Injury,Disease,1996,train,1,8675160,0.9868,0.9868,0.9868
+Chemical:C055163,sabeluzole,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1997,train,1,9260731,0.999,0.999,0.999
+Chemical:C055163,sabeluzole,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,1997,train,1,9260731,0.9991,0.9991,0.9991
+Chemical:D000077265,Donepezil,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1998,train,1,9443470,0.9988,0.9988,0.9988
+Chemical:D012642,Selegiline,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1998,train,1,9521253,0.9985,0.9985,0.9985
+Chemical:D000077265,Donepezil,Chemical,POSITIVE_CORRELATE,Disease:D003967,Diarrhea,Disease,1998,train,1,9443470,0.997,0.997,0.997
+Chemical:D000077265,Donepezil,Chemical,POSITIVE_CORRELATE,Disease:D009325,Nausea,Disease,1998,train,1,9443470,0.9924,0.9924,0.9924
+Chemical:D000077265,Donepezil,Chemical,POSITIVE_CORRELATE,Disease:D014839,Vomiting,Disease,1998,train,1,9443470,0.9969,0.9969,0.9969
+Chemical:D003523,Cycloserine,Chemical,ASSOCIATE,Chemical:D005998,Glycine,Chemical,1999,train,1,10080566,0.9323,0.9323,0.9323
+Chemical:C052450,physostigmine heptyl,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1999,train,1,10026388,0.998,0.998,0.998
+Chemical:D003523,Cycloserine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1999,train,1,10080566,0.9931,0.9931,0.9931
+Chemical:D013619,Tacrine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,1999,train,1,10364647,0.9989,0.9989,0.9989
+Chemical:D013619,Tacrine,Chemical,POSITIVE_CORRELATE,Disease:D000855,Anorexia,Disease,1999,train,1,10364647,0.9768,0.9768,0.9768
+Chemical:D013619,Tacrine,Chemical,POSITIVE_CORRELATE,Disease:D020250,Postoperative Nausea and Vomiting,Disease,1999,train,1,10364647,0.7816,0.7816,0.7816
+Gene:1509,CTSD,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2000,train,1,10899409,0.9997,0.9997,0.9997
+Gene:1509,CTSD,Gene,ASSOCIATE,Gene:351,APP,Gene,2000,train,1,10899409,0.8895,0.8895,0.8895
+Chemical:D009538,Nicotine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2000,train,1,10828731,0.986,0.986,0.986
+Chemical:D009538,Nicotine,Chemical,POSITIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2000,train,1,10828731,0.5612,0.5612,0.5612
+Chemical:D003300,Copper,Chemical,ASSOCIATE,Chemical:D007464,Clioquinol,Chemical,2001,train,1,11598313,0.8937,0.8937,0.8937
+Chemical:D019216,Metals Heavy,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2001,train,1,11598313,0.9919,0.9919,0.9919
+Chemical:D019216,Metals Heavy,Chemical,ASSOCIATE,Disease:D058225,Plaque Amyloid,Disease,2001,train,1,11598313,0.997,0.997,0.997
+Gene:2596,GAP43,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2001,train,1,11598313,0.9994,0.9994,0.9994
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2001,train,1,11598313,0.9993,0.9993,0.9993
+Chemical:D005473,Fluoxetine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2001,train,1,11495397,0.9982,0.9982,0.9982
+Chemical:D005473,Fluoxetine,Chemical,NEGATIVE_CORRELATE,Disease:D003865,Depressive Disorder Major,Disease,2001,train,1,11495397,0.9989,0.9989,0.9989
+Chemical:D005473,Fluoxetine,Chemical,NEGATIVE_CORRELATE,Disease:D003866,Depressive Disorder,Disease,2001,train,1,11495397,0.999,0.999,0.999
+Chemical:D005702,Galantamine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2001,train,1,11571763,0.9989,0.9989,0.9989
+Chemical:D005702,Galantamine,Chemical,NEGATIVE_CORRELATE,Gene:43,ACHE,Gene,2001,train,1,11571763,0.9993,0.9993,0.9993
+Chemical:D007464,Clioquinol,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2001,train,1,11598313,0.9988,0.9988,0.9988
+Chemical:C006952,cerebrolysin,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2002,train,1,12111446,0.9986,0.9986,0.9986
+Chemical:C006952,cerebrolysin,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2002,train,1,12111446,0.968,0.968,0.968
+Chemical:C006952,cerebrolysin,Chemical,NEGATIVE_CORRELATE,Disease:D006212,Hallucinations,Disease,2002,train,1,12111446,0.9973,0.9973,0.9973
+Chemical:C006952,cerebrolysin,Chemical,POSITIVE_CORRELATE,Disease:D001007,Anxiety,Disease,2002,train,1,12111446,0.986,0.986,0.986
+Chemical:C006952,cerebrolysin,Chemical,POSITIVE_CORRELATE,Disease:D004244,Dizziness,Disease,2002,train,1,12111446,0.9908,0.9908,0.9908
+Chemical:C006952,cerebrolysin,Chemical,POSITIVE_CORRELATE,Disease:D006261,Headache,Disease,2002,train,1,12111446,0.9962,0.9962,0.9962
+Chemical:C006952,cerebrolysin,Chemical,POSITIVE_CORRELATE,Disease:D015431,Weight Loss,Disease,2002,train,1,12111446,0.985,0.985,0.985
+Chemical:D008559,Memantine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2003,train,1,12672860,0.9986,0.9986,0.9986
+Chemical:D008559,Memantine,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2003,train,1,12672860,0.7156,0.7156,0.7156
+Chemical:D008559,Memantine,Chemical,NEGATIVE_CORRELATE,Disease:D060825,Cognitive Dysfunction,Disease,2003,train,1,12672860,0.9881,0.9881,0.9881
+Chemical:D005702,Galantamine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2004,train,2,15115951|15537482,0.99885,0.9989,0.9988
+Chemical:D005702,Galantamine,Chemical,NEGATIVE_CORRELATE,Gene:43,ACHE,Gene,2004,train,1,15537482,0.9988,0.9988,0.9988
+Chemical:D018967,Risperidone,Chemical,NEGATIVE_CORRELATE,Disease:D000067073,Psychological Trauma,Disease,2004,train,1,15157345,0.975,0.975,0.975
+Chemical:D018967,Risperidone,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2004,train,1,15157345,0.996,0.996,0.996
+Chemical:D018967,Risperidone,Chemical,NEGATIVE_CORRELATE,Disease:D001523,Mental Disorders,Disease,2004,train,1,15157345,0.998,0.998,0.998
+Chemical:D018967,Risperidone,Chemical,NEGATIVE_CORRELATE,Disease:D010554,Personality Disorders,Disease,2004,train,1,15157345,0.9988,0.9988,0.9988
+Chemical:D018967,Risperidone,Chemical,NEGATIVE_CORRELATE,Disease:D012893,Sleep Wake Disorders,Disease,2004,train,1,15157345,0.9989,0.9989,0.9989
+Chemical:D005702,Galantamine,Chemical,POSITIVE_CORRELATE,Disease:D003967,Diarrhea,Disease,2004,train,1,15537482,0.9985,0.9985,0.9985
+Chemical:D005702,Galantamine,Chemical,POSITIVE_CORRELATE,Disease:D009325,Nausea,Disease,2004,train,1,15537482,0.9966,0.9966,0.9966
+Chemical:D005702,Galantamine,Chemical,POSITIVE_CORRELATE,Disease:D014839,Vomiting,Disease,2004,train,1,15537482,0.9975,0.9975,0.9975
+Chemical:D000068180,Aripiprazole,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2005,train,1,16160622,0.9975,0.9975,0.9975
+Chemical:D000068180,Aripiprazole,Chemical,NEGATIVE_CORRELATE,Disease:D011618,Psychotic Disorders,Disease,2005,train,1,16160622,0.998,0.998,0.998
+Chemical:D000068180,Aripiprazole,Chemical,POSITIVE_CORRELATE,Disease:D001991,Bronchitis,Disease,2005,train,1,16160622,0.9786,0.9786,0.9786
+Chemical:D000068180,Aripiprazole,Chemical,POSITIVE_CORRELATE,Disease:D006970,Disorders of Excessive Somnolence,Disease,2005,train,1,16160622,0.9489,0.9489,0.9489
+Chemical:D000068180,Aripiprazole,Chemical,POSITIVE_CORRELATE,Disease:D014552,Urinary Tract Infections,Disease,2005,train,1,16160622,0.9975,0.9975,0.9975
+Gene:351,APP,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2006,train,1,17183151,0.8936,0.8936,0.8936
+Chemical:D000068836,Rivastigmine,Chemical,COMPARE,Chemical:D000077265,Donepezil,Chemical,2006,train,1,16574032,0.7387,0.7387,0.7387
+Chemical:D000069348,Quetiapine Fumarate,Chemical,COMPARE,Chemical:D000077152,Olanzapine,Chemical,2006,train,1,17035647,0.7257,0.7257,0.7257
+Chemical:D000069348,Quetiapine Fumarate,Chemical,COMPARE,Chemical:D018967,Risperidone,Chemical,2006,train,1,17035647,0.7765,0.7765,0.7765
+Chemical:D000077152,Olanzapine,Chemical,COMPARE,Chemical:D018967,Risperidone,Chemical,2006,train,1,17035647,0.7531,0.7531,0.7531
+Chemical:D000068836,Rivastigmine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2006,train,1,16574032,0.998,0.998,0.998
+Chemical:D000068836,Rivastigmine,Chemical,NEGATIVE_CORRELATE,Gene:43,ACHE,Gene,2006,train,1,16574032,0.9992,0.9992,0.9992
+Chemical:D000068836,Rivastigmine,Chemical,NEGATIVE_CORRELATE,Gene:590,BCHE,Gene,2006,train,1,16574032,0.9991,0.9991,0.9991
+Chemical:D000069348,Quetiapine Fumarate,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2006,train,1,17035647,0.9985,0.9985,0.9985
+Chemical:D000069348,Quetiapine Fumarate,Chemical,NEGATIVE_CORRELATE,Disease:D010554,Personality Disorders,Disease,2006,train,1,17035647,0.999,0.999,0.999
+Chemical:D000069348,Quetiapine Fumarate,Chemical,NEGATIVE_CORRELATE,Disease:D011595,Psychomotor Agitation,Disease,2006,train,1,17035647,0.9991,0.9991,0.9991
+Chemical:D000069348,Quetiapine Fumarate,Chemical,NEGATIVE_CORRELATE,Disease:D011618,Psychotic Disorders,Disease,2006,train,1,17035647,0.9987,0.9987,0.9987
+Chemical:D000077152,Olanzapine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2006,train,1,17035647,0.9983,0.9983,0.9983
+Chemical:D000077152,Olanzapine,Chemical,NEGATIVE_CORRELATE,Disease:D010554,Personality Disorders,Disease,2006,train,1,17035647,0.9991,0.9991,0.9991
+Chemical:D000077152,Olanzapine,Chemical,NEGATIVE_CORRELATE,Disease:D011595,Psychomotor Agitation,Disease,2006,train,1,17035647,0.9989,0.9989,0.9989
+Chemical:D000077152,Olanzapine,Chemical,NEGATIVE_CORRELATE,Disease:D011618,Psychotic Disorders,Disease,2006,train,1,17035647,0.9988,0.9988,0.9988
+Chemical:D000077265,Donepezil,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2006,train,1,16574032,0.9978,0.9978,0.9978
+Chemical:D000077265,Donepezil,Chemical,NEGATIVE_CORRELATE,Gene:43,ACHE,Gene,2006,train,1,16574032,0.9992,0.9992,0.9992
+Chemical:D003907,Dexamethasone,Chemical,NEGATIVE_CORRELATE,Chemical:D006854,Hydrocortisone,Chemical,2006,train,1,16770728,0.9944,0.9944,0.9944
+Chemical:D015735,Mifepristone,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2006,train,1,16770728,0.9941,0.9941,0.9941
+Chemical:D015735,Mifepristone,Chemical,NEGATIVE_CORRELATE,Gene:2908,NR3C1,Gene,2006,train,1,16770728,0.9992,0.9992,0.9992
+Chemical:D018967,Risperidone,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2006,train,1,17035647,0.9983,0.9983,0.9983
+Chemical:D018967,Risperidone,Chemical,NEGATIVE_CORRELATE,Disease:D010554,Personality Disorders,Disease,2006,train,1,17035647,0.9979,0.9979,0.9979
+Chemical:D018967,Risperidone,Chemical,NEGATIVE_CORRELATE,Disease:D011595,Psychomotor Agitation,Disease,2006,train,1,17035647,0.9979,0.9979,0.9979
+Chemical:D018967,Risperidone,Chemical,NEGATIVE_CORRELATE,Disease:D011618,Psychotic Disorders,Disease,2006,train,1,17035647,0.9962,0.9962,0.9962
+Chemical:D019821,Simvastatin,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2006,train,1,17183151,0.6139,0.6139,0.6139
+Chemical:D020280,Sertraline,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2006,train,1,17068314,0.999,0.999,0.999
+Chemical:D020280,Sertraline,Chemical,NEGATIVE_CORRELATE,Disease:D003866,Depressive Disorder,Disease,2006,train,1,17068314,0.9982,0.9982,0.9982
+Chemical:D000068836,Rivastigmine,Chemical,POSITIVE_CORRELATE,Disease:D009325,Nausea,Disease,2006,train,1,16574032,0.8517,0.8517,0.8517
+Chemical:D006854,Hydrocortisone,Chemical,POSITIVE_CORRELATE,Chemical:D015735,Mifepristone,Chemical,2006,train,1,16770728,0.9992,0.9992,0.9992
+Chemical:D015735,Mifepristone,Chemical,POSITIVE_CORRELATE,Gene:5443,POMC,Gene,2006,train,1,16770728,0.9983,0.9983,0.9983
+Gene:5743,PTGS2,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2007,train,1,17068392,0.9996,0.9996,0.9996
+Chemical:D003534,Cyproterone,Chemical,COMPARE,Chemical:D006220,Haloperidol,Chemical,2007,train,1,17388716,0.7595,0.7595,0.7595
+Chemical:D000068579,Celecoxib,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2007,train,1,17068392,0.9232,0.9232,0.9232
+Chemical:D000068579,Celecoxib,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2007,train,1,17068392,0.9985,0.9985,0.9985
+Chemical:D000068579,Celecoxib,Chemical,NEGATIVE_CORRELATE,Gene:5743,PTGS2,Gene,2007,train,1,17068392,0.9992,0.9992,0.9992
+Chemical:D003534,Cyproterone,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2007,train,1,17388716,0.9979,0.9979,0.9979
+Chemical:D003534,Cyproterone,Chemical,NEGATIVE_CORRELATE,Disease:D010554,Personality Disorders,Disease,2007,train,1,17388716,0.9991,0.9991,0.9991
+Chemical:D006220,Haloperidol,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2007,train,1,17388716,0.9969,0.9969,0.9969
+Chemical:D006220,Haloperidol,Chemical,NEGATIVE_CORRELATE,Disease:D010554,Personality Disorders,Disease,2007,train,1,17388716,0.999,0.999,0.999
+Chemical:D015118,Eicosapentaenoic Acid,Chemical,ASSOCIATE,Disease:D012816,Signs and Symptoms,Disease,2008,train,1,17582225,0.8192,0.8192,0.8192
+Chemical:D004281,Docosahexaenoic Acids,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2008,train,1,17582225,0.9936,0.9936,0.9936
+Chemical:D004281,Docosahexaenoic Acids,Chemical,NEGATIVE_CORRELATE,Disease:D012816,Signs and Symptoms,Disease,2008,train,1,17582225,0.885,0.885,0.885
+Chemical:D015118,Eicosapentaenoic Acid,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2008,train,1,17582225,0.9466,0.9466,0.9466
+Chemical:D015525,Fatty Acids Omega-3,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2008,train,1,17582225,0.9978,0.9978,0.9978
+Chemical:D015525,Fatty Acids Omega-3,Chemical,NEGATIVE_CORRELATE,Disease:D001523,Mental Disorders,Disease,2008,train,1,17582225,0.9151,0.9151,0.9151
+Chemical:D015525,Fatty Acids Omega-3,Chemical,NEGATIVE_CORRELATE,Disease:D012816,Signs and Symptoms,Disease,2008,train,1,17582225,0.8174,0.8174,0.8174
+Chemical:D015525,Fatty Acids Omega-3,Chemical,POSITIVE_CORRELATE,Disease:D003866,Depressive Disorder,Disease,2008,train,1,17582225,0.9993,0.9993,0.9993
+Chemical:D015525,Fatty Acids Omega-3,Chemical,POSITIVE_CORRELATE,Disease:D011595,Psychomotor Agitation,Disease,2008,train,1,17582225,0.9836,0.9836,0.9836
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2009,train,1,19573486,0.9988,0.9988,0.9988
+Chemical:D008094,Lithium,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2009,train,1,19573486,0.9988,0.9988,0.9988
+Chemical:D008094,Lithium,Chemical,NEGATIVE_CORRELATE,Disease:D001714,Bipolar Disorder,Disease,2009,train,1,19573486,0.9989,0.9989,0.9989
+Chemical:D008094,Lithium,Chemical,POSITIVE_CORRELATE,Gene:4137,MAPT,Gene,2009,train,1,19573486,0.9627,0.9627,0.9627
+Chemical:C092280,phenserine,Chemical,ASSOCIATE,Gene:351,APP,Gene,2010,train,1,20930279,0.9958,0.9958,0.9958
+Gene:1786,DNMT1,Gene,ASSOCIATE,Disease:C537849,Norrie disease,Disease,2010,train,1,19117641,0.9611,0.9611,0.9611
+Gene:1786,DNMT1,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2010,train,1,19117641,0.9974,0.9974,0.9974
+Gene:1786,DNMT1,Gene,ASSOCIATE,Gene:6154,RPL26,Gene,2010,train,1,19117641,0.9991,0.9991,0.9991
+Gene:5252,PHF1,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2010,train,1,19117641,0.9983,0.9983,0.9983
+Gene:5252,PHF1,Gene,ASSOCIATE,Disease:D055956,Diffuse Neurofibrillary Tangles with Calcification,Disease,2010,train,1,19117641,0.9995,0.9995,0.9995
+Gene:54815,GATAD2A,Gene,ASSOCIATE,Disease:C537849,Norrie disease,Disease,2010,train,1,19117641,0.9963,0.9963,0.9963
+Gene:54815,GATAD2A,Gene,ASSOCIATE,Gene:6154,RPL26,Gene,2010,train,1,19117641,0.9984,0.9984,0.9984
+Gene:6154,RPL26,Gene,ASSOCIATE,Disease:C537849,Norrie disease,Disease,2010,train,1,19117641,0.8418,0.8418,0.8418
+Gene:6154,RPL26,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2010,train,1,19117641,0.987,0.987,0.987
+Gene:6154,RPL26,Gene,ASSOCIATE,Gene:8932,MBD2,Gene,2010,train,1,19117641,0.9993,0.9993,0.9993
+Gene:8932,MBD2,Gene,ASSOCIATE,Disease:C537849,Norrie disease,Disease,2010,train,1,19117641,0.9978,0.9978,0.9978
+Gene:8932,MBD2,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2010,train,1,19117641,0.9984,0.9984,0.9984
+Chemical:C092280,phenserine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2010,train,1,20930279,0.9984,0.9984,0.9984
+Chemical:C092280,phenserine,Chemical,NEGATIVE_CORRELATE,Gene:43,ACHE,Gene,2010,train,1,20930279,0.9987,0.9987,0.9987
+Chemical:D000068836,Rivastigmine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2010,train,1,20164585,0.9976,0.9976,0.9976
+Chemical:D000068836,Rivastigmine,Chemical,NEGATIVE_CORRELATE,Disease:D006212,Hallucinations,Disease,2010,train,1,20164585,0.9984,0.9984,0.9984
+Chemical:D000068836,Rivastigmine,Chemical,NEGATIVE_CORRELATE,Disease:D010300,Parkinson Disease,Disease,2010,train,1,20164585,0.997,0.997,0.997
+Chemical:D000068836,Rivastigmine,Chemical,NEGATIVE_CORRELATE,Disease:D020961,Lewy Body Disease,Disease,2010,train,1,20164585,0.9973,0.9973,0.9973
+Chemical:D000077154,Rosiglitazone,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2010,train,1,20733306,0.9751,0.9751,0.9751
+Chemical:D004872,Ergocalciferols,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2011,train,1,21694461,0.8919,0.8919,0.8919
+Chemical:D014807,Vitamin D,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2011,train,1,21694461,0.5416,0.5416,0.5416
+Chemical:D014807,Vitamin D,Chemical,ASSOCIATE,Disease:D003704,Dementia,Disease,2011,train,1,21694461,0.893,0.893,0.893
+Gene:3630,INS,Gene,ASSOCIATE,Disease:D008569,Memory Disorders,Disease,2011,train,1,21694461,0.723,0.723,0.723
+Gene:5141,PDE4A,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2011,train,1,21222604,0.5873,0.5873,0.5873
+Chemical:C009217,scyllitol,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2011,train,1,21917766,0.9983,0.9983,0.9983
+Chemical:D000068579,Celecoxib,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2011,train,1,21784351,0.6236,0.6236,0.6236
+Chemical:D000077265,Donepezil,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2011,train,1,20825496,0.9971,0.9971,0.9971
+Chemical:D004974,Etazolate,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2011,train,1,21222604,0.9989,0.9989,0.9989
+Chemical:D004974,Etazolate,Chemical,NEGATIVE_CORRELATE,Gene:5141,PDE4A,Gene,2011,train,1,21222604,0.9991,0.9991,0.9991
+Chemical:D008094,Lithium,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2011,train,1,21525519,0.9989,0.9989,0.9989
+Chemical:D008094,Lithium,Chemical,NEGATIVE_CORRELATE,Disease:D060825,Cognitive Dysfunction,Disease,2011,train,1,21525519,0.9978,0.9978,0.9978
+Chemical:D009288,Naproxen,Chemical,NEGATIVE_CORRELATE,Disease:C536598,Alzheimer disease familial type 3,Disease,2011,train,1,21784351,0.9988,0.9988,0.9988
+Chemical:D009288,Naproxen,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2011,train,1,21784351,0.9988,0.9988,0.9988
+Chemical:D014807,Vitamin D,Chemical,NEGATIVE_CORRELATE,Disease:D008569,Memory Disorders,Disease,2011,train,1,21694461,0.4907,0.4907,0.4907
+Chemical:D003903,Deuterium,Chemical,POSITIVE_CORRELATE,Gene:3630,INS,Gene,2011,train,1,21694461,0.9541,0.9541,0.9541
+Chemical:D014807,Vitamin D,Chemical,POSITIVE_CORRELATE,Gene:3630,INS,Gene,2011,train,1,21694461,0.9986,0.9986,0.9986
+Chemical:D014807,Vitamin D,Chemical,POSITIVE_CORRELATE,Gene:3643,INSR,Gene,2011,train,1,21694461,0.9994,0.9994,0.9994
+Gene:3630,INS,Gene,POSITIVE_CORRELATE,Gene:3643,INSR,Gene,2011,train,1,21694461,0.9992,0.9992,0.9992
+Gene:351,APP,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2012,train,1,22531418,0.9997,0.9997,0.9997
+Chemical:D000077265,Donepezil,Chemical,COTREAT,Chemical:D008559,Memantine,Chemical,2012,train,1,22397651,0.77,0.77,0.77
+Chemical:D001205,Ascorbic Acid,Chemical,COTREAT,Chemical:D008063,Thioctic Acid,Chemical,2012,train,1,22431837,0.6097,0.6097,0.6097
+Chemical:C484278,LY 411 575,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2012,train,1,22531418,0.9614,0.9614,0.9614
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2012,train,1,22672770,0.9985,0.9985,0.9985
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2012,train,1,22672770,0.9359,0.9359,0.9359
+Chemical:D000077265,Donepezil,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2012,train,1,22397651,0.9969,0.9969,0.9969
+Chemical:D000409,Alanine,Chemical,NEGATIVE_CORRELATE,Chemical:D028441,F2-Isoprostanes,Chemical,2012,train,1,22431837,0.9989,0.9989,0.9989
+Chemical:D001205,Ascorbic Acid,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2012,train,1,22431837,0.9973,0.9973,0.9973
+Chemical:D008063,Thioctic Acid,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2012,train,1,22431837,0.9865,0.9865,0.9865
+Chemical:D008559,Memantine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2012,train,1,22397651,0.9954,0.9954,0.9954
+Chemical:D014451,Ubiquinone,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2012,train,1,22431837,0.998,0.998,0.998
+Chemical:D014810,Vitamin E,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2012,train,1,22431837,0.9979,0.9979,0.9979
+Chemical:D024502,alpha-Tocopherol,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2012,train,1,22431837,0.9548,0.9548,0.9548
+Chemical:D000409,Alanine,Chemical,POSITIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2012,train,1,22431837,0.9965,0.9965,0.9965
+Chemical:C484278,LY 411 575,Chemical,ASSOCIATE,Disease:D007757,Laboratory Infection,Disease,2013,train,1,23883379,0.4424,0.4424,0.4424
+Chemical:D002784,Cholesterol,Chemical,ASSOCIATE,Chemical:D014527,Uric Acid,Chemical,2013,train,1,23883379,0.9937,0.9937,0.9937
+Chemical:D002784,Cholesterol,Chemical,ASSOCIATE,Gene:213,ALB,Gene,2013,train,1,23883379,0.9782,0.9782,0.9782
+Chemical:D014527,Uric Acid,Chemical,ASSOCIATE,Disease:D007757,Laboratory Infection,Disease,2013,train,1,23883379,0.6757,0.6757,0.6757
+Chemical:D014527,Uric Acid,Chemical,ASSOCIATE,Gene:213,ALB,Gene,2013,train,1,23883379,0.9876,0.9876,0.9876
+Gene:1191,CLU,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2013,train,1,23411014,0.9996,0.9996,0.9996
+Gene:213,ALB,Gene,ASSOCIATE,Disease:D007757,Laboratory Infection,Disease,2013,train,1,23883379,0.5398,0.5398,0.5398
+Gene:2936,GSR,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2013,train,1,23871825,0.9544,0.9544,0.9544
+Gene:351,APP,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2013,train,1,23883379,0.9953,0.9953,0.9953
+Gene:590,BCHE,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2013,train,1,23239554,0.9414,0.9414,0.9414
+Chemical:C484278,LY 411 575,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2013,train,1,23883379,0.9988,0.9988,0.9988
+Chemical:C520571,tideglusib,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2013,train,1,22936007,0.9988,0.9988,0.9988
+Chemical:D000068836,Rivastigmine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2013,train,1,23871825,0.9982,0.9982,0.9982
+Chemical:D000068836,Rivastigmine,Chemical,NEGATIVE_CORRELATE,Gene:3569,IL6,Gene,2013,train,1,23871825,0.9992,0.9992,0.9992
+Chemical:D004974,Etazolate,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2013,train,1,23234880,0.9986,0.9986,0.9986
+Chemical:D008094,Lithium,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2013,train,1,22746245,0.9989,0.9989,0.9989
+Chemical:D008094,Lithium,Chemical,NEGATIVE_CORRELATE,Disease:D001714,Bipolar Disorder,Disease,2013,train,1,22746245,0.999,0.999,0.999
+Chemical:D008094,Lithium,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2013,train,1,22746245,0.9981,0.9981,0.9981
+Chemical:D008094,Lithium,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2013,train,1,22746245,0.9987,0.9987,0.9987
+Chemical:D008094,Lithium,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2013,train,1,22746245,0.9957,0.9957,0.9957
+Chemical:D008094,Lithium,Chemical,NEGATIVE_CORRELATE,Gene:4137,MAPT,Gene,2013,train,1,22746245,0.8915,0.8915,0.8915
+Chemical:D004974,Etazolate,Chemical,POSITIVE_CORRELATE,Disease:D001327,Autoimmune Diseases,Disease,2013,train,1,23234880,0.9981,0.9981,0.9981
+Chemical:D004974,Etazolate,Chemical,POSITIVE_CORRELATE,Disease:D002494,Central Nervous System Infections,Disease,2013,train,1,23234880,0.999,0.999,0.999
+Chemical:D004974,Etazolate,Chemical,POSITIVE_CORRELATE,Disease:D003920,Diabetes Mellitus,Disease,2013,train,1,23234880,0.999,0.999,0.999
+Chemical:D004974,Etazolate,Chemical,POSITIVE_CORRELATE,Disease:D007249,Inflammation,Disease,2013,train,1,23234880,0.9982,0.9982,0.9982
+Chemical:D006710,Homocysteine,Chemical,POSITIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2013,train,1,23871825,0.9992,0.9992,0.9992
+Chemical:D017127,Glycation End Products Advanced,Chemical,POSITIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2013,train,1,23871825,0.9953,0.9953,0.9953
+Gene:3569,IL6,Gene,POSITIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2013,train,1,23871825,0.9986,0.9986,0.9986
+Gene:7124,TNF,Gene,POSITIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2013,train,1,23871825,0.9989,0.9989,0.9989
+Chemical:D008055,Lipids,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,1,24898653,0.9976,0.9976,0.9976
+Chemical:D010713,Phosphatidylcholines,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,1,24898653,0.9625,0.9625,0.9625
+Chemical:D010713,Phosphatidylcholines,Chemical,ASSOCIATE,Disease:D060825,Cognitive Dysfunction,Disease,2014,train,1,24898653,0.9785,0.9785,0.9785
+Chemical:D010743,Phospholipids,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,1,24898653,0.9942,0.9942,0.9942
+Gene:177,AGER,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,1,24696507,0.9949,0.9949,0.9949
+Gene:177,AGER,Gene,ASSOCIATE,Gene:351,APP,Gene,2014,train,1,24696507,0.9995,0.9995,0.9995
+Gene:2308,FOXO1,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,1,25364236,0.9996,0.9996,0.9996
+Gene:348,APOE,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,2,24450891|24479631,0.7689999999999999,0.9994,0.5386
+Gene:348,APOE,Gene,ASSOCIATE,Disease:D004487,Edema,Disease,2014,train,1,24450891,0.5837,0.5837,0.5837
+Gene:348,APOE,Gene,ASSOCIATE,Disease:D020914,Myopathies Structural Congenital,Disease,2014,train,1,24479631,0.9994,0.9994,0.9994
+Gene:351,APP,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,2,24450890|24696507,0.98845,0.9948,0.9821
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,1,24270207,0.9995,0.9995,0.9995
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D011618,Psychotic Disorders,Disease,2014,train,1,24270207,0.9975,0.9975,0.9975
+Gene:590,BCHE,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,1,24479631,0.9926,0.9926,0.9926
+Chemical:C000655744,azeliragon,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,2,24423155|24696507,0.999,0.9991,0.9989
+Chemical:C000655744,azeliragon,Chemical,NEGATIVE_CORRELATE,Gene:177,AGER,Gene,2014,train,1,24696507,0.9993,0.9993,0.9993
+Chemical:C545458,bapineuzumab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,1,24450891,0.9989,0.9989,0.9989
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:C000718787,AA amyloidosis,Disease,2014,train,1,24450890,0.761,0.761,0.761
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,1,24450890,0.9989,0.9989,0.9989
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2014,train,1,24450890,0.8318,0.8318,0.8318
+Chemical:C576396,2-(4'-(5-methylhexahydropyrrolo(3 4-b)pyrrol-1-yl)biphenyl-4-yl)-2H-pyridazin-3-one,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,1,25024314,0.9028,0.9028,0.9028
+Chemical:C584004,ABT-384,Chemical,NEGATIVE_CORRELATE,Chemical:D006854,Hydrocortisone,Chemical,2014,train,1,24418055,0.9982,0.9982,0.9982
+Chemical:D000068580,Varenicline,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,1,24247022,0.9977,0.9977,0.9977
+Chemical:D000068836,Rivastigmine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,1,25364236,0.9986,0.9986,0.9986
+Chemical:D000077265,Donepezil,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,2,24418055|25364236,0.9966,0.9985,0.9947
+Chemical:D005702,Galantamine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,1,25364236,0.9982,0.9982,0.9982
+Chemical:D010713,Phosphatidylcholines,Chemical,NEGATIVE_CORRELATE,Chemical:D010743,Phospholipids,Chemical,2014,train,1,24898653,0.985,0.985,0.985
+Chemical:C000655744,azeliragon,Chemical,POSITIVE_CORRELATE,Disease:C537863,Ocular Albinism type 1,Disease,2014,train,1,24696507,0.8657,0.8657,0.8657
+Chemical:C000655744,azeliragon,Chemical,POSITIVE_CORRELATE,Disease:D000067251,Symptom Flare Up,Disease,2014,train,1,24423155,0.999,0.999,0.999
+Chemical:C000655744,azeliragon,Chemical,POSITIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2014,train,1,24696507,0.999,0.999,0.999
+Chemical:C545458,bapineuzumab,Chemical,POSITIVE_CORRELATE,Disease:C564543,Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies,Disease,2014,train,1,24450891,0.6332,0.6332,0.6332
+Chemical:C545458,bapineuzumab,Chemical,POSITIVE_CORRELATE,Disease:D004487,Edema,Disease,2014,train,1,24450891,0.9962,0.9962,0.9962
+Chemical:C584004,ABT-384,Chemical,POSITIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2014,train,1,24418055,0.9897,0.9897,0.9897
+Chemical:C584004,ABT-384,Chemical,POSITIVE_CORRELATE,Disease:D003480,Cushing Syndrome,Disease,2014,train,1,24418055,0.7543,0.7543,0.7543
+Chemical:D000068580,Varenicline,Chemical,POSITIVE_CORRELATE,Disease:D001068,Feeding and Eating Disorders,Disease,2014,train,1,24247022,0.8418,0.8418,0.8418
+Chemical:D000068580,Varenicline,Chemical,POSITIVE_CORRELATE,Disease:D005767,Gastrointestinal Diseases,Disease,2014,train,1,24247022,0.9953,0.9953,0.9953
+Chemical:D000068580,Varenicline,Chemical,POSITIVE_CORRELATE,Disease:D009325,Nausea,Disease,2014,train,1,24247022,0.9708,0.9708,0.9708
+Chemical:D000068580,Varenicline,Chemical,POSITIVE_CORRELATE,Disease:D014839,Vomiting,Disease,2014,train,1,24247022,0.954,0.954,0.954
+Chemical:D006854,Hydrocortisone,Chemical,POSITIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2014,train,1,24418055,0.8848,0.8848,0.8848
+Chemical:C092280,phenserine,Chemical,ASSOCIATE,Chemical:D005947,Glucose,Chemical,2015,train,1,26401704,0.9354,0.9354,0.9354
+Chemical:D000077265,Donepezil,Chemical,ASSOCIATE,Gene:348,APOE,Gene,2015,train,1,26402762,0.9713,0.9713,0.9713
+Chemical:D000109,Acetylcholine,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,26402001,0.8943,0.8943,0.8943
+Chemical:D005947,Glucose,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,26401704,0.8702,0.8702,0.8702
+Gene:10452,TOMM40,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,26543236,0.9994,0.9994,0.9994
+Gene:10979,FERMT2,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,26543236,0.9993,0.9993,0.9993
+Gene:23607,CD2AP,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,26543236,0.9953,0.9953,0.9953
+Gene:348,APOE,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,3,25688081|26402762|26543236,0.8658,0.969,0.6773
+Gene:351,APP,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,2,25688081|26401704,0.7287,0.9994,0.458
+Gene:4277,MICB,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,25613099,0.8862,0.8862,0.8862
+Gene:5819,NECTIN2,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,26543236,0.9995,0.9995,0.9995
+Gene:6653,SORL1,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,26543236,0.9993,0.9993,0.9993
+Gene:7124,TNF,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,25613099,0.9979,0.9979,0.9979
+Chemical:D000077265,Donepezil,Chemical,COTREAT,Chemical:D005997,Glycerylphosphorylcholine,Chemical,2015,train,1,26402001,0.891,0.891,0.891
+Chemical:C092280,phenserine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,26401704,0.997,0.997,0.997
+Chemical:C092280,phenserine,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2015,train,1,26401704,0.999,0.999,0.999
+Chemical:C484278,LY 411 575,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,26402769,0.9614,0.9614,0.9614
+Chemical:C520571,tideglusib,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,25537011,0.9977,0.9977,0.9977
+Chemical:C520571,tideglusib,Chemical,NEGATIVE_CORRELATE,Gene:23621,BACE1,Gene,2015,train,1,25537011,0.9207,0.9207,0.9207
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,26402769,0.9385,0.9385,0.9385
+Chemical:D000068836,Rivastigmine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,25675992,0.999,0.999,0.999
+Chemical:D000077265,Donepezil,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,3,25596420|26402001|26402762,0.9984333333333333,0.999,0.9974
+Chemical:D000077265,Donepezil,Chemical,NEGATIVE_CORRELATE,Disease:D001284,Atrophy,Disease,2015,train,1,25596420,0.9985,0.9985,0.9985
+Chemical:D005997,Glycerylphosphorylcholine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,26402001,0.9985,0.9985,0.9985
+Chemical:D008559,Memantine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,25537011,0.9968,0.9968,0.9968
+Chemical:D014810,Vitamin E,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2015,train,1,25301682,0.9603,0.9603,0.9603
+Chemical:D015283,Citalopram,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,26305876,0.9958,0.9958,0.9958
+Chemical:D015283,Citalopram,Chemical,NEGATIVE_CORRELATE,Disease:D011595,Psychomotor Agitation,Disease,2015,train,1,26305876,0.997,0.997,0.997
+Chemical:D019821,Simvastatin,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2015,train,1,25301682,0.999,0.999,0.999
+Chemical:C484278,LY 411 575,Chemical,POSITIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2015,train,1,26402769,0.9834,0.9834,0.9834
+Chemical:C520571,tideglusib,Chemical,POSITIVE_CORRELATE,Disease:D003967,Diarrhea,Disease,2015,train,1,25537011,0.9853,0.9853,0.9853
+Chemical:C550616,solanezumab,Chemical,POSITIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2015,train,1,26402769,0.9714,0.9714,0.9714
+Chemical:D019821,Simvastatin,Chemical,POSITIVE_CORRELATE,Gene:351,APP,Gene,2015,train,1,25301682,0.9993,0.9993,0.9993
+Chemical:C000615233,Carbon-11,Chemical,ASSOCIATE,Chemical:C475519,((11)C)PIB,Chemical,2016,train,1,27163805,0.9063,0.9063,0.9063
+Chemical:C475519,((11)C)PIB,Chemical,ASSOCIATE,Chemical:C545458,bapineuzumab,Chemical,2016,train,1,27163805,0.9259,0.9259,0.9259
+Chemical:C545186,florbetapir,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2016,train,1,26822146,0.7249,0.7249,0.7249
+Chemical:D000089983,Escitalopram,Chemical,ASSOCIATE,Disease:D001523,Mental Disorders,Disease,2016,train,1,26553313,0.8154,0.8154,0.8154
+Gene:348,APOE,Gene,ASSOCIATE,Disease:D001927,Brain Diseases,Disease,2016,train,1,26822146,0.6254,0.6254,0.6254
+Gene:351,APP,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2016,train,2,27048170|27163830,0.7169,0.9304,0.5034
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2016,train,1,27447428,0.9988,0.9988,0.9988
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2016,train,1,27048170,0.9983,0.9983,0.9983
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2016,train,1,27048170,0.9766,0.9766,0.9766
+Chemical:C475519,((11)C)PIB,Chemical,NEGATIVE_CORRELATE,Chemical:D004958,Estradiol,Chemical,2016,train,1,27163830,0.9983,0.9983,0.9983
+Chemical:C475519,((11)C)PIB,Chemical,NEGATIVE_CORRELATE,Disease:D001927,Brain Diseases,Disease,2016,train,1,27163805,0.5762,0.5762,0.5762
+Chemical:C545458,bapineuzumab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2016,train,3,26639957|27163805|27176461,0.9976666666666668,0.9988,0.9967
+Chemical:C545458,bapineuzumab,Chemical,NEGATIVE_CORRELATE,Disease:D001927,Brain Diseases,Disease,2016,train,1,27163805,0.999,0.999,0.999
+Chemical:C545458,bapineuzumab,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2016,train,1,26639957,0.9974,0.9974,0.9974
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2016,train,1,26238576,0.999,0.999,0.999
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2016,train,1,26238576,0.9986,0.9986,0.9986
+Chemical:D000077610,Bexarotene,Chemical,NEGATIVE_CORRELATE,Disease:C000718787,AA amyloidosis,Disease,2016,train,1,26822146,0.5628,0.5628,0.5628
+Chemical:D000077610,Bexarotene,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2016,train,1,26822146,0.9988,0.9988,0.9988
+Chemical:D000077610,Bexarotene,Chemical,NEGATIVE_CORRELATE,Disease:D001927,Brain Diseases,Disease,2016,train,1,26822146,0.997,0.997,0.997
+Chemical:D000089983,Escitalopram,Chemical,NEGATIVE_CORRELATE,Disease:C538175,Acquired ichthyosis,Disease,2016,train,1,26553313,0.9953,0.9953,0.9953
+Chemical:D000089983,Escitalopram,Chemical,NEGATIVE_CORRELATE,Disease:C566985,Microphthalmia Syndromic 10,Disease,2016,train,1,26553313,0.9961,0.9961,0.9961
+Chemical:D000089983,Escitalopram,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2016,train,1,26553313,0.9962,0.9962,0.9962
+Chemical:D004958,Estradiol,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2016,train,1,27163830,0.9991,0.9991,0.9991
+Chemical:D000077610,Bexarotene,Chemical,POSITIVE_CORRELATE,Chemical:D014280,Triglycerides,Chemical,2016,train,1,26822146,0.9993,0.9993,0.9993
+Chemical:D000077610,Bexarotene,Chemical,POSITIVE_CORRELATE,Gene:6256,RXRA,Gene,2016,train,1,26822146,0.9985,0.9985,0.9985
+Chemical:D064586,Selenic Acid,Chemical,POSITIVE_CORRELATE,Gene:5524,PTPA,Gene,2016,train,1,27447428,0.9989,0.9989,0.9989
+Chemical:D000077185,Resveratrol,Chemical,ASSOCIATE,Disease:D007249,Inflammation,Disease,2017,train,1,28086917,0.9992,0.9992,0.9992
+Chemical:D018967,Risperidone,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2017,train,1,28269767,0.934,0.934,0.934
+Gene:23411,SIRT1,Gene,ASSOCIATE,Disease:D019636,Neurodegenerative Diseases,Disease,2017,train,1,28086917,0.9996,0.9996,0.9996
+Gene:348,APOE,Gene,ASSOCIATE,Disease:C564543,Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies,Disease,2017,train,1,29221491,0.9972,0.9972,0.9972
+Gene:351,APP,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2017,train,2,28059783|28086917,0.761,0.9931,0.5289
+Gene:351,APP,Gene,ASSOCIATE,Disease:D001068,Feeding and Eating Disorders,Disease,2017,train,1,28269767,0.9949,0.9949,0.9949
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2017,train,1,28059783,0.9995,0.9995,0.9995
+Gene:5978,REST,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2017,train,1,28585932,0.834,0.834,0.834
+Chemical:C000608388,lanabecestat,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2017,train,1,27767991,0.9987,0.9987,0.9987
+Chemical:C000608388,lanabecestat,Chemical,NEGATIVE_CORRELATE,Gene:23621,BACE1,Gene,2017,train,1,27767991,0.9989,0.9989,0.9989
+Chemical:C000608388,lanabecestat,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2017,train,1,27767991,0.9989,0.9989,0.9989
+Chemical:C571128,gantenerumab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2017,train,1,29221491,0.9988,0.9988,0.9988
+Chemical:C571128,gantenerumab,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2017,train,1,29221491,0.8554,0.8554,0.8554
+Chemical:C571128,gantenerumab,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2017,train,1,29221491,0.9984,0.9984,0.9984
+Chemical:D000077185,Resveratrol,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2017,train,1,28086917,0.9982,0.9982,0.9982
+Chemical:D000077185,Resveratrol,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2017,train,1,28086917,0.9991,0.9991,0.9991
+Chemical:D000077185,Resveratrol,Chemical,NEGATIVE_CORRELATE,Gene:4318,MMP9,Gene,2017,train,1,28086917,0.9991,0.9991,0.9991
+Chemical:D000077185,Resveratrol,Chemical,NEGATIVE_CORRELATE,Gene:6352,CCL5,Gene,2017,train,1,28086917,0.9992,0.9992,0.9992
+Chemical:D000077287,Levetiracetam,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2017,train,1,28527204,0.9971,0.9971,0.9971
+Chemical:D000089983,Escitalopram,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2017,train,1,27716660,0.9987,0.9987,0.9987
+Chemical:D000089983,Escitalopram,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2017,train,1,27716660,0.8833,0.8833,0.8833
+Chemical:D000089983,Escitalopram,Chemical,NEGATIVE_CORRELATE,Disease:D003866,Depressive Disorder,Disease,2017,train,1,27716660,0.999,0.999,0.999
+Chemical:D001622,Betaine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2017,train,1,28671332,0.9932,0.9932,0.9932
+Chemical:D001622,Betaine,Chemical,NEGATIVE_CORRELATE,Disease:D007249,Inflammation,Disease,2017,train,1,28671332,0.9988,0.9988,0.9988
+Chemical:D001622,Betaine,Chemical,NEGATIVE_CORRELATE,Disease:D008569,Memory Disorders,Disease,2017,train,1,28671332,0.996,0.996,0.996
+Chemical:D001622,Betaine,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2017,train,1,28671332,0.9989,0.9989,0.9989
+Chemical:D001622,Betaine,Chemical,NEGATIVE_CORRELATE,Gene:4137,MAPT,Gene,2017,train,1,28671332,0.9991,0.9991,0.9991
+Chemical:D001622,Betaine,Chemical,NEGATIVE_CORRELATE,Gene:7124,TNF,Gene,2017,train,1,28671332,0.8761,0.8761,0.8761
+Chemical:D005702,Galantamine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2017,train,1,28269767,0.9816,0.9816,0.9816
+Chemical:D005702,Galantamine,Chemical,NEGATIVE_CORRELATE,Disease:D001523,Mental Disorders,Disease,2017,train,1,28269767,0.9989,0.9989,0.9989
+Chemical:D005702,Galantamine,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2017,train,1,28269767,0.9989,0.9989,0.9989
+Chemical:D018967,Risperidone,Chemical,NEGATIVE_CORRELATE,Disease:D001523,Mental Disorders,Disease,2017,train,1,28269767,0.999,0.999,0.999
+Chemical:D018967,Risperidone,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2017,train,1,28269767,0.9985,0.9985,0.9985
+Chemical:C571128,gantenerumab,Chemical,POSITIVE_CORRELATE,Disease:C564543,Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies,Disease,2017,train,1,29221491,0.9864,0.9864,0.9864
+Chemical:D000077185,Resveratrol,Chemical,POSITIVE_CORRELATE,Gene:2247,FGF2,Gene,2017,train,1,28086917,0.9994,0.9994,0.9994
+Chemical:D000077185,Resveratrol,Chemical,POSITIVE_CORRELATE,Gene:23411,SIRT1,Gene,2017,train,1,28086917,0.9984,0.9984,0.9984
+Chemical:D000077185,Resveratrol,Chemical,POSITIVE_CORRELATE,Gene:3565,IL4,Gene,2017,train,1,28086917,0.9994,0.9994,0.9994
+Chemical:D000077185,Resveratrol,Chemical,POSITIVE_CORRELATE,Gene:4319,MMP10,Gene,2017,train,1,28086917,0.9994,0.9994,0.9994
+Chemical:D000077185,Resveratrol,Chemical,POSITIVE_CORRELATE,Gene:6367,CCL22,Gene,2017,train,1,28086917,0.999,0.999,0.999
+Chemical:D001622,Betaine,Chemical,POSITIVE_CORRELATE,Chemical:D006710,Homocysteine,Chemical,2017,train,1,28671332,0.6429,0.6429,0.6429
+Chemical:D001622,Betaine,Chemical,POSITIVE_CORRELATE,Gene:5515,PPP2CA,Gene,2017,train,1,28671332,0.9991,0.9991,0.9991
+Chemical:D006710,Homocysteine,Chemical,POSITIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2017,train,1,28671332,0.9966,0.9966,0.9966
+Chemical:D006710,Homocysteine,Chemical,POSITIVE_CORRELATE,Disease:D044342,Malnutrition,Disease,2017,train,1,28671332,0.8217,0.8217,0.8217
+Chemical:D018967,Risperidone,Chemical,POSITIVE_CORRELATE,Disease:C000718787,AA amyloidosis,Disease,2017,train,1,28269767,0.9503,0.9503,0.9503
+Chemical:C000613570,verubecestat,Chemical,ASSOCIATE,Disease:C537863,Ocular Albinism type 1,Disease,2018,train,1,29719179,0.6384,0.6384,0.6384
+Gene:1401,CRP,Gene,ASSOCIATE,Disease:D008569,Memory Disorders,Disease,2018,train,1,29704641,0.9969,0.9969,0.9969
+Gene:1401,CRP,Gene,ASSOCIATE,Gene:348,APOE,Gene,2018,train,1,29704641,0.6633,0.6633,0.6633
+Gene:23621,BACE1,Gene,ASSOCIATE,Gene:351,APP,Gene,2018,train,1,29719179,0.9319,0.9319,0.9319
+Gene:23821,Bace1,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2018,train,1,30224383,0.9993,0.9993,0.9993
+Gene:23821,Bace1,Gene,ASSOCIATE,Disease:D003704,Dementia,Disease,2018,train,1,30224383,0.9822,0.9822,0.9822
+Gene:351,APP,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2018,train,2,29365294|29719179,0.94235,0.9769,0.9078
+Gene:351,APP,Gene,ASSOCIATE,Disease:D007249,Inflammation,Disease,2018,train,1,29704641,0.9992,0.9992,0.9992
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2018,train,1,29228201,0.9993,0.9993,0.9993
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D001927,Brain Diseases,Disease,2018,train,1,29228201,0.9982,0.9982,0.9982
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D003072,Cognition Disorders,Disease,2018,train,1,29228201,0.5414,0.5414,0.5414
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D055956,Diffuse Neurofibrillary Tangles with Calcification,Disease,2018,train,1,29228201,0.9995,0.9995,0.9995
+Gene:54226,App,Gene,ASSOCIATE,Disease:D003704,Dementia,Disease,2018,train,1,30224383,0.7141,0.7141,0.7141
+Chemical:D000077265,Donepezil,Chemical,COMPARE,Chemical:D008559,Memantine,Chemical,2018,train,1,29710726,0.7294,0.7294,0.7294
+Chemical:C000613570,verubecestat,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2018,train,1,29719179,0.999,0.999,0.999
+Chemical:C000613570,verubecestat,Chemical,NEGATIVE_CORRELATE,Gene:23621,BACE1,Gene,2018,train,1,29719179,0.999,0.999,0.999
+Chemical:C000613570,verubecestat,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2018,train,1,29719179,0.9991,0.9991,0.9991
+Chemical:C000628578,Umibecestat,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2018,train,1,30224383,0.9987,0.9987,0.9987
+Chemical:C000628578,Umibecestat,Chemical,NEGATIVE_CORRELATE,Gene:11820,App,Gene,2018,train,1,30224383,0.9982,0.9982,0.9982
+Chemical:C000628578,Umibecestat,Chemical,NEGATIVE_CORRELATE,Gene:23821,Bace1,Gene,2018,train,1,30224383,0.9992,0.9992,0.9992
+Chemical:C000628578,Umibecestat,Chemical,NEGATIVE_CORRELATE,Gene:29392,Bace1,Gene,2018,train,1,30224383,0.999,0.999,0.999
+Chemical:C000628578,Umibecestat,Chemical,NEGATIVE_CORRELATE,Gene:54226,App,Gene,2018,train,1,30224383,0.9989,0.9989,0.9989
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2018,train,2,29365294|29405226,0.9987,0.9989,0.9985
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2018,train,1,29365294,0.5712,0.5712,0.5712
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2018,train,1,29365294,0.9979,0.9979,0.9979
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2018,train,1,29365294,0.9992,0.9992,0.9992
+Chemical:D000077265,Donepezil,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2018,train,1,29710726,0.9985,0.9985,0.9985
+Chemical:D008559,Memantine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2018,train,2,29550981|29710726,0.9949,0.9985,0.9913
+Chemical:D015283,Citalopram,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2018,train,2,29969907|30248052,0.9978499999999999,0.9984,0.9973
+Chemical:D015283,Citalopram,Chemical,NEGATIVE_CORRELATE,Disease:D001523,Mental Disorders,Disease,2018,train,1,30248052,0.9989,0.9989,0.9989
+Chemical:D015283,Citalopram,Chemical,NEGATIVE_CORRELATE,Disease:D011595,Psychomotor Agitation,Disease,2018,train,1,29969907,0.9992,0.9992,0.9992
+Gene:1401,CRP,Gene,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2018,train,1,29704641,0.826,0.826,0.826
+Chemical:C000613570,verubecestat,Chemical,POSITIVE_CORRELATE,Disease:D012893,Sleep Wake Disorders,Disease,2018,train,1,29719179,0.7652,0.7652,0.7652
+Chemical:C000613570,verubecestat,Chemical,POSITIVE_CORRELATE,Disease:D015431,Weight Loss,Disease,2018,train,1,29719179,0.9399,0.9399,0.9399
+Chemical:C545186,florbetapir,Chemical,POSITIVE_CORRELATE,Disease:D058225,Plaque Amyloid,Disease,2018,train,1,29365294,0.9346,0.9346,0.9346
+Chemical:C550616,solanezumab,Chemical,POSITIVE_CORRELATE,Disease:C000718787,AA amyloidosis,Disease,2018,train,1,29365294,0.9984,0.9984,0.9984
+Chemical:C550616,solanezumab,Chemical,POSITIVE_CORRELATE,Disease:D000080324,Choroidal Effusions,Disease,2018,train,1,29365294,0.9849,0.9849,0.9849
+Chemical:C550616,solanezumab,Chemical,POSITIVE_CORRELATE,Disease:D001929,Brain Edema,Disease,2018,train,1,29365294,0.983,0.983,0.983
+Gene:11820,App,Gene,POSITIVE_CORRELATE,Gene:23821,Bace1,Gene,2018,train,1,30224383,0.9877,0.9877,0.9877
+Gene:3060,HCRT,Gene,POSITIVE_CORRELATE,Disease:D012892,Sleep Deprivation,Disease,2018,train,1,29425372,0.9994,0.9994,0.9994
+Chemical:D000077270,Exenatide,Chemical,ASSOCIATE,Gene:2740,GLP1R,Gene,2019,train,1,31518224,0.951,0.951,0.951
+Chemical:D003847,Deoxyglucose,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2019,train,1,31817451,0.9839,0.9839,0.9839
+Chemical:D003849,Deoxyguanosine,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2019,train,1,31817451,0.925,0.925,0.925
+Gene:348,APOE,Gene,ASSOCIATE,Gene:351,APP,Gene,2019,train,1,30654834,0.9992,0.9992,0.9992
+Gene:3630,INS,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2019,train,1,30958348,0.7793,0.7793,0.7793
+Gene:3667,IRS1,Gene,ASSOCIATE,Disease:D004819,Epidermodysplasia Verruciformis,Disease,2019,train,1,30958348,0.9975,0.9975,0.9975
+Gene:3667,IRS1,Gene,ASSOCIATE,Disease:D007333,Insulin Resistance,Disease,2019,train,1,30958348,0.9993,0.9993,0.9993
+Chemical:C000613570,verubecestat,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2019,train,1,31387606,0.9987,0.9987,0.9987
+Chemical:C000613570,verubecestat,Chemical,NEGATIVE_CORRELATE,Gene:23621,BACE1,Gene,2019,train,1,31387606,0.999,0.999,0.999
+Chemical:C000613570,verubecestat,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2019,train,1,31387606,0.9991,0.9991,0.9991
+Chemical:C050426,huperzine A,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2019,train,1,30839402,0.999,0.999,0.999
+Chemical:C050426,huperzine A,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2019,train,1,30839402,0.999,0.999,0.999
+Chemical:C050426,huperzine A,Chemical,NEGATIVE_CORRELATE,Gene:43,ACHE,Gene,2019,train,1,30839402,0.8649,0.8649,0.8649
+Chemical:C510793,pimavanserin,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2019,train,1,30569083,0.9984,0.9984,0.9984
+Chemical:C510793,pimavanserin,Chemical,NEGATIVE_CORRELATE,Disease:D006212,Hallucinations,Disease,2019,train,1,30569083,0.9989,0.9989,0.9989
+Chemical:C510793,pimavanserin,Chemical,NEGATIVE_CORRELATE,Disease:D010300,Parkinson Disease,Disease,2019,train,1,30569083,0.9985,0.9985,0.9985
+Chemical:C510793,pimavanserin,Chemical,NEGATIVE_CORRELATE,Disease:D011618,Psychotic Disorders,Disease,2019,train,1,30569083,0.999,0.999,0.999
+Chemical:C510793,pimavanserin,Chemical,NEGATIVE_CORRELATE,Disease:D063726,Delusional Parasitosis,Disease,2019,train,1,30569083,0.9989,0.9989,0.9989
+Chemical:C510793,pimavanserin,Chemical,NEGATIVE_CORRELATE,Gene:3356,HTR2A,Gene,2019,train,1,30569083,0.9988,0.9988,0.9988
+Chemical:D000077270,Exenatide,Chemical,NEGATIVE_CORRELATE,Chemical:D005947,Glucose,Chemical,2019,train,1,31518224,0.9988,0.9988,0.9988
+Chemical:D000077270,Exenatide,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2019,train,1,31518224,0.988,0.988,0.988
+Chemical:D000077270,Exenatide,Chemical,NEGATIVE_CORRELATE,Disease:D003924,Diabetes Mellitus Type 2,Disease,2019,train,1,31518224,0.9984,0.9984,0.9984
+Chemical:D000077270,Exenatide,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2019,train,1,31518224,0.999,0.999,0.999
+Chemical:D003523,Cycloserine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2019,train,1,30958353,0.9967,0.9967,0.9967
+Chemical:D003523,Cycloserine,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2019,train,1,30958353,0.9581,0.9581,0.9581
+Chemical:D008094,Lithium,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2019,train,1,30947755,0.9831,0.9831,0.9831
+Chemical:D008094,Lithium,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2019,train,1,30947755,0.9988,0.9988,0.9988
+Chemical:D008094,Lithium,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2019,train,1,30947755,0.9984,0.9984,0.9984
+Chemical:D008094,Lithium,Chemical,NEGATIVE_CORRELATE,Disease:D060825,Cognitive Dysfunction,Disease,2019,train,1,30947755,0.9969,0.9969,0.9969
+Chemical:C000613570,verubecestat,Chemical,POSITIVE_CORRELATE,Disease:C537863,Ocular Albinism type 1,Disease,2019,train,1,31387606,0.9987,0.9987,0.9987
+Chemical:C000613570,verubecestat,Chemical,POSITIVE_CORRELATE,Disease:D001072,Apraxias,Disease,2019,train,1,31387606,0.9982,0.9982,0.9982
+Chemical:C000613570,verubecestat,Chemical,POSITIVE_CORRELATE,Disease:D005076,Exanthema,Disease,2019,train,1,31387606,0.9978,0.9978,0.9978
+Chemical:C000613570,verubecestat,Chemical,POSITIVE_CORRELATE,Disease:D012893,Sleep Wake Disorders,Disease,2019,train,1,31387606,0.9864,0.9864,0.9864
+Chemical:C000613570,verubecestat,Chemical,POSITIVE_CORRELATE,Disease:D015431,Weight Loss,Disease,2019,train,1,31387606,0.9972,0.9972,0.9972
+Chemical:D000077270,Exenatide,Chemical,POSITIVE_CORRELATE,Disease:D001068,Feeding and Eating Disorders,Disease,2019,train,1,31518224,0.9983,0.9983,0.9983
+Chemical:D000077270,Exenatide,Chemical,POSITIVE_CORRELATE,Disease:D009325,Nausea,Disease,2019,train,1,31518224,0.9993,0.9993,0.9993
+Chemical:D000080242,8-Hydroxy-2'-Deoxyguanosine,Chemical,POSITIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2019,train,1,31817451,0.7748,0.7748,0.7748
+Gene:3630,INS,Gene,POSITIVE_CORRELATE,Gene:3667,IRS1,Gene,2019,train,1,30958348,0.916,0.916,0.916
+Chemical:C000710388,GV-971,Chemical,ASSOCIATE,Chemical:D005947,Glucose,Chemical,2020,train,1,32928279,0.5056,0.5056,0.5056
+Chemical:D005947,Glucose,Chemical,ASSOCIATE,Chemical:D019788,Fluorodeoxyglucose F18,Chemical,2020,train,1,32928279,0.8593,0.8593,0.8593
+Chemical:D005947,Glucose,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,33074237,0.9938,0.9938,0.9938
+Chemical:D008055,Lipids,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,32804144,0.9892,0.9892,0.9892
+Chemical:D015118,Eicosapentaenoic Acid,Chemical,ASSOCIATE,Disease:D003072,Cognition Disorders,Disease,2020,train,1,32690472,0.9834,0.9834,0.9834
+Chemical:D015118,Eicosapentaenoic Acid,Chemical,ASSOCIATE,Gene:348,APOE,Gene,2020,train,1,32690472,0.9054,0.9054,0.9054
+Chemical:D019788,Fluorodeoxyglucose F18,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,32716357,0.9318,0.9318,0.9318
+Gene:11820,App,Gene,ASSOCIATE,Gene:83433,Trem2,Gene,2020,train,1,32579671,0.5005,0.5005,0.5005
+Gene:23621,BACE1,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,33253354,0.9995,0.9995,0.9995
+Gene:29,ABR,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,32716357,0.9993,0.9993,0.9993
+Gene:348,APOE,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,32916120,0.9989,0.9989,0.9989
+Gene:348,APOE,Gene,ASSOCIATE,Disease:D003072,Cognition Disorders,Disease,2020,train,1,32690472,0.9987,0.9987,0.9987
+Gene:351,APP,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,2,32716357|33074237,0.7759499999999999,0.9973,0.5546
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,32716357,0.9997,0.9997,0.9997
+Gene:54209,TREM2,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,32579671,0.9993,0.9993,0.9993
+Chemical:D008055,Lipids,Chemical,BIND,Gene:54209,TREM2,Gene,2020,train,1,32579671,0.9714,0.9714,0.9714
+Chemical:D000089983,Escitalopram,Chemical,COMPARE,Chemical:D020280,Sertraline,Chemical,2020,train,1,32568205,0.6776,0.6776,0.6776
+Chemical:C000608388,lanabecestat,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,33049114,0.9109,0.9109,0.9109
+Chemical:C000613570,verubecestat,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,33253354,0.9987,0.9987,0.9987
+Chemical:C000613570,verubecestat,Chemical,NEGATIVE_CORRELATE,Gene:23621,BACE1,Gene,2020,train,1,33253354,0.9992,0.9992,0.9992
+Chemical:C000710388,GV-971,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,32928279,0.9989,0.9989,0.9989
+Chemical:C013835,benphothiamine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,33074237,0.9985,0.9985,0.9985
+Chemical:C013835,benphothiamine,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2020,train,1,33074237,0.9987,0.9987,0.9987
+Chemical:C013835,benphothiamine,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2020,train,1,33074237,0.9773,0.9773,0.9773
+Chemical:C013835,benphothiamine,Chemical,NEGATIVE_CORRELATE,Disease:D007249,Inflammation,Disease,2020,train,1,33074237,0.9646,0.9646,0.9646
+Chemical:C013835,benphothiamine,Chemical,NEGATIVE_CORRELATE,Disease:D055956,Diffuse Neurofibrillary Tangles with Calcification,Disease,2020,train,1,33074237,0.9985,0.9985,0.9985
+Chemical:C013835,benphothiamine,Chemical,NEGATIVE_CORRELATE,Disease:D060825,Cognitive Dysfunction,Disease,2020,train,1,33074237,0.9806,0.9806,0.9806
+Chemical:C013835,benphothiamine,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2020,train,1,33074237,0.993,0.993,0.993
+Chemical:C041376,rosmarinic acid,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,33122694,0.9988,0.9988,0.9988
+Chemical:C041376,rosmarinic acid,Chemical,NEGATIVE_CORRELATE,Disease:D001523,Mental Disorders,Disease,2020,train,1,33122694,0.9985,0.9985,0.9985
+Chemical:C041376,rosmarinic acid,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2020,train,1,33122694,0.9929,0.9929,0.9929
+Chemical:C510793,pimavanserin,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,32729631,0.9988,0.9988,0.9988
+Chemical:C510793,pimavanserin,Chemical,NEGATIVE_CORRELATE,Disease:D006212,Hallucinations,Disease,2020,train,1,32729631,0.9991,0.9991,0.9991
+Chemical:C510793,pimavanserin,Chemical,NEGATIVE_CORRELATE,Disease:D010554,Personality Disorders,Disease,2020,train,1,32729631,0.9991,0.9991,0.9991
+Chemical:C510793,pimavanserin,Chemical,NEGATIVE_CORRELATE,Disease:D011595,Psychomotor Agitation,Disease,2020,train,1,32729631,0.999,0.999,0.999
+Chemical:C510793,pimavanserin,Chemical,NEGATIVE_CORRELATE,Disease:D011618,Psychotic Disorders,Disease,2020,train,1,32729631,0.9992,0.9992,0.9992
+Chemical:C510793,pimavanserin,Chemical,NEGATIVE_CORRELATE,Disease:D063726,Delusional Parasitosis,Disease,2020,train,1,32729631,0.9988,0.9988,0.9988
+Chemical:C551624,suvorexant,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,31944580,0.9986,0.9986,0.9986
+Chemical:C551624,suvorexant,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2020,train,1,31944580,0.99,0.99,0.99
+Chemical:C551624,suvorexant,Chemical,NEGATIVE_CORRELATE,Disease:D007319,Sleep Initiation and Maintenance Disorders,Disease,2020,train,1,31944580,0.999,0.999,0.999
+Chemical:D000077265,Donepezil,Chemical,NEGATIVE_CORRELATE,Chemical:D005997,Glycerylphosphorylcholine,Chemical,2020,train,1,32508323,0.6917,0.6917,0.6917
+Chemical:D000077265,Donepezil,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,2,32180150|32508323,0.989,0.9983,0.9797
+Chemical:D000077265,Donepezil,Chemical,NEGATIVE_CORRELATE,Disease:D001927,Brain Diseases,Disease,2020,train,1,32508323,0.682,0.682,0.682
+Chemical:D000077265,Donepezil,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2020,train,1,32180150,0.9977,0.9977,0.9977
+Chemical:D000077265,Donepezil,Chemical,NEGATIVE_CORRELATE,Gene:4137,MAPT,Gene,2020,train,1,32180150,0.9932,0.9932,0.9932
+Chemical:D000077265,Donepezil,Chemical,NEGATIVE_CORRELATE,Gene:590,BCHE,Gene,2020,train,1,32508323,0.9976,0.9976,0.9976
+Chemical:D000089983,Escitalopram,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,32568205,0.9981,0.9981,0.9981
+Chemical:D000089983,Escitalopram,Chemical,NEGATIVE_CORRELATE,Disease:D003866,Depressive Disorder,Disease,2020,train,1,32568205,0.999,0.999,0.999
+Chemical:D004281,Docosahexaenoic Acids,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,32690472,0.9988,0.9988,0.9988
+Chemical:D004281,Docosahexaenoic Acids,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2020,train,1,32690472,0.9987,0.9987,0.9987
+Chemical:D005997,Glycerylphosphorylcholine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,32508323,0.9988,0.9988,0.9988
+Chemical:D005997,Glycerylphosphorylcholine,Chemical,NEGATIVE_CORRELATE,Disease:D001927,Brain Diseases,Disease,2020,train,1,32508323,0.5221,0.5221,0.5221
+Chemical:D005997,Glycerylphosphorylcholine,Chemical,NEGATIVE_CORRELATE,Gene:590,BCHE,Gene,2020,train,1,32508323,0.5301,0.5301,0.5301
+Chemical:D009530,Nicergoline,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,32568205,0.8431,0.8431,0.8431
+Chemical:D009530,Nicergoline,Chemical,NEGATIVE_CORRELATE,Disease:D003866,Depressive Disorder,Disease,2020,train,1,32568205,0.9991,0.9991,0.9991
+Chemical:D013109,Sphingomyelins,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,32804144,0.9671,0.9671,0.9671
+Chemical:D013109,Sphingomyelins,Chemical,NEGATIVE_CORRELATE,Disease:D060825,Cognitive Dysfunction,Disease,2020,train,1,32804144,0.7578,0.7578,0.7578
+Chemical:D013109,Sphingomyelins,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2020,train,1,32804144,0.8999,0.8999,0.8999
+Chemical:D020280,Sertraline,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,32568205,0.9981,0.9981,0.9981
+Chemical:D020280,Sertraline,Chemical,NEGATIVE_CORRELATE,Disease:D003866,Depressive Disorder,Disease,2020,train,1,32568205,0.9991,0.9991,0.9991
+Gene:23621,BACE1,Gene,NEGATIVE_CORRELATE,Disease:D015431,Weight Loss,Disease,2020,train,1,33253354,0.6805,0.6805,0.6805
+Chemical:C000613570,verubecestat,Chemical,POSITIVE_CORRELATE,Disease:D001927,Brain Diseases,Disease,2020,train,1,33253354,0.9873,0.9873,0.9873
+Chemical:C000613570,verubecestat,Chemical,POSITIVE_CORRELATE,Disease:D016388,Tooth Loss,Disease,2020,train,1,33253354,0.9727,0.9727,0.9727
+Chemical:C013835,benphothiamine,Chemical,POSITIVE_CORRELATE,Chemical:D017127,Glycation End Products Advanced,Chemical,2020,train,1,33074237,0.9988,0.9988,0.9988
+Chemical:C551624,suvorexant,Chemical,POSITIVE_CORRELATE,Disease:D006970,Disorders of Excessive Somnolence,Disease,2020,train,1,31944580,0.9987,0.9987,0.9987
+Chemical:D000077265,Donepezil,Chemical,POSITIVE_CORRELATE,Chemical:D000109,Acetylcholine,Chemical,2020,train,1,32180150,0.9582,0.9582,0.9582
+Chemical:D004281,Docosahexaenoic Acids,Chemical,POSITIVE_CORRELATE,Chemical:D015118,Eicosapentaenoic Acid,Chemical,2020,train,1,32690472,0.9792,0.9792,0.9792
+Chemical:D004281,Docosahexaenoic Acids,Chemical,POSITIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2020,train,1,32690472,0.9775,0.9775,0.9775
+Chemical:D017127,Glycation End Products Advanced,Chemical,POSITIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2020,train,1,33074237,0.9609,0.9609,0.9609
+Chemical:C545186,florbetapir,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,1,34585215,0.9547,0.9547,0.9547
+Chemical:D000109,Acetylcholine,Chemical,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,1,34822784,0.8501,0.8501,0.8501
+Chemical:D000109,Acetylcholine,Chemical,ASSOCIATE,Gene:43,ACHE,Gene,2021,train,1,34822784,0.9976,0.9976,0.9976
+Chemical:D008055,Lipids,Chemical,ASSOCIATE,Disease:D003704,Dementia,Disease,2021,train,1,34093436,0.9982,0.9982,0.9982
+Chemical:D011761,Pyrrolidonecarboxylic Acid,Chemical,ASSOCIATE,Disease:D058225,Plaque Amyloid,Disease,2021,train,1,34585215,0.9954,0.9954,0.9954
+Chemical:D011761,Pyrrolidonecarboxylic Acid,Chemical,ASSOCIATE,Gene:351,APP,Gene,2021,train,1,34585215,0.8855,0.8855,0.8855
+Chemical:D018698,Glutamic Acid,Chemical,ASSOCIATE,Chemical:D019782,Riluzole,Chemical,2021,train,1,34145880,0.996,0.996,0.996
+Gene:100124432,Mir193b,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,1,33763470,0.9949,0.9949,0.9949
+Gene:11303,Abca1,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,1,33763470,0.9997,0.9997,0.9997
+Gene:1508,CTSB,Gene,ASSOCIATE,Disease:D003704,Dementia,Disease,2021,train,1,34093436,0.718,0.718,0.718
+Gene:19,ABCA1,Gene,ASSOCIATE,Disease:D003072,Cognition Disorders,Disease,2021,train,1,33763470,0.9882,0.9882,0.9882
+Gene:19,ABCA1,Gene,ASSOCIATE,Gene:574455,MIR193B,Gene,2021,train,1,33763470,0.9702,0.9702,0.9702
+Gene:351,APP,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,2,33559354|33720637,0.9320999999999999,0.9994,0.8648
+Gene:351,APP,Gene,ASSOCIATE,Disease:D051437,Renal Insufficiency,Disease,2021,train,1,33559354,0.8655,0.8655,0.8655
+Gene:351,APP,Gene,ASSOCIATE,Disease:D058225,Plaque Amyloid,Disease,2021,train,1,34585215,0.9574,0.9574,0.9574
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,2,33980574|37117834,0.9996,0.9997,0.9995
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D020258,Neurotoxicity Syndromes,Disease,2021,train,1,33980574,0.5637,0.5637,0.5637
+Gene:5468,PPARG,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,1,33814447,0.9966,0.9966,0.9966
+Chemical:C550616,solanezumab,Chemical,COMPARE,Chemical:C571128,gantenerumab,Chemical,2021,train,1,34155411,0.7376,0.7376,0.7376
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:C000718787,AA amyloidosis,Disease,2021,train,1,33865446,0.9892,0.9892,0.9892
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,1,33865446,0.9985,0.9985,0.9985
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:D001927,Brain Diseases,Disease,2021,train,1,33865446,0.9989,0.9989,0.9989
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2021,train,1,33865446,0.9987,0.9987,0.9987
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:D004487,Edema,Disease,2021,train,1,33865446,0.4926,0.4926,0.4926
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2021,train,1,33865446,0.9965,0.9965,0.9965
+Chemical:C000634104,lemborexant,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,1,33336219,0.9984,0.9984,0.9984
+Chemical:C000634104,lemborexant,Chemical,NEGATIVE_CORRELATE,Disease:D011595,Psychomotor Agitation,Disease,2021,train,1,33336219,0.7319,0.7319,0.7319
+Chemical:C000634104,lemborexant,Chemical,NEGATIVE_CORRELATE,Disease:D012893,Sleep Wake Disorders,Disease,2021,train,1,33336219,0.97,0.97,0.97
+Chemical:C000710388,GV-971,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,1,33731209,0.9989,0.9989,0.9989
+Chemical:C000710388,GV-971,Chemical,NEGATIVE_CORRELATE,Disease:D003643,Death,Disease,2021,train,1,33731209,0.7965,0.7965,0.7965
+Chemical:C545186,florbetapir,Chemical,NEGATIVE_CORRELATE,Disease:D058225,Plaque Amyloid,Disease,2021,train,1,34585215,0.6328,0.6328,0.6328
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:C000718787,AA amyloidosis,Disease,2021,train,1,34155411,0.9719,0.9719,0.9719
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,1,34155411,0.9983,0.9983,0.9983
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:D004487,Edema,Disease,2021,train,1,34155411,0.9952,0.9952,0.9952
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:D030342,Genetic Diseases Inborn,Disease,2021,train,1,34155411,0.9877,0.9877,0.9877
+Chemical:C571128,gantenerumab,Chemical,NEGATIVE_CORRELATE,Disease:C000718787,AA amyloidosis,Disease,2021,train,2,33336218|34155411,0.99165,0.9989,0.9844
+Chemical:C571128,gantenerumab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,2,33336218|34155411,0.99865,0.999,0.9983
+Chemical:C571128,gantenerumab,Chemical,NEGATIVE_CORRELATE,Disease:D030342,Genetic Diseases Inborn,Disease,2021,train,1,34155411,0.9898,0.9898,0.9898
+Chemical:C571128,gantenerumab,Chemical,NEGATIVE_CORRELATE,Disease:D058225,Plaque Amyloid,Disease,2021,train,2,33336218|34155411,0.999,0.9992,0.9988
+Chemical:C571128,gantenerumab,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2021,train,1,33336218,0.9985,0.9985,0.9985
+Chemical:C571128,gantenerumab,Chemical,NEGATIVE_CORRELATE,Gene:4137,MAPT,Gene,2021,train,1,34155411,0.999,0.999,0.999
+Chemical:D000068677,Sildenafil Citrate,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,1,35572351,0.999,0.999,0.999
+Chemical:D000068677,Sildenafil Citrate,Chemical,NEGATIVE_CORRELATE,Gene:4137,MAPT,Gene,2021,train,1,35572351,0.9991,0.9991,0.9991
+Chemical:D000077154,Rosiglitazone,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,1,33814447,0.9987,0.9987,0.9987
+Chemical:D008774,Methylphenidate,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,1,32565008,0.9955,0.9955,0.9955
+Chemical:D008774,Methylphenidate,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2021,train,1,32565008,0.9512,0.9512,0.9512
+Chemical:D019782,Riluzole,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,1,34145880,0.9983,0.9983,0.9983
+Chemical:D019782,Riluzole,Chemical,NEGATIVE_CORRELATE,Disease:D000690,Amyotrophic Lateral Sclerosis,Disease,2021,train,1,34145880,0.9991,0.9991,0.9991
+Gene:43,ACHE,Gene,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2021,train,1,34822784,0.9724,0.9724,0.9724
+Chemical:C550616,solanezumab,Chemical,POSITIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2021,train,1,34155411,0.9831,0.9831,0.9831
+Chemical:C571128,gantenerumab,Chemical,POSITIVE_CORRELATE,Disease:D004487,Edema,Disease,2021,train,1,34155411,0.9939,0.9939,0.9939
+Gene:100124432,Mir193b,Gene,POSITIVE_CORRELATE,Gene:11303,Abca1,Gene,2021,train,1,33763470,0.7952,0.7952,0.7952
+Gene:19,ABCA1,Gene,POSITIVE_CORRELATE,Disease:D060825,Cognitive Dysfunction,Disease,2021,train,1,33763470,0.4961,0.4961,0.4961
+Gene:574455,MIR193B,Gene,POSITIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2021,train,1,33763470,0.9862,0.9862,0.9862
+Gene:574455,MIR193B,Gene,POSITIVE_CORRELATE,Disease:D060825,Cognitive Dysfunction,Disease,2021,train,1,33763470,0.9979,0.9979,0.9979
+Gene:348,APOE,Gene,ASSOCIATE,Disease:C564543,Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies,Disease,2022,validation,1,34807243,0.9974,0.9974,0.9974
+Gene:348,APOE,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2022,validation,1,34807243,0.8997,0.8997,0.8997
+Gene:348,APOE,Gene,ASSOCIATE,Disease:D004244,Dizziness,Disease,2022,validation,1,34807243,0.9987,0.9987,0.9987
+Gene:348,APOE,Gene,ASSOCIATE,Disease:D004487,Edema,Disease,2022,validation,1,34807243,0.9993,0.9993,0.9993
+Gene:348,APOE,Gene,ASSOCIATE,Disease:D006261,Headache,Disease,2022,validation,1,34807243,0.9992,0.9992,0.9992
+Gene:348,APOE,Gene,ASSOCIATE,Disease:D009325,Nausea,Disease,2022,validation,1,34807243,0.9988,0.9988,0.9988
+Gene:348,APOE,Gene,ASSOCIATE,Disease:D012806,Siderosis,Disease,2022,validation,1,34807243,0.9971,0.9971,0.9971
+Gene:351,APP,Gene,ASSOCIATE,Disease:C564543,Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies,Disease,2022,validation,1,34807243,0.9331,0.9331,0.9331
+Gene:351,APP,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2022,validation,1,35542991,0.9348,0.9348,0.9348
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2022,validation,1,36094645,0.9997,0.9997,0.9997
+Chemical:D004281,Docosahexaenoic Acids,Chemical,COMPARE,Chemical:D015118,Eicosapentaenoic Acid,Chemical,2022,validation,1,34755655,0.6011,0.6011,0.6011
+Chemical:C000600266,aducanumab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2022,validation,2,34807243|35542991,0.99875,0.9988,0.9987
+Chemical:C000600266,aducanumab,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2022,validation,1,34807243,0.9991,0.9991,0.9991
+Chemical:C000600266,aducanumab,Chemical,NEGATIVE_CORRELATE,Disease:D012806,Siderosis,Disease,2022,validation,1,34807243,0.9324,0.9324,0.9324
+Chemical:C000600266,aducanumab,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2022,validation,2,34807243|35542991,0.9831,0.9833,0.9829
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:C000718787,AA amyloidosis,Disease,2022,validation,1,36544184,0.999,0.999,0.999
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2022,validation,1,36544184,0.9988,0.9988,0.9988
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2022,validation,1,36544184,0.9966,0.9966,0.9966
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2022,validation,1,36544184,0.9985,0.9985,0.9985
+Chemical:D004281,Docosahexaenoic Acids,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2022,validation,1,34755655,0.9983,0.9983,0.9983
+Chemical:D004281,Docosahexaenoic Acids,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2022,validation,1,34755655,0.9979,0.9979,0.9979
+Chemical:D004281,Docosahexaenoic Acids,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2022,validation,1,34755655,0.9633,0.9633,0.9633
+Chemical:D015118,Eicosapentaenoic Acid,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2022,validation,1,34755655,0.9979,0.9979,0.9979
+Chemical:D015118,Eicosapentaenoic Acid,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2022,validation,1,34755655,0.997,0.997,0.997
+Chemical:D015118,Eicosapentaenoic Acid,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2022,validation,1,34755655,0.994,0.994,0.994
+Chemical:D015118,Eicosapentaenoic Acid,Chemical,NEGATIVE_CORRELATE,Gene:6351,CCL4,Gene,2022,validation,1,34755655,0.9985,0.9985,0.9985
+Chemical:D015525,Fatty Acids Omega-3,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2022,validation,1,34755655,0.9978,0.9978,0.9978
+Chemical:D015525,Fatty Acids Omega-3,Chemical,NEGATIVE_CORRELATE,Disease:D007249,Inflammation,Disease,2022,validation,1,34755655,0.9988,0.9988,0.9988
+Chemical:C000600266,aducanumab,Chemical,POSITIVE_CORRELATE,Disease:C564543,Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies,Disease,2022,validation,1,34807243,0.9488,0.9488,0.9488
+Chemical:C000600266,aducanumab,Chemical,POSITIVE_CORRELATE,Disease:D004244,Dizziness,Disease,2022,validation,1,34807243,0.988,0.988,0.988
+Chemical:C000600266,aducanumab,Chemical,POSITIVE_CORRELATE,Disease:D006261,Headache,Disease,2022,validation,1,34807243,0.9915,0.9915,0.9915
+Chemical:C000600266,aducanumab,Chemical,POSITIVE_CORRELATE,Disease:D009325,Nausea,Disease,2022,validation,1,34807243,0.9797,0.9797,0.9797
+Chemical:C526575,masitinib,Chemical,ASSOCIATE,Disease:D034141,Hypoalbuminemia,Disease,2023,test,1,36849969,0.4247,0.4247,0.4247
+Chemical:C571128,gantenerumab,Chemical,ASSOCIATE,Disease:C000718787,AA amyloidosis,Disease,2023,test,1,37966285,0.9462,0.9462,0.9462
+Chemical:D009841,Oligonucleotides,Chemical,ASSOCIATE,Gene:4137,MAPT,Gene,2023,test,1,37902726,0.8888,0.8888,0.8888
+Gene:348,APOE,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2023,test,1,37730689,0.9993,0.9993,0.9993
+Gene:351,APP,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2023,test,3,36449413|36508198|37966285,0.9379,0.999,0.8189
+Gene:351,APP,Gene,ASSOCIATE,Disease:D003072,Cognition Disorders,Disease,2023,test,1,37966285,0.9992,0.9992,0.9992
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:C000718787,AA amyloidosis,Disease,2023,test,1,36730056,0.6201,0.6201,0.6201
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2023,test,5,36508198|36730056|36897120|37095250|37902726,0.9531000000000001,0.9996,0.7727
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D003072,Cognition Disorders,Disease,2023,test,2,36730056|37902726,0.95095,0.9977,0.9042
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D003704,Dementia,Disease,2023,test,1,36508198,0.9945,0.9945,0.9945
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D009410,Nerve Degeneration,Disease,2023,test,1,36897120,0.9996,0.9996,0.9996
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D019954,Neurobehavioral Manifestations,Disease,2023,test,1,36897120,0.9996,0.9996,0.9996
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D055956,Diffuse Neurofibrillary Tangles with Calcification,Disease,2023,test,2,36508198|36897120,0.9992,0.9993,0.9991
+Gene:627,BDNF,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2023,test,1,38201846,0.8716,0.8716,0.8716
+Chemical:C526575,masitinib,Chemical,COTREAT,Chemical:D008559,Memantine,Chemical,2023,test,1,36849969,0.7649,0.7649,0.7649
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:C000718787,AA amyloidosis,Disease,2023,test,1,37874099,0.9992,0.9992,0.9992
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2023,test,2,36449413|37874099,0.998,0.9983,0.9977
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2023,test,1,37874099,0.9938,0.9938,0.9938
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:D004487,Edema,Disease,2023,test,1,36449413,0.5192,0.5192,0.5192
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2023,test,1,36449413,0.4893,0.4893,0.4893
+Chemical:C000628586,tilavonemab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2023,test,1,36730056,0.9981,0.9981,0.9981
+Chemical:C000628586,tilavonemab,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2023,test,1,36730056,0.9655,0.9655,0.9655
+Chemical:C000628586,tilavonemab,Chemical,NEGATIVE_CORRELATE,Gene:4137,MAPT,Gene,2023,test,1,36730056,0.999,0.999,0.999
+Chemical:C526575,masitinib,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2023,test,1,36849969,0.9984,0.9984,0.9984
+Chemical:C526575,masitinib,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2023,test,1,36849969,0.9983,0.9983,0.9983
+Chemical:C526575,masitinib,Chemical,NEGATIVE_CORRELATE,Gene:590,BCHE,Gene,2023,test,1,36849969,0.9629,0.9629,0.9629
+Chemical:C526575,masitinib,Chemical,NEGATIVE_CORRELATE,Gene:7294,TXK,Gene,2023,test,1,36849969,0.999,0.999,0.999
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2023,test,1,37458272,0.9991,0.9991,0.9991
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2023,test,1,37458272,0.9939,0.9939,0.9939
+Chemical:C551624,suvorexant,Chemical,NEGATIVE_CORRELATE,Disease:D007319,Sleep Initiation and Maintenance Disorders,Disease,2023,test,1,36897120,0.9988,0.9988,0.9988
+Chemical:C551624,suvorexant,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2023,test,1,36897120,0.9992,0.9992,0.9992
+Chemical:C551624,suvorexant,Chemical,NEGATIVE_CORRELATE,Gene:4137,MAPT,Gene,2023,test,1,36897120,0.9992,0.9992,0.9992
+Chemical:C571128,gantenerumab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2023,test,1,37966285,0.9991,0.9991,0.9991
+Chemical:C571128,gantenerumab,Chemical,NEGATIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2023,test,1,37966285,0.9964,0.9964,0.9964
+Chemical:C571128,gantenerumab,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2023,test,1,37966285,0.9311,0.9311,0.9311
+Chemical:D000069439,Dasatinib,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2023,test,1,37679434,0.9943,0.9943,0.9943
+Chemical:D008559,Memantine,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2023,test,1,36849969,0.9975,0.9975,0.9975
+Chemical:D008559,Memantine,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2023,test,1,36849969,0.9952,0.9952,0.9952
+Chemical:D011794,Quercetin,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2023,test,1,37679434,0.9924,0.9924,0.9924
+Chemical:D016376,Oligonucleotides Antisense,Chemical,NEGATIVE_CORRELATE,Gene:4137,MAPT,Gene,2023,test,1,37095250,0.9932,0.9932,0.9932
+Chemical:C526575,masitinib,Chemical,POSITIVE_CORRELATE,Disease:D003072,Cognition Disorders,Disease,2023,test,1,36849969,0.9992,0.9992,0.9992
+Chemical:C526575,masitinib,Chemical,POSITIVE_CORRELATE,Disease:D005076,Exanthema,Disease,2023,test,1,36849969,0.9951,0.9951,0.9951
+Chemical:C526575,masitinib,Chemical,POSITIVE_CORRELATE,Disease:D009503,Neutropenia,Disease,2023,test,1,36849969,0.9304,0.9304,0.9304
+Chemical:C000612089,lecanemab,Chemical,ASSOCIATE,Gene:351,APP,Gene,2024,test,1,38730496,0.7379,0.7379,0.7379
+Gene:11820,App,Gene,ASSOCIATE,Gene:83433,Trem2,Gene,2024,test,1,39444037,0.9926,0.9926,0.9926
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2024,test,1,38381674,0.977,0.977,0.977
+Gene:54209,TREM2,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2024,test,1,39444037,0.9989,0.9989,0.9989
+Gene:54209,TREM2,Gene,ASSOCIATE,Disease:D019636,Neurodegenerative Diseases,Disease,2024,test,1,39444037,0.9995,0.9995,0.9995
+Gene:83433,Trem2,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2024,test,1,39444037,0.9993,0.9993,0.9993
+Gene:83433,Trem2,Gene,ASSOCIATE,Disease:D007249,Inflammation,Disease,2024,test,1,39444037,0.9996,0.9996,0.9996
+Chemical:C000591922,brexpiprazole,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2024,test,1,39369280,0.999,0.999,0.999
+Chemical:C000591922,brexpiprazole,Chemical,NEGATIVE_CORRELATE,Disease:D011595,Psychomotor Agitation,Disease,2024,test,1,39369280,0.9974,0.9974,0.9974
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Gene:5327,PLAT,Gene,2024,test,1,38730496,0.5534,0.5534,0.5534
+Chemical:C550616,solanezumab,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2024,test,1,39044488,0.9848,0.9848,0.9848
+Chemical:C000600266,aducanumab,Chemical,ASSOCIATE,Gene:5663,PSEN1,Gene,2025,test,1,41109234,0.9243,0.9243,0.9243
+Gene:10280,SIGMAR1,Gene,ASSOCIATE,Disease:C566985,Microphthalmia Syndromic 10,Disease,2025,test,1,39800452,0.997,0.997,0.997
+Gene:10280,SIGMAR1,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2025,test,1,39800452,0.6475,0.6475,0.6475
+Gene:10280,SIGMAR1,Gene,ASSOCIATE,Disease:D001927,Brain Diseases,Disease,2025,test,1,39800452,0.9742,0.9742,0.9742
+Gene:10280,SIGMAR1,Gene,ASSOCIATE,Disease:D004244,Dizziness,Disease,2025,test,1,39800452,0.9841,0.9841,0.9841
+Gene:10280,SIGMAR1,Gene,ASSOCIATE,Disease:D064420,Drug-Related Side Effects and Adverse Reactions,Disease,2025,test,1,39800452,0.9937,0.9937,0.9937
+Gene:351,APP,Gene,ASSOCIATE,Disease:C564543,Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies,Disease,2025,test,1,41109234,0.9732,0.9732,0.9732
+Gene:351,APP,Gene,ASSOCIATE,Disease:D000090862,Neuroinflammatory Diseases,Disease,2025,test,1,40507855,0.8939,0.8939,0.8939
+Gene:351,APP,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2025,test,2,40189473|41109234,0.7811,0.9981,0.5641
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2025,test,2,40955720|41082199,0.8238000000000001,0.9996,0.648
+Chemical:C000600266,aducanumab,Chemical,NEGATIVE_CORRELATE,Disease:C000718787,AA amyloidosis,Disease,2025,test,1,40390253,0.9992,0.9992,0.9992
+Chemical:C000600266,aducanumab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2025,test,2,40390253|41109234,0.9988,0.9989,0.9987
+Chemical:C000600266,aducanumab,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2025,test,1,41109234,0.99,0.99,0.99
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:C000718787,AA amyloidosis,Disease,2025,test,2,40189473|41355080,0.99905,0.9992,0.9989
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2025,test,2,40189473|41355080,0.99895,0.999,0.9989
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2025,test,1,40189473,0.9669,0.9669,0.9669
+Chemical:C000612089,lecanemab,Chemical,NEGATIVE_CORRELATE,Gene:351,APP,Gene,2025,test,1,40189473,0.9948,0.9948,0.9948
+Chemical:C568535,tetrahydro-N N-dimethyl-2 2-diphenyl-3-furanmethanamine hydrochloride,Chemical,NEGATIVE_CORRELATE,Disease:C566985,Microphthalmia Syndromic 10,Disease,2025,test,1,39800452,0.7109,0.7109,0.7109
+Chemical:C568535,tetrahydro-N N-dimethyl-2 2-diphenyl-3-furanmethanamine hydrochloride,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2025,test,1,39800452,0.9989,0.9989,0.9989
+Chemical:C568535,tetrahydro-N N-dimethyl-2 2-diphenyl-3-furanmethanamine hydrochloride,Chemical,NEGATIVE_CORRELATE,Disease:D001927,Brain Diseases,Disease,2025,test,1,39800452,0.4835,0.4835,0.4835
+Chemical:D000077185,Resveratrol,Chemical,NEGATIVE_CORRELATE,Disease:D000090862,Neuroinflammatory Diseases,Disease,2025,test,1,40507855,0.9989,0.9989,0.9989
+Chemical:D000077185,Resveratrol,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2025,test,1,40507855,0.9977,0.9977,0.9977
+Chemical:D000077185,Resveratrol,Chemical,NEGATIVE_CORRELATE,Disease:D007249,Inflammation,Disease,2025,test,1,40507855,0.9988,0.9988,0.9988
+Chemical:D000077185,Resveratrol,Chemical,NEGATIVE_CORRELATE,Disease:D009410,Nerve Degeneration,Disease,2025,test,1,40507855,0.9991,0.9991,0.9991
+Chemical:D000077185,Resveratrol,Chemical,NEGATIVE_CORRELATE,Disease:D019636,Neurodegenerative Diseases,Disease,2025,test,1,40507855,0.9768,0.9768,0.9768
+Chemical:D000077185,Resveratrol,Chemical,NEGATIVE_CORRELATE,Gene:1509,CTSD,Gene,2025,test,1,40507855,0.9992,0.9992,0.9992
+Chemical:D000077185,Resveratrol,Chemical,NEGATIVE_CORRELATE,Gene:54209,TREM2,Gene,2025,test,1,40507855,0.999,0.999,0.999
+Chemical:D002186,Cannabinoids,Chemical,NEGATIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2025,test,1,41160460,0.9989,0.9989,0.9989
+Chemical:D002186,Cannabinoids,Chemical,NEGATIVE_CORRELATE,Disease:D003704,Dementia,Disease,2025,test,1,41160460,0.9917,0.9917,0.9917
+Chemical:C000600266,aducanumab,Chemical,POSITIVE_CORRELATE,Disease:C564543,Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies,Disease,2025,test,2,40390253|41109234,0.9480999999999999,0.9978,0.8984
+Chemical:C000600266,aducanumab,Chemical,POSITIVE_CORRELATE,Disease:D000080324,Choroidal Effusions,Disease,2025,test,1,40390253,0.9394,0.9394,0.9394
+Chemical:C000600266,aducanumab,Chemical,POSITIVE_CORRELATE,Disease:D004487,Edema,Disease,2025,test,1,40390253,0.9349,0.9349,0.9349
+Chemical:C000612089,lecanemab,Chemical,POSITIVE_CORRELATE,Disease:C564543,Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies,Disease,2025,test,1,40189473,0.9991,0.9991,0.9991
+Chemical:C568535,tetrahydro-N N-dimethyl-2 2-diphenyl-3-furanmethanamine hydrochloride,Chemical,POSITIVE_CORRELATE,Disease:D004244,Dizziness,Disease,2025,test,1,39800452,0.9833,0.9833,0.9833
+Chemical:C568535,tetrahydro-N N-dimethyl-2 2-diphenyl-3-furanmethanamine hydrochloride,Chemical,POSITIVE_CORRELATE,Gene:10280,SIGMAR1,Gene,2025,test,1,39800452,0.9991,0.9991,0.9991
+Chemical:D000077185,Resveratrol,Chemical,POSITIVE_CORRELATE,Gene:283,ANG,Gene,2025,test,1,40507855,0.9985,0.9985,0.9985
+Gene:351,APP,Gene,POSITIVE_CORRELATE,Disease:D000544,Alzheimer Disease,Disease,2025,test,1,40507855,0.9583,0.9583,0.9583
+Gene:348,APOE,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2026,test,1,42189519,0.9858,0.9858,0.9858
+Gene:4137,MAPT,Gene,ASSOCIATE,Disease:D000544,Alzheimer Disease,Disease,2026,test,1,42189519,0.9197,0.9197,0.9197

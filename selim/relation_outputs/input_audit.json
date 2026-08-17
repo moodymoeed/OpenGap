@@ -1,0 +1,13 @@
+{
+  "rows": 219,
+  "unique_pmids": 219,
+  "duplicate_pmids": 0,
+  "missing_title": 0,
+  "missing_abstract": 0,
+  "missing_year": 0,
+  "min_year": 1985,
+  "max_year": 2026,
+  "train_le_2021": 172,
+  "validation_2022": 9,
+  "test_ge_2023": 38
+}

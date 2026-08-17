@@ -1,0 +1,64 @@
+{
+  "status": "FROZEN_BEFORE_FINAL_TEST",
+  "created_utc": "20260817T060300Z",
+  "source_dataset": "opengap_ad",
+  "canonical_final_dataset": "opengap_ad_final_frozen",
+  "canonical_sort": [
+    "timestamp",
+    "relation",
+    "subject",
+    "object"
+  ],
+  "tlogic_git_commit": "9f6ffa3cc5c112226dc2537983b6bb33d4ef295e",
+  "frozen_configuration": {
+    "lengths": [
+      1,
+      2,
+      3
+    ],
+    "walks": 1000,
+    "transition": "exp",
+    "window": 0,
+    "processes": 1,
+    "seed": 12,
+    "pythonhashseed": 0
+  },
+  "selection_basis": "2018-2022 rolling historical backtests, length ablation, walk convergence, multi-seed stability, and robustness diagnostics; no 2023+ test metrics used for selection",
+  "split_policy": {
+    "train": "<=2021",
+    "validation": "2022",
+    "final_test": ">=2023",
+    "rule_learning": "train.txt only",
+    "application_history": "official chronological query-time history; only facts with timestamp strictly earlier than each query"
+  },
+  "splits": {
+    "train.txt": {
+      "facts": 573,
+      "year_range": [
+        1985,
+        2021
+      ],
+      "sha256": "9d4890065326423a2defd9e39b1e36bbc8c68ec4b7a257cd07d56a2041b6bb0e"
+    },
+    "valid.txt": {
+      "facts": 32,
+      "year_range": [
+        2022,
+        2022
+      ],
+      "sha256": "835be0f6ac3e32edb5be584d90e74c3f0dc380e647bbc231e0ba11a3969b1a38"
+    },
+    "test.txt": {
+      "facts": 93,
+      "year_range": [
+        2023,
+        2026
+      ],
+      "sha256": "482a10881a0f0f86092df34f3047674e591b02f05c614476b6b1a1131fa19e1f"
+    }
+  },
+  "input_hashes": {
+    "entities_csv": "2477b31a0bfe25102348d6bd49cfaff91f8ecfc6596ff2e08ac86806b32b285a",
+    "evidence_occurrences_csv": "4d756af440d5274816b582739325307e314288ad769021dd49a2c8594d1d104e"
+  }
+}

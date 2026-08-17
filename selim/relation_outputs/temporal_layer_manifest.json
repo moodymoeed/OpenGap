@@ -1,0 +1,24 @@
+{
+  "source_file": "outputs/relations_primary.csv",
+  "source_sha256": "6829fdec97e41741bf910565804d6fdb18bd5d37475a94a34fb5f08057ff6221",
+  "evidence_occurrences": 740,
+  "unique_temporal_facts": 698,
+  "unique_typed_triples": 545,
+  "unique_entities": 272,
+  "temporal_facts_by_split": {
+    "train": 573,
+    "test": 93,
+    "validation": 32
+  },
+  "first_appearances_by_split": {
+    "train": 465,
+    "test": 60,
+    "validation": 20
+  },
+  "facts_with_multiple_pmid_support": 35,
+  "max_papers_supporting_one_fact_year": 5,
+  "evidence_occurrences.csv_sha256": "4d756af440d5274816b582739325307e314288ad769021dd49a2c8594d1d104e",
+  "temporal_facts.csv_sha256": "5a9303bb6b33fcca36be8c2d0048b8d265757d05d27627d64eed885f882b9b6c",
+  "first_appearance.csv_sha256": "255a9c605f18ddb68c5b360681790a14354217e397cc67e199333f1073098d29",
+  "entities.csv_sha256": "2477b31a0bfe25102348d6bd49cfaff91f8ecfc6596ff2e08ac86806b32b285a"
+}

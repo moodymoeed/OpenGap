@@ -1,0 +1,213 @@
+{
+  "input_sha256": "12fecfefbc3e5b06f7c43a3d19f14ddc75b1c575304d85c0210be15970d94fe9",
+  "input_papers": 219,
+  "input_unique_pmids": 219,
+  "year_min": 1985,
+  "year_max": 2026,
+  "split_counts": {
+    "train_le_2021": 172,
+    "validation_2022": 9,
+    "test_ge_2023": 38
+  },
+  "api_documents_returned": 219,
+  "pmids_missing_from_api": [],
+  "raw_relations": 764,
+  "primary_relations": 740,
+  "papers_with_at_least_one_primary_relation": 190,
+  "primary_relation_coverage_pct": 86.76,
+  "unique_primary_entities": 272,
+  "primary_relation_counts": {
+    "NEGATIVE_CORRELATE": 399,
+    "ASSOCIATE": 208,
+    "POSITIVE_CORRELATE": 116,
+    "COMPARE": 10,
+    "COTREAT": 6,
+    "BIND": 1
+  },
+  "primary_entity_type_pair_counts": [
+    {
+      "head_type": "Chemical",
+      "tail_type": "Disease",
+      "count": 432
+    },
+    {
+      "head_type": "Gene",
+      "tail_type": "Disease",
+      "count": 149
+    },
+    {
+      "head_type": "Chemical",
+      "tail_type": "Gene",
+      "count": 100
+    },
+    {
+      "head_type": "Chemical",
+      "tail_type": "Chemical",
+      "count": 43
+    },
+    {
+      "head_type": "Gene",
+      "tail_type": "Gene",
+      "count": 16
+    }
+  ],
+  "primary_relation_counts_by_split": [
+    {
+      "split": "test",
+      "relation": "NEGATIVE_CORRELATE",
+      "count": 52
+    },
+    {
+      "split": "test",
+      "relation": "ASSOCIATE",
+      "count": 43
+    },
+    {
+      "split": "test",
+      "relation": "POSITIVE_CORRELATE",
+      "count": 12
+    },
+    {
+      "split": "test",
+      "relation": "COTREAT",
+      "count": 1
+    },
+    {
+      "split": "train",
+      "relation": "NEGATIVE_CORRELATE",
+      "count": 328
+    },
+    {
+      "split": "train",
+      "relation": "ASSOCIATE",
+      "count": 155
+    },
+    {
+      "split": "train",
+      "relation": "POSITIVE_CORRELATE",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "relation": "COMPARE",
+      "count": 9
+    },
+    {
+      "split": "train",
+      "relation": "COTREAT",
+      "count": 5
+    },
+    {
+      "split": "train",
+      "relation": "BIND",
+      "count": 1
+    },
+    {
+      "split": "validation",
+      "relation": "NEGATIVE_CORRELATE",
+      "count": 19
+    },
+    {
+      "split": "validation",
+      "relation": "ASSOCIATE",
+      "count": 10
+    },
+    {
+      "split": "validation",
+      "relation": "POSITIVE_CORRELATE",
+      "count": 4
+    },
+    {
+      "split": "validation",
+      "relation": "COMPARE",
+      "count": 1
+    }
+  ],
+  "papers_with_primary_relations_by_split": {
+    "test": 28,
+    "train": 157,
+    "validation": 5
+  },
+  "unique_primary_entities_by_split": {
+    "test": 52,
+    "train": 249,
+    "validation": 20
+  },
+  "unique_typed_triples": 545,
+  "typed_triples_seen_in_2plus_years": 85,
+  "typed_triple_temporal_recurrence_pct": 15.6,
+  "primary_relation_score_bins": {
+    "<0.60": 32,
+    "0.60-0.79": 49,
+    "0.80-0.89": 44,
+    "0.90-0.97": 92,
+    ">=0.98": 523
+  },
+  "prefilter_diagnostics": {
+    "entity_type_pass": 747,
+    "normalized_id_pass": 764,
+    "official_relation_label_count": 763,
+    "valid_entity_roles_pass": 764
+  },
+  "raw_relation_label_counts": {
+    "NEGATIVE_CORRELATE": 401,
+    "ASSOCIATE": 220,
+    "POSITIVE_CORRELATE": 126,
+    "COMPARE": 10,
+    "COTREAT": 6,
+    "BIND": 1
+  },
+  "raw_relation_label_mapping": [
+    {
+      "relation_raw": "Association",
+      "relation": "ASSOCIATE"
+    },
+    {
+      "relation_raw": "Bind",
+      "relation": "BIND"
+    },
+    {
+      "relation_raw": "Comparison",
+      "relation": "COMPARE"
+    },
+    {
+      "relation_raw": "Cotreatment",
+      "relation": "COTREAT"
+    },
+    {
+      "relation_raw": "Negative_Correlation",
+      "relation": "NEGATIVE_CORRELATE"
+    },
+    {
+      "relation_raw": "Positive_Correlation",
+      "relation": "POSITIVE_CORRELATE"
+    }
+  ],
+  "primary_relation_score_summary": {
+    "min": 0.3003,
+    "median": 0.9975,
+    "mean": 0.9436,
+    "max": 0.9997
+  },
+  "parser_stats": {
+    "relations_seen": 764,
+    "relations_parsed_from_infons_roles": 764
+  },
+  "quality_policy": {
+    "primary_entity_types": [
+      "Chemical",
+      "Disease",
+      "Gene"
+    ],
+    "requires_normalized_entity_ids": true,
+    "cooccurrence_is_not_treated_as_a_relation": true,
+    "source_provenance_kept": [
+      "pmid",
+      "year",
+      "paper_title"
+    ],
+    "raw_role1_role2_order_kept_in_relations_all": true,
+    "primary_orientation_is_schema_not_causal": true,
+    "relation_score_preserved": true
+  }
+}

@@ -1,0 +1,32 @@
+experiment,metric,value,note
+"Historical backtest (1000 walks, 5 seeds)",Strict-novel target coverage,0.5927,mean
+"Historical backtest (1000 walks, 5 seeds)",Strict-novel target coverage SD,0.0152,SD
+"Historical backtest (1000 walks, 5 seeds)",Hits@10,0.4740,macro mean
+"Historical backtest (1000 walks, 5 seeds)",Hits@10 SD,0.0228,macro SD
+"Historical backtest (1000 walks, 5 seeds)",Weighted Hits@10,0.4102,mean
+"Historical backtest (1000 walks, 5 seeds)",Weighted Hits@10 SD,0.0251,SD
+Final test: standard original,N,93,
+Final test: standard original,Candidate coverage,0.6452,
+Final test: standard original,Target coverage,0.4839,
+Final test: standard original,Hits@1,0.2581,
+Final test: standard original,Hits@5,0.3871,
+Final test: standard original,Hits@10,0.4516,
+Final test: standard original,MRR,0.3151,
+Final test: strict novel,N,22,
+Final test: strict novel,Candidate coverage,0.9091,
+Final test: strict novel,Target coverage,0.5455,
+Final test: strict novel,Hits@1,0.0000,
+Final test: strict novel,Hits@5,0.1818,
+Final test: strict novel,Hits@10,0.4091,
+Final test: strict novel,MRR,0.0743,
+Autonomous gap generation,Unique missing triples,10359,before schema filtering
+Autonomous gap generation,FLHR@10,0.1000,before/after schema filter
+Autonomous gap generation,FLHR@25,0.0800,before/after schema filter
+Autonomous gap generation,FLHR@50,0.0600,before/after schema filter
+Autonomous gap generation,FLHR@100,0.0500,after schema filter
+Schema filtering,Removed self-loops,100,
+Schema filtering,Removed unsupported type signatures,680,
+Schema filtering,Structurally admissible candidates,9579,
+Hub sensitivity: full graph,Non-hub Hits@10,0.4536,macro
+Hub sensitivity: no Alzheimer hub history,Non-hub Hits@10,0.1382,macro
+Hub sensitivity,Delta Hits@10,-0.3154,percentage-point scale = -31.54 pp

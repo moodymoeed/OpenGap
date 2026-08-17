@@ -1,0 +1,67 @@
+{
+  "important_interpretation": "Exact triple recurrence is NOT the same as TLogic rule support. The cyclic-path statistics below are the relevant pre-model structural audit.",
+  "temporal_fact_counts": {
+    "all": 698,
+    "train": 573,
+    "validation": 32,
+    "test": 93
+  },
+  "train_graph": {
+    "entities": 249,
+    "relations": 6,
+    "connected_components_undirected": 3,
+    "largest_component_entities": 245,
+    "largest_component_pct": 98.39,
+    "degree_stats": {
+      "min": 1,
+      "median": 2.0,
+      "mean": 4.602,
+      "max": 214
+    }
+  },
+  "validation_train_vocab_eligibility": {
+    "facts": 32,
+    "both_entities_seen_count": 22,
+    "both_entities_seen_pct": 68.75,
+    "relation_seen_count": 32,
+    "relation_seen_pct": 100.0,
+    "strict_train_vocab_eligible_count": 22,
+    "strict_train_vocab_eligible_pct": 68.75
+  },
+  "test_train_vocab_eligibility": {
+    "facts": 93,
+    "both_entities_seen_count": 48,
+    "both_entities_seen_pct": 51.61,
+    "relation_seen_count": 93,
+    "relation_seen_pct": 100.0,
+    "strict_train_vocab_eligible_count": 48,
+    "strict_train_vocab_eligible_pct": 51.61
+  },
+  "first_appearance": {
+    "all_unique_triples": 545,
+    "train": 465,
+    "validation_2022": 20,
+    "test_2023plus": 60,
+    "test_new_links_strict_train_vocab_eligible": 18
+  },
+  "cyclic_temporal_structure_train": {
+    "length_1": {
+      "groundings": 238,
+      "unique_rule_patterns": 11,
+      "head_facts_with_at_least_one_prior_path": 118,
+      "head_fact_coverage_pct": 20.59
+    },
+    "length_2": {
+      "groundings": 515,
+      "unique_rule_patterns": 29,
+      "head_facts_with_at_least_one_prior_path": 97,
+      "head_fact_coverage_pct": 16.93
+    },
+    "length_3": {
+      "groundings": 16962,
+      "unique_rule_patterns": 103,
+      "head_facts_with_at_least_one_prior_path": 160,
+      "head_fact_coverage_pct": 27.92
+    }
+  }
+}

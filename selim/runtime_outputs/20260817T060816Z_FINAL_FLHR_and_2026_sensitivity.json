@@ -1,0 +1,117 @@
+{
+  "dataset": "opengap_ad_final_frozen",
+  "candidate_file": "170826090301_r[1,2,3]_n1000_exp_s12_cands_r[1,2,3]_w0_score_12[0.1,0.5].json",
+  "note": "Post-hoc reporting diagnostics only. No model retraining or hyperparameter selection is performed.",
+  "flhr_definition": "Among top-K candidate triples that were missing before each strict-novel query year, the fraction whose first occurrence is in that query year or later in the held-out corpus.",
+  "strict_query_contexts": 14,
+  "strict_queries": 22,
+  "flhr": [
+    {
+      "k": 1,
+      "prediction_context_predictions": 12,
+      "prediction_context_future_hits": 1,
+      "prediction_context_flhr": 0.08333333333333333,
+      "contexts_with_predictions": 12,
+      "contexts_with_at_least_one_future_hit": 1,
+      "context_hit_rate": 0.08333333333333333,
+      "unique_predicted_triples": 12,
+      "unique_future_hit_triples": 1,
+      "unique_triple_flhr": 0.08333333333333333
+    },
+    {
+      "k": 5,
+      "prediction_context_predictions": 52,
+      "prediction_context_future_hits": 7,
+      "prediction_context_flhr": 0.1346153846153846,
+      "contexts_with_predictions": 12,
+      "contexts_with_at_least_one_future_hit": 6,
+      "context_hit_rate": 0.5,
+      "unique_predicted_triples": 52,
+      "unique_future_hit_triples": 7,
+      "unique_triple_flhr": 0.1346153846153846
+    },
+    {
+      "k": 10,
+      "prediction_context_predictions": 94,
+      "prediction_context_future_hits": 9,
+      "prediction_context_flhr": 0.09574468085106383,
+      "contexts_with_predictions": 12,
+      "contexts_with_at_least_one_future_hit": 7,
+      "context_hit_rate": 0.5833333333333334,
+      "unique_predicted_triples": 94,
+      "unique_future_hit_triples": 9,
+      "unique_triple_flhr": 0.09574468085106383
+    }
+  ],
+  "full_test": {
+    "standard_original": {
+      "queries": 93,
+      "no_candidate_queries": 33,
+      "candidate_coverage": 0.6451612903225806,
+      "target_in_candidate_queries": 45,
+      "target_in_candidate_coverage": 0.4838709677419355,
+      "hits@1": 0.25806451612903225,
+      "hits@5": 0.3870967741935484,
+      "hits@10": 0.45161290322580644,
+      "mrr": 0.3151306424209029
+    },
+    "first_appearance": {
+      "queries": 60,
+      "no_candidate_queries": 33,
+      "candidate_coverage": 0.45,
+      "target_in_candidate_queries": 12,
+      "target_in_candidate_coverage": 0.2,
+      "hits@1": 0.0,
+      "hits@5": 0.06666666666666667,
+      "hits@10": 0.15,
+      "mrr": 0.02956360686351043
+    },
+    "strict_novel": {
+      "queries": 22,
+      "no_candidate_queries": 2,
+      "candidate_coverage": 0.9090909090909091,
+      "target_in_candidate_queries": 12,
+      "target_in_candidate_coverage": 0.5454545454545454,
+      "hits@1": 0.0,
+      "hits@5": 0.18181818181818182,
+      "hits@10": 0.4090909090909091,
+      "mrr": 0.07427775133898568
+    }
+  },
+  "excluding_2026": {
+    "standard_original": {
+      "queries": 91,
+      "no_candidate_queries": 33,
+      "candidate_coverage": 0.6373626373626373,
+      "target_in_candidate_queries": 43,
+      "target_in_candidate_coverage": 0.4725274725274725,
+      "hits@1": 0.24175824175824176,
+      "hits@5": 0.37362637362637363,
+      "hits@10": 0.43956043956043955,
+      "mrr": 0.3000785686279557
+    },
+    "first_appearance": {
+      "queries": 60,
+      "no_candidate_queries": 33,
+      "candidate_coverage": 0.45,
+      "target_in_candidate_queries": 12,
+      "target_in_candidate_coverage": 0.2,
+      "hits@1": 0.0,
+      "hits@5": 0.06666666666666667,
+      "hits@10": 0.15,
+      "mrr": 0.02956360686351043
+    },
+    "strict_novel": {
+      "queries": 22,
+      "no_candidate_queries": 2,
+      "candidate_coverage": 0.9090909090909091,
+      "target_in_candidate_queries": 12,
+      "target_in_candidate_coverage": 0.5454545454545454,
+      "hits@1": 0.0,
+      "hits@5": 0.18181818181818182,
+      "hits@10": 0.4090909090909091,
+      "mrr": 0.07427775133898568
+    }
+  },
+  "excluded_strict_query_count": 0
+}
