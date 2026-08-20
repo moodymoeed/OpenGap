@@ -1,0 +1,17 @@
+relation,direction,embedding_row
+associated_with,direct,0
+binds,direct,1
+downregulates,direct,2
+increases,direct,3
+negatively_correlated_with,direct,4
+positively_correlated_with,direct,5
+reduces,direct,6
+upregulates,direct,7
+associated_with,inverse,8
+binds,inverse,9
+downregulates,inverse,10
+increases,inverse,11
+negatively_correlated_with,inverse,12
+positively_correlated_with,inverse,13
+reduces,inverse,14
+upregulates,inverse,15

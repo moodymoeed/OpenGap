@@ -1,0 +1,4 @@
+repository=https://github.com/DeepGraphLearning/ULTRA.git
+commit=427966ad8ed60420eef034063d44f3153addff90
+checkpoint=ckpts/ultra_4g.pth
+checkpoint_sha256=48a046e708adf5632d87c30eacae01f5f51466b2301effdc2cb42358d22854e0

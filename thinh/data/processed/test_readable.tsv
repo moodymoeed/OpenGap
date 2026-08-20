@@ -1,0 +1,37 @@
+Eicosapentaenoic Acid	associated_with	Signs and Symptoms
+AGER	associated_with	APP
+DNMT1	associated_with	RPL26
+APP	associated_with	Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies
+APP	associated_with	Plaque Amyloid
+MAPT	associated_with	Brain Diseases
+TREM2	associated_with	Neurodegenerative Diseases
+PTGS2	associated_with	Alzheimer Disease
+RPL26	associated_with	MBD2
+phenserine	downregulates	ACHE
+masitinib	downregulates	BCHE
+bapineuzumab	downregulates	APP
+suvorexant	downregulates	APP
+gantenerumab	downregulates	MAPT
+Betaine	downregulates	APP
+lecanemab	increases	Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies
+bapineuzumab	increases	Edema
+Varenicline	increases	Feeding and Eating Disorders
+Rivastigmine	increases	Nausea
+Galantamine	increases	Nausea
+Galantamine	increases	Vomiting
+lecanemab	reduces	Alzheimer Disease
+verubecestat	reduces	Alzheimer Disease
+cerebrolysin	reduces	Alzheimer Disease
+benphothiamine	reduces	Diffuse Neurofibrillary Tangles with Calcification
+pimavanserin	reduces	Personality Disorders
+pimavanserin	reduces	Psychotic Disorders
+bapineuzumab	reduces	Brain Diseases
+Rivastigmine	reduces	Alzheimer Disease
+Rivastigmine	reduces	Hallucinations
+Quetiapine Fumarate	reduces	Personality Disorders
+Quetiapine Fumarate	reduces	Psychomotor Agitation
+Quetiapine Fumarate	reduces	Psychotic Disorders
+Olanzapine	reduces	Personality Disorders
+Olanzapine	reduces	Psychomotor Agitation
+Citalopram	reduces	Mental Disorders
+Fatty Acids Omega-3	reduces	Signs and Symptoms

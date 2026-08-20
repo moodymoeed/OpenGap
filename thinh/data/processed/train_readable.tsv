@@ -1,0 +1,198 @@
+phenserine	associated_with	APP
+gantenerumab	associated_with	AA amyloidosis
+Resveratrol	associated_with	Inflammation
+Donepezil	associated_with	APOE
+Escitalopram	associated_with	Mental Disorders
+Lipids	associated_with	Alzheimer Disease
+Lipids	associated_with	Dementia
+Tacrine	associated_with	CYP1A2
+Eicosapentaenoic Acid	associated_with	Cognition Disorders
+Eicosapentaenoic Acid	associated_with	APOE
+Risperidone	associated_with	Alzheimer Disease
+SIGMAR1	associated_with	Brain Diseases
+SIGMAR1	associated_with	Dizziness
+FERMT2	associated_with	Alzheimer Disease
+CLU	associated_with	Alzheimer Disease
+CTSD	associated_with	APP
+AGER	associated_with	Alzheimer Disease
+DNMT1	associated_with	Norrie disease
+FOXO1	associated_with	Alzheimer Disease
+CD2AP	associated_with	Alzheimer Disease
+BACE1	associated_with	Alzheimer Disease
+BACE1	associated_with	APP
+GAP43	associated_with	Alzheimer Disease
+ABR	associated_with	Alzheimer Disease
+GSR	associated_with	Alzheimer Disease
+APOE	associated_with	Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies
+APOE	associated_with	Alzheimer Disease
+APOE	associated_with	Cognition Disorders
+APOE	associated_with	Dizziness
+APOE	associated_with	Edema
+APOE	associated_with	Nausea
+APOE	associated_with	APP
+APP	associated_with	Alzheimer Disease
+APP	associated_with	Cognition Disorders
+APP	associated_with	Inflammation
+MAPT	associated_with	Alzheimer Disease
+MAPT	associated_with	Cognition Disorders
+MAPT	associated_with	Dementia
+MAPT	associated_with	Psychotic Disorders
+MAPT	associated_with	Diffuse Neurofibrillary Tangles with Calcification
+PHF1	associated_with	Alzheimer Disease
+PHF1	associated_with	Diffuse Neurofibrillary Tangles with Calcification
+TREM2	associated_with	Alzheimer Disease
+NECTIN2	associated_with	Alzheimer Disease
+BCHE	associated_with	Alzheimer Disease
+RPL26	associated_with	Norrie disease
+RPL26	associated_with	Alzheimer Disease
+BDNF	associated_with	Alzheimer Disease
+TNF	associated_with	Alzheimer Disease
+MBD2	associated_with	Norrie disease
+MBD2	associated_with	Alzheimer Disease
+Lipids	binds	TREM2
+lanabecestat	downregulates	APP
+verubecestat	downregulates	BACE1
+verubecestat	downregulates	APP
+azeliragon	downregulates	AGER
+benphothiamine	downregulates	APP
+phenserine	downregulates	APP
+LY 411 575	downregulates	APP
+tideglusib	downregulates	BACE1
+solanezumab	downregulates	APP
+gantenerumab	downregulates	APP
+Celecoxib	downregulates	PTGS2
+Rivastigmine	downregulates	IL6
+Rivastigmine	downregulates	ACHE
+Rivastigmine	downregulates	BCHE
+Resveratrol	downregulates	CTSD
+Resveratrol	downregulates	APP
+Resveratrol	downregulates	TREM2
+Donepezil	downregulates	APP
+Donepezil	downregulates	MAPT
+Donepezil	downregulates	ACHE
+Donepezil	downregulates	BCHE
+Exenatide	downregulates	APP
+Betaine	downregulates	MAPT
+Betaine	downregulates	TNF
+Galantamine	downregulates	ACHE
+Lithium	downregulates	APP
+Lithium	downregulates	MAPT
+aducanumab	increases	Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies
+aducanumab	increases	Dizziness
+aducanumab	increases	Edema
+aducanumab	increases	Nausea
+verubecestat	increases	Sleep Wake Disorders
+verubecestat	increases	Weight Loss
+azeliragon	increases	Cognition Disorders
+cerebrolysin	increases	Headache
+cerebrolysin	increases	Weight Loss
+LY 411 575	increases	Cognition Disorders
+tideglusib	increases	Diarrhea
+masitinib	increases	Cognition Disorders
+solanezumab	increases	AA amyloidosis
+solanezumab	increases	Cognition Disorders
+gantenerumab	increases	Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies
+gantenerumab	increases	Edema
+Varenicline	increases	Nausea
+Varenicline	increases	Vomiting
+Donepezil	increases	Diarrhea
+Donepezil	increases	Nausea
+Donepezil	increases	Vomiting
+Exenatide	increases	Feeding and Eating Disorders
+Exenatide	increases	Nausea
+Docosahexaenoic Acids	increases	Cognition Disorders
+Etazolate	increases	Inflammation
+Galantamine	increases	Diarrhea
+Tacrine	increases	Chemical and Drug Induced Liver Injury
+Fatty Acids Omega-3	increases	Depressive Disorder
+Risperidone	increases	AA amyloidosis
+ACHE	negatively_correlated_with	Alzheimer Disease
+APP	positively_correlated_with	Alzheimer Disease
+IL6	positively_correlated_with	Alzheimer Disease
+INS	positively_correlated_with	IRS1
+MIR193B	positively_correlated_with	Cognition Disorders
+MIR193B	positively_correlated_with	Cognitive Dysfunction
+TNF	positively_correlated_with	Alzheimer Disease
+aducanumab	reduces	AA amyloidosis
+aducanumab	reduces	Alzheimer Disease
+aducanumab	reduces	Cognition Disorders
+lanabecestat	reduces	Alzheimer Disease
+lecanemab	reduces	AA amyloidosis
+lecanemab	reduces	Cognition Disorders
+lecanemab	reduces	Dementia
+azeliragon	reduces	Alzheimer Disease
+cerebrolysin	reduces	Dementia
+cerebrolysin	reduces	Hallucinations
+benphothiamine	reduces	Alzheimer Disease
+benphothiamine	reduces	Cognition Disorders
+benphothiamine	reduces	Dementia
+benphothiamine	reduces	Cognitive Dysfunction
+phenserine	reduces	Alzheimer Disease
+LY 411 575	reduces	Alzheimer Disease
+pimavanserin	reduces	Alzheimer Disease
+pimavanserin	reduces	Hallucinations
+pimavanserin	reduces	Psychomotor Agitation
+tideglusib	reduces	Alzheimer Disease
+masitinib	reduces	Alzheimer Disease
+bapineuzumab	reduces	Alzheimer Disease
+solanezumab	reduces	Alzheimer Disease
+solanezumab	reduces	Cognition Disorders
+solanezumab	reduces	Dementia
+solanezumab	reduces	Edema
+suvorexant	reduces	Alzheimer Disease
+suvorexant	reduces	Dementia
+gantenerumab	reduces	AA amyloidosis
+gantenerumab	reduces	Alzheimer Disease
+gantenerumab	reduces	Cognition Disorders
+gantenerumab	reduces	Dementia
+gantenerumab	reduces	Plaque Amyloid
+Aripiprazole	reduces	Alzheimer Disease
+Aripiprazole	reduces	Psychotic Disorders
+Celecoxib	reduces	Alzheimer Disease
+Celecoxib	reduces	Cognition Disorders
+Varenicline	reduces	Alzheimer Disease
+Quetiapine Fumarate	reduces	Alzheimer Disease
+Olanzapine	reduces	Alzheimer Disease
+Olanzapine	reduces	Psychotic Disorders
+Resveratrol	reduces	Inflammation
+Resveratrol	reduces	Neurodegenerative Diseases
+Donepezil	reduces	Alzheimer Disease
+Exenatide	reduces	Alzheimer Disease
+Bexarotene	reduces	Alzheimer Disease
+Bexarotene	reduces	Brain Diseases
+Escitalopram	reduces	Alzheimer Disease
+Escitalopram	reduces	Dementia
+Betaine	reduces	Alzheimer Disease
+Betaine	reduces	Inflammation
+Cycloserine	reduces	Alzheimer Disease
+Cycloserine	reduces	Dementia
+Cycloserine	reduces	Memory Disorders
+Docosahexaenoic Acids	reduces	Alzheimer Disease
+Docosahexaenoic Acids	reduces	Cognition Disorders
+Docosahexaenoic Acids	reduces	Dementia
+Docosahexaenoic Acids	reduces	Signs and Symptoms
+Etazolate	reduces	Alzheimer Disease
+Galantamine	reduces	Alzheimer Disease
+Galantamine	reduces	Mental Disorders
+Galantamine	reduces	Dementia
+Lithium	reduces	Cognitive Dysfunction
+Memantine	reduces	Alzheimer Disease
+Memantine	reduces	Dementia
+Memantine	reduces	Cognitive Dysfunction
+Tacrine	reduces	Alzheimer Disease
+Eicosapentaenoic Acid	reduces	Alzheimer Disease
+Eicosapentaenoic Acid	reduces	Cognition Disorders
+Eicosapentaenoic Acid	reduces	Dementia
+Citalopram	reduces	Alzheimer Disease
+Citalopram	reduces	Psychomotor Agitation
+Fatty Acids Omega-3	reduces	Alzheimer Disease
+Fatty Acids Omega-3	reduces	Mental Disorders
+Fatty Acids Omega-3	reduces	Cognition Disorders
+Fatty Acids Omega-3	reduces	Inflammation
+Risperidone	reduces	Alzheimer Disease
+Risperidone	reduces	Mental Disorders
+Risperidone	reduces	Dementia
+Risperidone	reduces	Personality Disorders
+Risperidone	reduces	Psychomotor Agitation
+Risperidone	reduces	Sleep Wake Disorders
+Lithium	upregulates	MAPT

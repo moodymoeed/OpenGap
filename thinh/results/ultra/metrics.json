@@ -1,0 +1,23 @@
+{
+  "model": "ULTRA-4g zero-shot",
+  "split": "test",
+  "protocol": "pretrained checkpoint; train graph only; full-entity filtered head+tail ranking",
+  "evaluated_triples": 37,
+  "evaluated_queries": 74,
+  "mean_rank": 43.82432432432432,
+  "mrr": 0.06322807104079939,
+  "hits_at_1": 0.013513513513513514,
+  "hits_at_3": 0.04054054054054054,
+  "hits_at_10": 0.12162162162162163,
+  "implementation": "DeepGraphLearning/ULTRA official PyG repository",
+  "repository": "https://github.com/DeepGraphLearning/ULTRA",
+  "commit": "427966ad8ed60420eef034063d44f3153addff90",
+  "checkpoint": "ultra_4g.pth",
+  "checkpoint_sha256": "48a046e708adf5632d87c30eacae01f5f51466b2301effdc2cb42358d22854e0",
+  "inference_regime": "zero-shot (no biomedical fine-tuning)",
+  "message_passing": "official portable materialized PyG path (no optional rspmm extension)",
+  "graph_sha256": "0164a7928f01b0e2623408964d0223e8917259ca5d6624be8cb5f3c0f4617eb9",
+  "candidate_scoring_regime": "zero-shot inference over all 259 known triples after evaluation",
+  "device": "cuda",
+  "candidate_count": 13451
+}

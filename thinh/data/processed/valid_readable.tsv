@@ -1,0 +1,24 @@
+CTSD	associated_with	Alzheimer Disease
+CYP1A2	associated_with	Chemical and Drug Induced Liver Injury
+DNMT1	associated_with	Alzheimer Disease
+APOE	associated_with	Headache
+APP	associated_with	Feeding and Eating Disorders
+aducanumab	downregulates	APP
+lanabecestat	downregulates	BACE1
+lecanemab	downregulates	APP
+suvorexant	downregulates	MAPT
+aducanumab	increases	Headache
+verubecestat	increases	Brain Diseases
+cerebrolysin	increases	Dizziness
+Fatty Acids Omega-3	increases	Psychomotor Agitation
+lecanemab	reduces	Brain Diseases
+benphothiamine	reduces	Inflammation
+masitinib	reduces	Dementia
+solanezumab	reduces	AA amyloidosis
+Resveratrol	reduces	Alzheimer Disease
+Escitalopram	reduces	Depressive Disorder
+Betaine	reduces	Memory Disorders
+Lithium	reduces	Alzheimer Disease
+Lithium	reduces	Cognition Disorders
+Lithium	reduces	Dementia
+Risperidone	reduces	Psychotic Disorders

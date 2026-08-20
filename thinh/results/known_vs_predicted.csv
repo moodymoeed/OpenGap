@@ -1,0 +1,21 @@
+status,head_label,relation,tail_label
+Known Link,APP,associated_with,Alzheimer Disease
+Known Link,MAPT,associated_with,Alzheimer Disease
+Known Link,Donepezil,reduces,Alzheimer Disease
+Known Link,solanezumab,reduces,Alzheimer Disease
+Known Link,APOE,associated_with,Alzheimer Disease
+Known Link,lecanemab,reduces,Alzheimer Disease
+Known Link,Memantine,reduces,Alzheimer Disease
+Known Link,lecanemab,reduces,AA amyloidosis
+Known Link,Rivastigmine,reduces,Alzheimer Disease
+Known Link,Galantamine,reduces,Alzheimer Disease
+Predicted Missing Link,aducanumab,downregulates,APOE
+Predicted Missing Link,masitinib,downregulates,PTGS2
+Predicted Missing Link,Galantamine,downregulates,BCHE
+Predicted Missing Link,Galantamine,downregulates,APP
+Predicted Missing Link,Docosahexaenoic Acids,downregulates,PTGS2
+Predicted Missing Link,APP,associated_with,CTSD
+Predicted Missing Link,Lithium,downregulates,PTGS2
+Predicted Missing Link,lecanemab,downregulates,PTGS2
+Predicted Missing Link,TNF,associated_with,PTGS2
+Predicted Missing Link,masitinib,downregulates,APP

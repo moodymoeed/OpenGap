@@ -1,0 +1,101 @@
+entity_id,name,entity_type,database,normalized_id
+disease:ncbi_mesh:C000718787,AA amyloidosis,Disease,ncbi_mesh,C000718787
+disease:ncbi_mesh:C537849,Norrie disease,Disease,ncbi_mesh,C537849
+disease:ncbi_mesh:C564543,Intrauterine Growth Retardation Metaphyseal Dysplasia Adrenal Hypoplasia Congenita And Genital Anomalies,Disease,ncbi_mesh,C564543
+disease:ncbi_mesh:D000544,Alzheimer Disease,Disease,ncbi_mesh,D000544
+disease:ncbi_mesh:D001068,Feeding and Eating Disorders,Disease,ncbi_mesh,D001068
+disease:ncbi_mesh:D001523,Mental Disorders,Disease,ncbi_mesh,D001523
+disease:ncbi_mesh:D001927,Brain Diseases,Disease,ncbi_mesh,D001927
+disease:ncbi_mesh:D003072,Cognition Disorders,Disease,ncbi_mesh,D003072
+disease:ncbi_mesh:D003704,Dementia,Disease,ncbi_mesh,D003704
+disease:ncbi_mesh:D003866,Depressive Disorder,Disease,ncbi_mesh,D003866
+disease:ncbi_mesh:D003967,Diarrhea,Disease,ncbi_mesh,D003967
+disease:ncbi_mesh:D004244,Dizziness,Disease,ncbi_mesh,D004244
+disease:ncbi_mesh:D004487,Edema,Disease,ncbi_mesh,D004487
+disease:ncbi_mesh:D006212,Hallucinations,Disease,ncbi_mesh,D006212
+disease:ncbi_mesh:D006261,Headache,Disease,ncbi_mesh,D006261
+disease:ncbi_mesh:D007249,Inflammation,Disease,ncbi_mesh,D007249
+disease:ncbi_mesh:D008569,Memory Disorders,Disease,ncbi_mesh,D008569
+disease:ncbi_mesh:D009325,Nausea,Disease,ncbi_mesh,D009325
+disease:ncbi_mesh:D010554,Personality Disorders,Disease,ncbi_mesh,D010554
+disease:ncbi_mesh:D011595,Psychomotor Agitation,Disease,ncbi_mesh,D011595
+disease:ncbi_mesh:D011618,Psychotic Disorders,Disease,ncbi_mesh,D011618
+disease:ncbi_mesh:D012816,Signs and Symptoms,Disease,ncbi_mesh,D012816
+disease:ncbi_mesh:D012893,Sleep Wake Disorders,Disease,ncbi_mesh,D012893
+disease:ncbi_mesh:D014839,Vomiting,Disease,ncbi_mesh,D014839
+disease:ncbi_mesh:D015431,Weight Loss,Disease,ncbi_mesh,D015431
+disease:ncbi_mesh:D019636,Neurodegenerative Diseases,Disease,ncbi_mesh,D019636
+disease:ncbi_mesh:D055956,Diffuse Neurofibrillary Tangles with Calcification,Disease,ncbi_mesh,D055956
+disease:ncbi_mesh:D056486,Chemical and Drug Induced Liver Injury,Disease,ncbi_mesh,D056486
+disease:ncbi_mesh:D058225,Plaque Amyloid,Disease,ncbi_mesh,D058225
+disease:ncbi_mesh:D060825,Cognitive Dysfunction,Disease,ncbi_mesh,D060825
+drug:ncbi_mesh:C000600266,aducanumab,Drug,ncbi_mesh,C000600266
+drug:ncbi_mesh:C000608388,lanabecestat,Drug,ncbi_mesh,C000608388
+drug:ncbi_mesh:C000612089,lecanemab,Drug,ncbi_mesh,C000612089
+drug:ncbi_mesh:C000613570,verubecestat,Drug,ncbi_mesh,C000613570
+drug:ncbi_mesh:C000655744,azeliragon,Drug,ncbi_mesh,C000655744
+drug:ncbi_mesh:C006952,cerebrolysin,Drug,ncbi_mesh,C006952
+drug:ncbi_mesh:C013835,benphothiamine,Drug,ncbi_mesh,C013835
+drug:ncbi_mesh:C092280,phenserine,Drug,ncbi_mesh,C092280
+drug:ncbi_mesh:C484278,LY 411 575,Drug,ncbi_mesh,C484278
+drug:ncbi_mesh:C510793,pimavanserin,Drug,ncbi_mesh,C510793
+drug:ncbi_mesh:C520571,tideglusib,Drug,ncbi_mesh,C520571
+drug:ncbi_mesh:C526575,masitinib,Drug,ncbi_mesh,C526575
+drug:ncbi_mesh:C545458,bapineuzumab,Drug,ncbi_mesh,C545458
+drug:ncbi_mesh:C550616,solanezumab,Drug,ncbi_mesh,C550616
+drug:ncbi_mesh:C551624,suvorexant,Drug,ncbi_mesh,C551624
+drug:ncbi_mesh:C571128,gantenerumab,Drug,ncbi_mesh,C571128
+drug:ncbi_mesh:D000068180,Aripiprazole,Drug,ncbi_mesh,D000068180
+drug:ncbi_mesh:D000068579,Celecoxib,Drug,ncbi_mesh,D000068579
+drug:ncbi_mesh:D000068580,Varenicline,Drug,ncbi_mesh,D000068580
+drug:ncbi_mesh:D000068836,Rivastigmine,Drug,ncbi_mesh,D000068836
+drug:ncbi_mesh:D000069348,Quetiapine Fumarate,Drug,ncbi_mesh,D000069348
+drug:ncbi_mesh:D000077152,Olanzapine,Drug,ncbi_mesh,D000077152
+drug:ncbi_mesh:D000077185,Resveratrol,Drug,ncbi_mesh,D000077185
+drug:ncbi_mesh:D000077265,Donepezil,Drug,ncbi_mesh,D000077265
+drug:ncbi_mesh:D000077270,Exenatide,Drug,ncbi_mesh,D000077270
+drug:ncbi_mesh:D000077610,Bexarotene,Drug,ncbi_mesh,D000077610
+drug:ncbi_mesh:D000089983,Escitalopram,Drug,ncbi_mesh,D000089983
+drug:ncbi_mesh:D001622,Betaine,Drug,ncbi_mesh,D001622
+drug:ncbi_mesh:D003523,Cycloserine,Drug,ncbi_mesh,D003523
+drug:ncbi_mesh:D004281,Docosahexaenoic Acids,Drug,ncbi_mesh,D004281
+drug:ncbi_mesh:D004974,Etazolate,Drug,ncbi_mesh,D004974
+drug:ncbi_mesh:D005702,Galantamine,Drug,ncbi_mesh,D005702
+drug:ncbi_mesh:D008055,Lipids,Drug,ncbi_mesh,D008055
+drug:ncbi_mesh:D008094,Lithium,Drug,ncbi_mesh,D008094
+drug:ncbi_mesh:D008559,Memantine,Drug,ncbi_mesh,D008559
+drug:ncbi_mesh:D013619,Tacrine,Drug,ncbi_mesh,D013619
+drug:ncbi_mesh:D015118,Eicosapentaenoic Acid,Drug,ncbi_mesh,D015118
+drug:ncbi_mesh:D015283,Citalopram,Drug,ncbi_mesh,D015283
+drug:ncbi_mesh:D015525,Fatty Acids Omega-3,Drug,ncbi_mesh,D015525
+drug:ncbi_mesh:D018967,Risperidone,Drug,ncbi_mesh,D018967
+gene:ncbi_gene:10280,SIGMAR1,Gene,ncbi_gene,10280
+gene:ncbi_gene:10979,FERMT2,Gene,ncbi_gene,10979
+gene:ncbi_gene:1191,CLU,Gene,ncbi_gene,1191
+gene:ncbi_gene:1509,CTSD,Gene,ncbi_gene,1509
+gene:ncbi_gene:1544,CYP1A2,Gene,ncbi_gene,1544
+gene:ncbi_gene:177,AGER,Gene,ncbi_gene,177
+gene:ncbi_gene:1786,DNMT1,Gene,ncbi_gene,1786
+gene:ncbi_gene:2308,FOXO1,Gene,ncbi_gene,2308
+gene:ncbi_gene:23607,CD2AP,Gene,ncbi_gene,23607
+gene:ncbi_gene:23621,BACE1,Gene,ncbi_gene,23621
+gene:ncbi_gene:2596,GAP43,Gene,ncbi_gene,2596
+gene:ncbi_gene:29,ABR,Gene,ncbi_gene,29
+gene:ncbi_gene:2936,GSR,Gene,ncbi_gene,2936
+gene:ncbi_gene:348,APOE,Gene,ncbi_gene,348
+gene:ncbi_gene:351,APP,Gene,ncbi_gene,351
+gene:ncbi_gene:3569,IL6,Gene,ncbi_gene,3569
+gene:ncbi_gene:3630,INS,Gene,ncbi_gene,3630
+gene:ncbi_gene:3667,IRS1,Gene,ncbi_gene,3667
+gene:ncbi_gene:4137,MAPT,Gene,ncbi_gene,4137
+gene:ncbi_gene:43,ACHE,Gene,ncbi_gene,43
+gene:ncbi_gene:5252,PHF1,Gene,ncbi_gene,5252
+gene:ncbi_gene:54209,TREM2,Gene,ncbi_gene,54209
+gene:ncbi_gene:5743,PTGS2,Gene,ncbi_gene,5743
+gene:ncbi_gene:574455,MIR193B,Gene,ncbi_gene,574455
+gene:ncbi_gene:5819,NECTIN2,Gene,ncbi_gene,5819
+gene:ncbi_gene:590,BCHE,Gene,ncbi_gene,590
+gene:ncbi_gene:6154,RPL26,Gene,ncbi_gene,6154
+gene:ncbi_gene:627,BDNF,Gene,ncbi_gene,627
+gene:ncbi_gene:7124,TNF,Gene,ncbi_gene,7124
+gene:ncbi_gene:8932,MBD2,Gene,ncbi_gene,8932

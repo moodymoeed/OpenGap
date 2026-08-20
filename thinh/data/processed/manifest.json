@@ -1,0 +1,114 @@
+{
+  "graph_name": "OpenGap Alzheimer PubTator3 POC",
+  "source_manifest": {
+    "source": "NCBI PubTator3 BioC JSON export API",
+    "api": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/publications/export/biocjson",
+    "retrieved_at_utc": "2026-08-12T22:02:34.791825+00:00",
+    "corpus": "Z:\\PURE\\OpenGap\\data\\alzheimer_pubmed.csv",
+    "requested_pmids": 219,
+    "returned_documents": 219
+  },
+  "gene_taxonomy_manifest": {
+    "source": "NCBI Entrez Gene ESummary",
+    "api": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi",
+    "retrieved_at_utc": "2026-08-13T08:54:05.477989+00:00",
+    "records": 95
+  },
+  "method": "BioREx relations, confidence threshold, degree/topicality compact subgraph",
+  "min_biorex_confidence": 0.8,
+  "seed": 42,
+  "sha256_triples_csv": "0164a7928f01b0e2623408964d0223e8917259ca5d6624be8cb5f3c0f4617eb9",
+  "entities": 100,
+  "triples": 259,
+  "evidence_rows": 419,
+  "entity_types": {
+    "Disease": 30,
+    "Drug": 40,
+    "Gene": 30
+  },
+  "relations": {
+    "associated_with": 65,
+    "binds": 1,
+    "downregulates": 37,
+    "increases": 39,
+    "negatively_correlated_with": 1,
+    "positively_correlated_with": 6,
+    "reduces": 109,
+    "upregulates": 1
+  },
+  "splits": {
+    "train": 198,
+    "valid": 24,
+    "test": 37
+  },
+  "relation_signatures": {
+    "reduces": [
+      [
+        "Drug",
+        "Disease"
+      ]
+    ],
+    "increases": [
+      [
+        "Drug",
+        "Disease"
+      ]
+    ],
+    "downregulates": [
+      [
+        "Drug",
+        "Gene"
+      ]
+    ],
+    "upregulates": [
+      [
+        "Drug",
+        "Gene"
+      ]
+    ],
+    "binds": [
+      [
+        "Drug",
+        "Gene"
+      ]
+    ],
+    "associated_with": [
+      [
+        "Drug",
+        "Disease"
+      ],
+      [
+        "Drug",
+        "Gene"
+      ],
+      [
+        "Gene",
+        "Disease"
+      ],
+      [
+        "Gene",
+        "Gene"
+      ]
+    ],
+    "positively_correlated_with": [
+      [
+        "Gene",
+        "Disease"
+      ],
+      [
+        "Gene",
+        "Gene"
+      ]
+    ],
+    "negatively_correlated_with": [
+      [
+        "Gene",
+        "Disease"
+      ],
+      [
+        "Gene",
+        "Gene"
+      ]
+    ]
+  }
+}

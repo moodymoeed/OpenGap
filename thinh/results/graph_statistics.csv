@@ -1,0 +1,11 @@
+statistic,value
+Corpus papers,219
+Entities,100
+Triples,259
+PMID evidence rows,419
+Entity: Disease,30
+Entity: Drug,40
+Entity: Gene,30
+Split: train,198
+Split: valid,24
+Split: test,37

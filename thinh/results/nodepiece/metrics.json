@@ -1,0 +1,35 @@
+{
+  "model": "NodePiece",
+  "split": "test",
+  "protocol": "trained on train only; full-entity filtered head+tail ranking",
+  "evaluated_triples": 37,
+  "evaluated_queries": 74,
+  "mean_rank": 35.17567567567568,
+  "mrr": 0.07445419792466786,
+  "hits_at_1": 0.013513513513513514,
+  "hits_at_3": 0.02702702702702703,
+  "hits_at_10": 0.21621621621621623,
+  "implementation": "pykeen.models.NodePiece",
+  "pykeen_version": "1.11.1",
+  "embedding_dim": 64,
+  "anchors": 20,
+  "anchor_tokens_per_entity": 5,
+  "relation_tokens_per_entity": 4,
+  "interaction": "DistMult",
+  "epochs": 300,
+  "seed": 42,
+  "device": "cuda",
+  "graph_sha256": "0164a7928f01b0e2623408964d0223e8917259ca5d6624be8cb5f3c0f4617eb9",
+  "evaluation_final_loss": 0.030097359558567405,
+  "discovery_final_loss": 0.12948620468378066,
+  "candidate_scoring_regime": "fresh refit on all 259 known triples after evaluation",
+  "candidate_count": 13451,
+  "entity_embedding_shape": [
+    100,
+    64
+  ],
+  "relation_embedding_shape": [
+    16,
+    64
+  ]
+}
